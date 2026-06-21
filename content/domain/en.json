@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "hero": {
+    "title": "The magic starts with a domain...",
+    "description": "Unlock Your Digital Potential. Every powerful online presence, every successful brand, and every seamless customer experience begins with one fundamental step: a perfectly chosen domain name. It's more than just an address; it's your digital identity, your first impression, and the cornerstone of your brand's credibility.",
+    "bottomFeatures": [
+      { "text": "Free SSL" },
+      { "text": "Free DDoS Protection" },
+      { "text": "24/7 Customer support" }
+    ]
+  },
+  "domainSearch": {
+    "title": "Everything starts with a domain name...",
+    "subtitle": "Register unique, memorable domains in seconds.",
+    "placeholder": "Get the best domain for your website",
+    "ctaButton": "Search"
+  },
+  "controlSection": {
+    "title": "Many possibilities. Complete control",
+    "features": [
+      {
+        "title": "Smart SEO Redirects",
+        "description": "Deploy free 301 forwarding instantly to maintain your domain's visibility."
+      },
+      {
+        "title": "Easy DNS setup",
+        "description": "Create a DNS configuration - fx of Google Workspace (Gmail), Squarespace, Wix.com, Shopify and Weebly."
+      },
+      {
+        "title": "You own your domain",
+        "description": "You always retain ownership of a domain and are free to do whatever you want with it."
+      }
+    ]
+  }
+}

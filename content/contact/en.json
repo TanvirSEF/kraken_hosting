@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "hero": {
+    "title": "Get in Touch",
+    "subtitle": "We are here to help you 24/7/365. Reach out to us via any of the channels below."
+  },
+  "contactInfo": {
+    "emailTitle": "Email Us",
+    "emailDesc": "For general inquiries and support",
+    "liveChatTitle": "Live Chat",
+    "liveChatDesc": "Chat with our support team instantly for quick answers",
+    "ticketTitle": "Support Ticket",
+    "ticketDesc": "Open a ticket for technical assistance from Client Area",
+    "liveChatButton": "Start Chat",
+    "ticketButton": "Open Ticket"
+  },
+  "form": {
+    "title": "Send us a Message",
+    "responseTime": "We usually respond within 24 hours.",
+    "nameLabel": "Your Name",
+    "namePlaceholder": "John Doe",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "john@example.com",
+    "subjectLabel": "Subject",
+    "subjectPlaceholder": "How can we help?",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Tell us more about your inquiry...",
+    "submitButton": "Send Message"
+  }
+}

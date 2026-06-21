@@ -1,0 +1,31 @@
+{
+  "language": "en",
+  "hero": {
+    "title": "Kraken Secure VPN",
+    "description": "Reclaim your digital freedom. Kraken Secure VPN encrypts your connection, masks your identity, and provides a secure tunnel through the chaotic depths of the internet. Surf without boundaries, browse without footprints.",
+    "features": [
+      {
+        "title": "Ironclad Security",
+        "description": "Enterprise-grade encryption protecting your every packet."
+      },
+      {
+        "title": "Total Privacy",
+        "description": "Your data is yours alone. We ensure no one else sees it."
+      },
+      {
+        "title": "Instant Protection",
+        "description": "Secure your connection with a single, intuitive click."
+      }
+    ]
+  },
+  "whatIsVpn": {
+    "bannerTitle": "What is Business VPN?",
+    "contentTitle": "what you get",
+    "contentDescription": "Hybrid work is here to stay, and so are the non-compliance risks and cyber threats it creates. That's why every modern business needs a Virtual Private Network (VPN).",
+    "bullets": [
+      { "text": "Encrypts sensitive data in transit" },
+      { "text": "Secures remote access" },
+      { "text": "Strengthens compliance" }
+    ]
+  }
+}

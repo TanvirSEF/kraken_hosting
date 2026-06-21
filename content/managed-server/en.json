@@ -1,0 +1,56 @@
+{
+  "language": "en",
+  "hero": {
+    "title": "Kraken 360: Managed Security & Maintenance",
+    "description": "We don't just manage your server – we take care of your entire digital presence. Most providers stop at the server door, but we go all the way to ensure your success. With Kraken 360, we don't just manage your server we proactively protect and maintain your entire digital presence.",
+    "features": [
+      {
+        "title": "Managed Security & Maintenance",
+        "description": "We handle everything from instant security patches to WordPress manual theme updates."
+      },
+      {
+        "title": "Proactive Protection",
+        "description": "Continuous malware monitoring keeps your site safe from evolving threats."
+      },
+      {
+        "title": "Focus on Your Business",
+        "description": "We handle all the technical heavy lifting so you can spend your time where it matters most."
+      },
+      {
+        "title": "Simple interface",
+        "description": "The simple and sleek interface allows you to master Kraken 360 in no time at all"
+      }
+    ]
+  },
+  "whatYouGet": {
+    "title": "What you get with Kraken 360 Managed Security & Maintenance",
+    "blocks": [
+      {
+        "title": "Installation Support",
+        "description": "We assist with the entire setup, including building nameservers, installing the server according to your specific needs, and configuring SSL, Apache, IIS, and PHP / .NET functions. We also set up additional firewalls, security plugins, and outgoing SMTP filters."
+      },
+      {
+        "title": "24/7 Monitoring & Maintenance",
+        "description": "We monitor your digital presence 24/7 using our advanced monitoring system, and if an issue arises, we fix it immediately. For example, if the server stops responding on port 80 and your websites go down, our technicians are alerted instantly to troubleshoot and resolve the issue—day or night. In other words, your digital presence is our priority 365 days a year."
+      },
+      {
+        "title": "Software Upgrades",
+        "description": "We take full responsibility for the software delivered with your server, such as cPanel, Plesk, and OS distributions, ensuring that these are always updated to the latest versions as soon as they are released."
+      },
+      {
+        "title": "Kraken 360 Support",
+        "description": "You can reach one of our technicians directly at any time via our phone support or website chat. This ensures you skip the standard support queue and speak immediately with an expert if you have any questions or concerns regarding your server, software, or website."
+      }
+    ]
+  },
+  "pricingCard": {
+    "header": "Get Started Now – Maximum Security for Only €40 /month",
+    "title": "Managed Server",
+    "description": "Complete managed service for your server. Installation, monitoring, 24/7 technical support, and updates.",
+    "pricePrefix": "From.",
+    "price": "€40",
+    "priceSuffix": "/month",
+    "duration": "1 month - €40",
+    "button": "Order now"
+  }
+}

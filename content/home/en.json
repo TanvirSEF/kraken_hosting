@@ -1,0 +1,192 @@
+{
+  "language": "en",
+  "hero": {
+    "title": "Hosting",
+    "titleHighlight": "Without Limits llll",
+    "subtitle": "Take your Digital presence to the next level with our LiteSpeed Hosting plans and experience our 5x faster loading times than competing services. We love to get compared.",
+    "ctaText": "View plans",
+    "priceLabel": "First year",
+    "price": "€9.00",
+    "pricePeriod": "per year",
+    "originalPrice": "€54.00 per year",
+    "features": [
+      {
+        "text": "99.99% Uptime Guarantee"
+      },
+      {
+        "text": "Enjoy Unlimited Bandwidth"
+      },
+      {
+        "text": "Free DDoS Protection"
+      },
+      {
+        "text": "24/7 Expert Support"
+      }
+    ]
+  },
+  "domainSearch": {
+    "title": "Everything starts with a domain name...",
+    "subtitle": "Register unique, memorable domains in seconds.",
+    "placeholder": "Get the best domain for your website",
+    "ctaButton": "Search"
+  },
+  "pricingPlans": {
+    "title": "Web Hosting Plans That Scale With You",
+    "subtitle": "Web hosting options designed for speed, uptime, and global infrastructure reliability.",
+    "plans": [
+      {
+        "name": "Shared Starter",
+        "description": "The ideal starting point into your digital journey",
+        "price": "€9",
+        "period": "per year",
+        "originalPrice": "€54.00 per year",
+        "features": [
+          {
+            "text": "3 Website"
+          },
+          {
+            "text": "50 GB NVMe SSD"
+          },
+          {
+            "text": "Free WordPress Manager"
+          },
+          {
+            "text": "10 Email Accounts"
+          },
+          {
+            "text": "WordPress Acceleration"
+          },
+          {
+            "text": "WP-CLI"
+          },
+          {
+            "text": "Databases - 50"
+          }
+        ]
+      },
+      {
+        "name": "Kraken VPS Starter",
+        "description": "Perfect affordable hosting for beginners",
+        "price": "€12",
+        "period": "/month",
+        "originalPrice": "€110.00 per year",
+        "features": [
+          {
+            "text": "2 vCores @ 4.20+ GHz"
+          },
+          {
+            "text": "3 GB DDR5 RAM"
+          },
+          {
+            "text": "75 GB NVMe SSD Storage"
+          },
+          {
+            "text": "Unmetered Bandwidth @ 10 Gbit/s (fair-use)"
+          },
+          {
+            "text": "1 IPv4 Address"
+          }
+        ]
+      },
+      {
+        "name": "Webhosting Growster",
+        "description": "Advanced resources for expanding projects.",
+        "price": "€29.00",
+        "period": "per year",
+        "originalPrice": "€220.00 per year",
+        "features": [
+          {
+            "text": "100 Websites"
+          },
+          {
+            "text": "250 GB NVMe SSD"
+          },
+          {
+            "text": "Free WordPress Manager"
+          },
+          {
+            "text": "Free Emails"
+          },
+          {
+            "text": "WordPress Acceleration"
+          },
+          {
+            "text": "WordPress Multisite"
+          },
+          {
+            "text": "WP-CLI"
+          },
+          {
+            "text": "Unlimited Databases"
+          }
+        ]
+      },
+      {
+        "name": "Kraken Web hosting",
+        "description": "For those who demand peak performance – unleash the Kraken in your hosting.",
+        "price": "€60.00",
+        "period": "per year",
+        "originalPrice": "€349.00 per year",
+        "features": [
+          {
+            "text": "300 Websites"
+          },
+          {
+            "text": "500 GB NVMe SSD"
+          },
+          {
+            "text": "Free WordPress Manager"
+          },
+          {
+            "text": "Free Emails"
+          },
+          {
+            "text": "WordPress Acceleration"
+          },
+          {
+            "text": "WordPress Multisite"
+          },
+          {
+            "text": "WP-CLI"
+          },
+          {
+            "text": "Unlimited Databases"
+          }
+        ]
+      }
+    ]
+  },
+  "ultraFastHosting": {
+    "title": "The Only Hosting Provider You'll Need",
+    "subtitle": "All hosting types with the features you'll need. One platform. Ready to deploy, scale, and grow.",
+    "badge": "UltraFast",
+    "featureTitle": "Up to 20x Faster Than Traditional Web Hosting",
+    "featureDescription": "Your site loads instantly, runs smoother, and ranks higher, thanks to AMD 4.2GHz CPUs, NVMe SSDs, PCIe Gen 5 architecture, 1 Gbps server throughput, and 8+ globally distributed data centers."
+  },
+  "coreFeatures": {
+    "features": [
+      {
+        "title": "Free SSL Certificate",
+        "description": "We provide a free 'Let's Encrypt' SSL certificate, instantly boosting SEO with Google."
+      },
+      {
+        "title": "Security & Updates",
+        "description": "We automatically update your instances & their plugins to the latest version & patch against common exploits."
+      },
+      {
+        "title": "Money Back Guarantee",
+        "description": "Try our hosting risk-free. If it's not right for you, get a full refund within 30 days."
+      }
+    ]
+  },
+  "migrationServices": {
+    "floatingText": "Wow that was easy...",
+    "title": "Free Migration Services",
+    "description": "Kraken Hosting is committed to making your website transfer from ANY provider absolutely hassle-free! At Kraken Hosting we want you to get up and running fast. Thats why you get a 100% worry-free, no-cost account migration by our experts.",
+    "ctaText": "Migrate to kraken Hosting today ..."
+  },
+  "visionSection": {
+    "title": "Unleash Your Vision. We Handle the Rest.",
+    "subtitle": "We know security and integrity are important to you. That's why Kraken Hosting has thought of absolutely everything, so you, our client, can focus on what you do best: your vision, your sales, your message. Let us take care of your website, web hosting and everything in between."
+  }
+}

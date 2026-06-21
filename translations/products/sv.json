@@ -1,0 +1,88 @@
+{
+    "ProductsMetadata": {
+        "title": "Säkerhetsprodukter - Kraken Hosting",
+        "description": "Omfattande skydd utformat för att neutralisera hot innan de når din webbplats."
+    },
+    "ProductsHero": {
+        "title": "Skydda din webbplats med avancerad säkerhet",
+        "description": "Omfattande skydd utformat för att neutralisera hot innan de når din webbplats. Vi kombinerar avancerad kryptering, realtidsövervakning och proaktivt försvar för att säkerställa att ditt företag förblir orubbligt och online.",
+        "features": {
+            "24_7_support": {
+                "title": "24/7 support",
+                "description": "Vårt dedikerade supportteam är tillgängligt 24/7 via chatt, e-post och telefon, och hjälper dig så snart du behöver oss!"
+            },
+            "daily_backup": {
+                "title": "Daglig backup",
+                "description": "Vi kör en backup av hela vår servermiljö varje natt om du råkar ta bort eller förstöra något"
+            },
+            "money_back": {
+                "title": "30-dagars pengarna-tillbaka-garanti",
+                "description": "Vi garanterar att du kommer att vara nöjd med våra tjänster och erbjuder därför en 45-dagars pengarna-tillbaka-garanti på din webbhosting."
+            },
+            "24_7_monitoring": {
+                "title": "24/7 övervakning",
+                "description": "Vi övervakar våra tjänster dygnet runt, och om något går ner får våra tekniker en varning omedelbart."
+            }
+        }
+    },
+    "ProductsList": {
+        "title": "Säkerhetstjänster för din webbplats",
+        "cards": {
+            "sectigo_ssl": {
+                "title": "Sectigo SSL Wildcard",
+                "description": "Är ett viktigt tillägg att ha på din webbplats.",
+                "price_value": "€140",
+                "price_prefix": "Från.",
+                "dropdown_label": "12 månader - €140"
+            },
+            "bitninja": {
+                "title": "BitNinja",
+                "description": "Ultimat säkerhet för din Linux-server.",
+                "price_value": "€13",
+                "price_prefix": "Från.",
+                "dropdown_label": "1 månad - €13"
+            },
+            "patchman": {
+                "title": "Kraken Patchman",
+                "description": "Automatisera säkerhetsuppdateringar.",
+                "price_value": "€10",
+                "price_prefix": "Från.",
+                "dropdown_label": "1 månad - €10"
+            },
+            "managed_server": {
+                "title": "Hanterad server",
+                "description": "Komplett hanterad tjänst för din server. Installation, övervakning, 24/7 teknisk support och uppdateringar.",
+                "price_value": "€40",
+                "price_prefix": "Från.",
+                "dropdown_label": "1 månad - €40"
+            },
+            "secure_web": {
+                "title": "Kraken Secure Web",
+                "description": "Vår rensningsskanner som automatiskt tar bort skadlig kod från webbplatsens databas och filer.",
+                "price_value": "€150",
+                "price_prefix": "Från.",
+                "dropdown_label": "12 månader - €150"
+            },
+            "id_protection": {
+                "title": "ID-skydd - Företag",
+                "description": "Vi skyddar dina data och garanterar din anonymitet.",
+                "price_value": "€150",
+                "price_prefix": "Från.",
+                "dropdown_label": "12 månader - €150"
+            },
+            "secure_vpn": {
+                "title": "Kraken Secure VPN",
+                "description": "Surfa säkert genom att kryptera din trafik från nyfikna ögon, dölj din IP-adress och plats.",
+                "tagline": "Med Kraken VPN är du säker",
+                "price_value": "€150",
+                "price_prefix": "Från.",
+                "dropdown_label": "12 månader - €150"
+            }
+        },
+        "button": "Beställ nu"
+    },
+    "ProductsVision": {
+        "title": "Släpp lös din vision. Vi sköter resten.",
+        "description": "Vi vet att säkerhet och integritet är viktigt för dig. Det är därför Kraken Hosting har tänkt på absolut allt, så att du, vår kund, kan fokusera på det du gör bäst: din vision, dina försäljningar, ditt budskap. Låt oss ta hand om din webbplats, webbhosting och allt däremellan."
+    }
+}

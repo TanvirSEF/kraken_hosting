@@ -1,0 +1,75 @@
+{
+    "logo": {
+        "text": "KRAKEN",
+        "suffix": "HOSTING"
+    },
+    "menu": {
+        "domain": "Domäner",
+        "hosting": {
+            "title": "Hosting",
+            "items": {
+                "shared": {
+                    "title": "Delad hosting",
+                    "description": "Höghastighetssäker hosting"
+                },
+                "privacy_shared": {
+                    "title": "Integritetsfokuserad hosting",
+                    "description": "Förbättrad integritet och säkerhet"
+                },
+                "wordpress": {
+                    "title": "WordPress Hosting",
+                    "description": "Hanterade WordPress-lösningar"
+                }
+            }
+        },
+        "servers": {
+            "title": "Servrar",
+            "items": {
+                "vps": {
+                    "title": "Moln-VPS",
+                    "description": "Skalbara virtuella privata servrar"
+                },
+                "dedicated": {
+                    "title": "Dedikerade servrar",
+                    "description": "Högpresterande dedikerade servrar"
+                }
+            }
+        },
+        "security": {
+            "title": "Säkerhetstjänst",
+            "items": {
+                "products": {
+                    "title": "Alla produkter",
+                    "description": "Kompletta säkerhetslösningar"
+                },
+                "kraken_secure": {
+                    "title": "Kraken Secure Web",
+                    "description": "Avancerat webbskydd"
+                },
+                "website_security": {
+                    "title": "Webbplatssäkerhet",
+                    "description": "Server- och webbplatsskydd"
+                },
+                "patchman": {
+                    "title": "Patchman",
+                    "description": "Automatiserad applikationssäkerhet"
+                },
+                "ssl": {
+                    "title": "Sectigo (SSL)",
+                    "description": "Sectigo SSL/TLS-säkerhet"
+                },
+                "managed": {
+                    "title": "Hanterad server",
+                    "description": "Fullt hanterad säkerhet och underhåll"
+                },
+                "vpn": {
+                    "title": "VPN",
+                    "description": "Säkert privat nätverk"
+                }
+            }
+        },
+        "about": "Om oss",
+        "contact": "Kontakta oss"
+    },
+    "client_area": "Kundzon"
+}

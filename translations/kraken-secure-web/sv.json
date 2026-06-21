@@ -1,0 +1,66 @@
+{
+    "KrakenSecureWebMetadata": {
+        "title": "Kraken Secure Web - Kraken Hosting",
+        "description": "Säkra din webbplats med Kraken Secure Web SSL/TLS-certifikat. Förbättrad säkerhet, bättre SEO och ökat förtroende."
+    },
+    "KrakenSecureWebHero": {
+        "title": "Vi skyddar dina data och garanterar din anonymitet",
+        "description": " ",
+        "features": {
+            "security": {
+                "title": "100% anonym"
+            },
+            "seo": {
+                "title": "Ingen personlig information krävs"
+            },
+            "padlock": {
+                "title": "Borttagning av skadlig programvara"
+            }
+        }
+    },
+    "KrakenSecureWebBenefits": {
+        "title": "Varför du behöver skydda din webbplats från hackare",
+        "blocks": {
+            "trust_credibility": {
+                "title": "Förtroende och trovärdighet",
+                "description": "I en era av ökande digitala hot är ett standard-hostingplan inte alltid tillräckligt. Kraken Secure ger ett förstärkt skyddslager utformat specifikt för användare som kräver absolut integritet och motståndskraft. Här är varför Kraken Secure är det ultimata valet för dina digitala tillgångar:"
+            },
+            "threat_mitigation": {
+                "title": "Proaktiv hotreducering",
+                "description": "Vi reagerar inte bara på attacker; vi förebygger dem. Vår infrastruktur är utformad för att identifiera och neutralisera skadlig trafik, och skyddar din webbplats från hackare och DDoS-försök innan de når din dörr."
+            },
+            "data_integrity": {
+                "title": "Stålhärdad dataintegritet",
+                "description": "Genom att kombinera avancerad serverhärdning med branschledande kryptering säkerställer vi att dina känsliga data förblir dina. Din information lagras i högsäkerhets offshore-miljöer, långt bort från obehörig inblandning."
+            },
+            "sovereignty": {
+                "title": "Operativ suveränitet",
+                "description": "De flesta säkerhetsleverantörer böjer sig för externt tryck eller ogrundade klagomål. Kraken Secure är byggt på principen om ett fritt internet, och säkerställer att dina tjänster förblir online oavsett brus eller stängningsförsök från tredje parter."
+            },
+            "performance_trust": {
+                "title": "Maximal prestanda och förtroende",
+                "description": "Säkerhet bör inte sakta ner dig. Vår optimering säkerställer att medan din webbplats är låst tight, levererar den fortfarande blixtsnabba laddningstider, medan de inkluderade SSL/TLS-protokollen signalerar omedelbart förtroende till dina besökare."
+            }
+        }
+    },
+    "KrakenSecureWebInstallation": {
+        "headline_line1": "Lämna inte din webbplats överlevnad åt slumpen.",
+        "headline_line2": "Styrka din närvaro med <green>Krakenhosting.io</green>",
+        "headline_line3": "Säker webb.",
+        "pricing": {
+            "title": "Kraken Secure Web",
+            "subtitle": "Skanna och ta bort säkerhetshot",
+            "from": "Från",
+            "price": "€11",
+            "period": "/månad",
+            "features": [
+                "DAGLIG MALWARE-SCANNING MED AUTOMATISK BORTTAGNING",
+                "OMFATTANDE RISKANALYS",
+                "VECKORAPPORTER OM DIN WEBBPLATS AKTIVITET",
+                "REALTIDSOVERVAKNING VIA KONTROLLPANELEN"
+            ],
+            "duration_option": "12 månader - €110",
+            "button": "Beställ nu"
+        }
+    }
+}

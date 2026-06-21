@@ -1,0 +1,277 @@
+{
+    "DedicatedMetadata": {
+        "title": "Dedikerad Server Hosting | Kraken Hosting",
+        "description": "Högpresterande dedikerad serverhosting med full root-åtkomst, hårdvara i företagsklass och support dygnet runt. Perfekt för krävande applikationer och webbplatser med hög trafik."
+    },
+    "DedicatedHero": {
+        "title": "Företagsklassade <span class=\"text-[#89d957]\">Dedikerade Servrar</span>",
+        "subtitle": "Upplev oöverträffad prestanda med bare-metal dedikerade servrar. Full root-åtkomst, hårdvara i företagsklass och komplett isolering för dina mest krävande arbetsbelastningar.",
+        "features": [
+            "100% Dedikerade Resurser",
+            "Full Root-åtkomst",
+            "DDoS-skydd Ingår",
+            "Expert Support 24/7"
+        ],
+        "starting_at": "Från",
+        "price": "€99.00",
+        "period": "/mån*",
+        "cta_button": "Se planer",
+        "bottom_features": {
+            "uptime": "99.99% Drifttid SLA",
+            "ddos": "Gratis DDoS-skydd",
+            "managed": "Fullt Hanterade Alternativ"
+        },
+        "regions_title": "Tillgängliga Regioner",
+        "regions": {
+            "europe": "Europa",
+            "north_america": "Nordamerika",
+            "asia": "Asien",
+            "south_america": "Sydamerika",
+            "africa": "Afrika",
+            "middle_east": "Mellanöstern",
+            "oceania": "Oceanien"
+        }
+    },
+    "DedicatedPricing": {
+        "title": "Dedikerade Serverplaner",
+        "subtitle": "Välj från vårt utbud av högpresterande dedikerade servrar, alla byggda med komponenter i företagsklass och optimerade för tillförlitlighet.",
+        "managed_server": "Hanterad server",
+        "order_now": "Beställ nu",
+        "plans": {
+            "starter": {
+                "name": "Dedikerad Starter",
+                "description": "Ingångsnivå dedikerad server för små företag.",
+                "price": "€99.00",
+                "period": "/mån",
+                "model": "Kraken-DED-STARTER",
+                "original_price": "€99.00 - 1 månad",
+                "features": [
+                    "Intel Xeon E3-1230 v6",
+                    "16GB DDR4 ECC RAM",
+                    "2x 500GB SSD",
+                    "1 IPv4 Dedikerad IP",
+                    "Gratis DDoS-skydd",
+                    "10 Gbit/s Port-hastighet"
+                ],
+                "bandwidth": "Obegränsad Bandbredd 10 Gbit/s"
+            },
+            "business": {
+                "name": "Dedikerad Företag",
+                "description": "Kraftfull server för växande företag.",
+                "price": "€149.00",
+                "period": "/mån",
+                "model": "Kraken-DED-BUSINESS",
+                "original_price": "€149.00 - 1 månad",
+                "features": [
+                    "Intel Xeon E5-1650 v4",
+                    "32GB DDR4 ECC RAM",
+                    "2x 1TB NVMe SSD",
+                    "1 IPv4 Dedikerad IP",
+                    "Gratis DDoS-skydd",
+                    "10 Gbit/s Port-hastighet"
+                ],
+                "bandwidth": "Obegränsad Bandbredd 10 Gbit/s"
+            },
+            "enterprise": {
+                "name": "Dedikerad Enterprise",
+                "description": "Högpresterande server för krävande arbetsbelastningar.",
+                "price": "€249.00",
+                "period": "/mån",
+                "model": "Kraken-DED-ENTERPRISE",
+                "original_price": "€249.00 - 1 månad",
+                "features": [
+                    "Dubbel Intel Xeon Gold 6230",
+                    "64GB DDR4 ECC RAM",
+                    "4x 2TB NVMe SSD (RAID)",
+                    "2 IPv4 Dedikerade IPs",
+                    "Gratis DDoS-skydd",
+                    "10 Gbit/s Port-hastighet"
+                ],
+                "bandwidth": "Obegränsad Bandbredd 10 Gbit/s"
+            },
+            "extreme": {
+                "name": "Dedikerad Extreme",
+                "description": "Maximal kraft för företagsapplikationer.",
+                "price": "€499.00",
+                "period": "/mån",
+                "model": "Kraken-DED-EXTREME",
+                "original_price": "€499.00 - 1 månad",
+                "features": [
+                    "Dubbel AMD EPYC 7543",
+                    "128GB DDR4 ECC RAM",
+                    "8x 4TB NVMe SSD (RAID)",
+                    "4 IPv4 Dedikerade IPs",
+                    "Gratis DDoS-skydd",
+                    "25 Gbit/s Port-hastighet"
+                ],
+                "bandwidth": "Obegränsad Bandbredd 25 Gbit/s"
+            }
+        },
+        "bottom_cta": {
+            "title": "Behöver du en anpassad konfiguration?",
+            "subtitle": "Kontakta vår säljavdelning för skräddarsydda dedikerade serverlösningar anpassade efter dina specifika krav.",
+            "button": "Kontakta Försäljning >"
+        }
+    },
+    "DedicatedFeatures": {
+        "title": "Dedikerad Serverhosting i Företagsklass",
+        "subtitle": "Driftsätt dina kritiska applikationer på kraftfulla bare-metal-servrar med komplett resursisolering, maximal prestanda och full kontroll över din hostingmiljö.",
+        "cards": [
+            {
+                "title": "100% Dedikerade Resurser",
+                "description": "Ingen resursdelning. All CPU, RAM och lagring är uteslutande din för maximal prestanda och förutsägbarhet.",
+                "image": "/images/vps/VPS (1).svg",
+                "alt": "Dedikerade Resurser"
+            },
+            {
+                "title": "Full Root-åtkomst",
+                "description": "Fullständig kontroll över din servermiljö. Installera valfri mjukvara, konfigurera alla inställningar och anpassa efter dina behov.",
+                "image": "/images/vps/VPS (2).svg",
+                "alt": "Root-åtkomst"
+            },
+            {
+                "title": "Hårdvara i Företagsklass",
+                "description": "Byggd med komponenter i företagsklass inklusive ECC RAM, serverklassade CPU:er och företags-SSD:er för maximal tillförlitlighet.",
+                "image": "/images/vps/VPS (3).svg",
+                "alt": "Företagshårdvara"
+            },
+            {
+                "title": "Avancerat DDoS-skydd",
+                "description": "Skydda din server från volymetriska attacker med vårt DDoS-skydd i företagsklass som ingår gratis med varje server.",
+                "image": "/images/vps/VPS (4).svg",
+                "alt": "DDoS-skydd"
+            },
+            {
+                "title": "Gratis SSL-certifikat",
+                "description": "Säkra dina webbplatser med ett gratis 'Let's Encrypt' SSL-certifikat som direkt förbättrar SEO och användarförtroende.",
+                "image": "/images/vps/ssl.svg",
+                "alt": "Gratis SSL"
+            },
+            {
+                "title": "Serverövervakning 24/7",
+                "description": "Vårt team övervakar din server dygnet runt och åtgärdar problem proaktivt innan de påverkar dina tjänster.",
+                "image": "/images/vps/security.svg",
+                "alt": "Serverövervakning"
+            },
+            {
+                "title": "Pengarna-tillbaka-garanti",
+                "description": "Prova vår dedikerade hosting riskfritt. Om det inte passar dig får du full återbetalning inom 30 dagar.",
+                "image": "/images/vps/money-back.svg",
+                "alt": "Pengarna tillbaka"
+            }
+        ]
+    },
+    "DedicatedDetailedFeatures": {
+        "migration": {
+            "floating_text": "Sömlös migrering...",
+            "title": "Gratis Migreringstjänster",
+            "description": "Flytta din befintliga infrastruktur till Kraken Hosting gratis. Vårt expertteam hanterar hela migreringsprocessen och säkerställer minimal driftstopp och en smidig övergång för din dedikerade servermiljö."
+        },
+        "support": {
+            "title": "Expert Support 24/7",
+            "description": "Våra certifierade ingenjörer finns tillgängliga dygnet runt för att hjälpa till med alla serverrelaterade frågor. Från initial installation till löpande underhåll, vi är här för att säkerställa att din dedikerade server presterar optimalt."
+        }
+    },
+    "DedicatedVisionSection": {
+        "title": "Driv Din Vision med Bare-Metal-prestanda",
+        "subtitle": "När ditt företag kräver högsta nivå av prestanda, säkerhet och kontroll, levererar dedikerade servrar. Fokusera på att växa ditt företag medan vi hanterar infrastrukturen, säkerheten och tillförlitligheten.",
+        "banner": {
+            "title": "Redo att Välja Dedikerat?",
+            "description": "Upplev kraften i bare-metal-servrar med full kontroll, hårdvara i företagsklass och expertstöd. Migrera din infrastruktur idag utan krångel.",
+            "cta_button": "Välj Plan",
+            "guarantee": "30 Dagars Pengarna-tillbaka-garanti"
+        }
+    },
+    "DedicatedFAQ": {
+        "title": "Vanliga Frågor om <span class=\"text-[#bff747]\">Dedikerade Servrar</span>",
+        "items": [
+            {
+                "question": "Vad är en dedikerad server?",
+                "answer": "En dedikerad server är en fysisk server som uthyrs exklusivt till en klient. Till skillnad från delad eller VPS-hosting får du 100% av serverns resurser (CPU, RAM, lagring) utan delning, vilket ger maximal prestanda och kontroll."
+            },
+            {
+                "question": "Vilka är fördelarna med en dedikerad server jämfört med VPS?",
+                "answer": "Dedikerade servrar erbjuder komplett resursisolering, inga 'brusiga grannar'-problem, bättre prestanda för resurskrävande applikationer, förbättrad säkerhet och full hårdvaruåtkomst. Idealisk för webbplatser med hög trafik, databaser och företagsapplikationer."
+            },
+            {
+                "question": "Behöver jag teknisk kunskap för att hantera en dedikerad server?",
+                "answer": "Medan dedikerade servrar erbjuder full kontroll, inkluderar vårt hanterade tjänstealternativ serveradministration, säkerhetsuppdateringar och övervakning. Du kan fokusera på ditt företag medan vi hanterar de tekniska aspekterna."
+            },
+            {
+                "question": "Vilka operativsystem kan jag installera?",
+                "answer": "Du kan installera valfritt operativsystem du föredrar, inklusive olika Linux-distributioner (Ubuntu, CentOS, Debian, etc.), Windows Server eller anpassade ISO:er. Full root-åtkomst ger dig fullständig flexibilitet."
+            },
+            {
+                "question": "Ingår DDoS-skydd?",
+                "answer": "Ja! Alla våra dedikerade servrar inkluderar DDoS-skydd i företagsklass utan extra kostnad, vilket skyddar din server från volymetriska attacker och säkerställer att dina tjänster förblir online."
+            },
+            {
+                "question": "Kan jag uppgradera mina serverresurser?",
+                "answer": "Ja, vi erbjuder flexibla uppgraderingsalternativ. Du kan uppgradera RAM, lagring eller migrera till en kraftfullare server allt eftersom dina behov växer. Kontakta vår säljavdelning för uppgraderingsalternativ."
+            },
+            {
+                "question": "Vilken support ingår?",
+                "answer": "Alla dedikerade servrar inkluderar teknisk support 24/7, serverövervakning och nätverkshantering. Vårt hanterade hostingalternativ lägger till OS-uppdateringar, säkerhetspatchar och proaktiv serveradministration."
+            },
+            {
+                "question": "Hur snabbt kan min server driftsättas?",
+                "answer": "Standarddedikerade servrar driftsätts vanligtvis inom 24-48 timmar efter betalningsverifiering. Anpassade konfigurationer kan ta ytterligare tid beroende på hårdvarutillgänglighet."
+            },
+            {
+                "question": "Vad är skillnaden mellan hanterade och ohanterade dedikerade servrar?",
+                "answer": "Ohanterade servrar ger dig full kontroll men kräver att du hanterar all administration. Hanterade servrar inkluderar att vårt team hanterar OS-uppdateringar, säkerhetspatchar, övervakning och allmän serverunderhåll."
+            },
+            {
+                "question": "Erbjuder ni RAID-konfigurationer?",
+                "answer": "Ja, vi erbjuder olika RAID-konfigurationer (RAID 0, 1, 5, 10) för dataredundans och förbättrad prestanda. RAID-konfiguration kan väljas vid beställning eller ställas in på begäran."
+            },
+            {
+                "question": "Vilken bandbredd ingår?",
+                "answer": "Alla våra dedikerade servrar inkluderar obegränsad bandbredd på höghastighetsportar (10 Gbit/s eller 25 Gbit/s beroende på plan). Policy för skälig användning gäller."
+            },
+            {
+                "question": "Kan jag vara värd för spelservrar på dedikerade servrar?",
+                "answer": "Absolut! Dedikerade servrar är perfekta för spelhosting tack vare deras höga prestanda och låga latens. Du kan vara värd för valfri spelserver som uppfyller vår policy för acceptabel användning."
+            }
+        ]
+    },
+    "DedicatedDeployment": {
+        "title": "Dedikerad Server med Flexibel OS & App-driftsättning",
+        "subtitle": "Välj ditt föredragna operativsystem, kontrollpanel eller anpassad konfiguration. Våra dedikerade servrar stöder alla driftsättningsscenarier du behöver.",
+        "tabs": {
+            "applications": "Applikationer",
+            "plain_os": "Rent OS",
+            "control_panel": "Kontrollpanel"
+        },
+        "applications": [
+            { "name": "Docker", "icon": "https://cdn.simpleicons.org/docker/2496ED" },
+            { "name": "Kubernetes", "icon": "https://cdn.simpleicons.org/kubernetes/326CE5" },
+            { "name": "Nginx", "icon": "https://cdn.simpleicons.org/nginx/009639" },
+            { "name": "Apache", "icon": "https://cdn.simpleicons.org/apache/D22128" },
+            { "name": "MySQL", "icon": "https://cdn.simpleicons.org/mysql/4479A1" },
+            { "name": "PostgreSQL", "icon": "https://cdn.simpleicons.org/postgresql/4169E1" },
+            { "name": "Redis", "icon": "https://cdn.simpleicons.org/redis/DC382D" },
+            { "name": "MongoDB", "icon": "https://cdn.simpleicons.org/mongodb/47A248" }
+        ],
+        "plain_os": [
+            { "name": "Ubuntu Server", "icon": "https://cdn.simpleicons.org/ubuntu/E95420" },
+            { "name": "Debian", "icon": "https://cdn.simpleicons.org/debian/A81D33" },
+            { "name": "CentOS", "icon": "https://cdn.simpleicons.org/centos/262577" },
+            { "name": "Rocky Linux", "icon": "https://cdn.simpleicons.org/rockylinux/10B981" },
+            { "name": "Alma Linux", "icon": "https://cdn.simpleicons.org/almalinux/0F4266" },
+            { "name": "Windows Server", "icon": "https://cdn.simpleicons.org/windows/0078D6" },
+            { "name": "Fedora Server", "icon": "https://cdn.simpleicons.org/fedora/51A2DA" },
+            { "name": "Proxmox VE", "icon": "https://cdn.simpleicons.org/proxmox/E57000" }
+        ],
+        "control_panel": [
+            { "name": "cPanel", "icon": "https://cdn.simpleicons.org/cpanel/FF6C2C" },
+            { "name": "Plesk", "icon": "https://cdn.simpleicons.org/plesk/52BBE6" },
+            { "name": "DirectAdmin", "icon": "https://cdn.simpleicons.org/directus/64F" },
+            { "name": "CyberPanel", "icon": "https://cdn.simpleicons.org/cpanel/00D4AA" },
+            { "name": "Webmin", "icon": "https://cdn.simpleicons.org/webmin/7DA0D0" },
+            { "name": "CloudPanel", "icon": "https://cdn.simpleicons.org/icloud/3693F3" },
+            { "name": "VirtualMin", "icon": "https://cdn.simpleicons.org/v/8B5CF6" },
+            { "name": "HestiaCP", "icon": "https://cdn.simpleicons.org/homeassistant/A855F7" }
+        ]
+    }
+}

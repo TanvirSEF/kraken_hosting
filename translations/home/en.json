@@ -1,0 +1,184 @@
+{
+  "SiteMetadata": {
+    "title": "Kraken Hosting",
+    "description": "Premium hosting solutions for your business"
+  },
+  "HomeMetadata": {
+    "title": "Web Hosting - Kraken Hosting",
+    "description": "Premium hosting solutions for your business"
+  },
+  "Hero": {
+    "title": "Hosting",
+    "title_highlight": "Without Limits",
+    "subtitle": "Take your Digital presence to the next level with our LiteSpeed Hosting plans and experience our 5x faster loading times than competing services. We love to get compared.",
+    "cta_primary": "View plans",
+    "features": [
+      "99.99% Uptime Guarantee",
+      "Enjoy Unlimited Bandwidth",
+      "Free DDoS Protection",
+      "24/7 Expert Support"
+    ],
+    "pricing": {
+      "first_year": "First year",
+      "price": "€9.00",
+      "period": "per year",
+      "original_price": "€54.00 per year"
+    },
+    "ready_text": "Ready to join the next level of hosting?",
+    "get_started_from": "Get Started from only",
+    "price_suffix": "/Month",
+    "bottom_icons": {
+      "bandwidth": "Unlimited Bandwidth & Databases",
+      "ddos": "Free DDoS Protection",
+      "wordpress": "Free WordPress Manager & SSL"
+    }
+  },
+  "DomainSearch": {
+    "title": "Everything starts with a <span>domain name...</span>",
+    "subtitle": "Register unique, memorable domains in seconds.",
+    "placeholder": "Get the best domain for your website",
+    "cta_button": "Search",
+    "searching": "Searching...",
+    "results": {
+      "available": "{domain} is available!",
+      "unavailable": "{domain} is already registered."
+    },
+    "tlds": {
+      "se": {
+        "price": "Register: €0.46",
+        "promo": "Free for life with Hosting"
+      },
+      "com": {
+        "price": "Register: €7",
+        "promo": "Free for life with Hosting"
+      },
+      "es": {
+        "price": "Register: €1.99",
+        "promo": "Free for life with Hosting"
+      }
+    }
+  },
+  "PricingPlans": {
+    "title": "Web Hosting Plans That Scale With You",
+    "subtitle": "Web hosting options designed for speed, uptime, and global infrastructure reliability.",
+    "managed_server": "Managed server",
+    "order_now": "Order now",
+    "plans": {
+      "shared_mini": {
+        "name": "Shared Mini",
+        "description": "Start smart. Build fast. Grow with a partner you can trust.",
+        "price": "€3.99",
+        "period": "per month",
+        "original_price": "€54.00 per year",
+        "first_year": "First Year",
+        "features": []
+      },
+      "vps_basic": {
+        "name": "VPS Basic",
+        "description": "Perfect affordable hosting for beginners",
+        "price": "€9.00",
+        "period": "/month",
+        "original_price": "€110.00 per year",
+        "features": []
+      },
+      "growster": {
+        "name": "Growster",
+        "description": "Advanced resources for expanding projects.",
+        "price": "€11.99",
+        "period": "per month",
+        "original_price": "€220.00 per year",
+        "first_year": "First Year",
+        "features": []
+      }
+    }
+  },
+  "UltraFastHosting": {
+    "title": "The Only Hosting Provider You'll Need",
+    "subtitle": "All hosting types with the features you'll need. One platform. Ready to deploy, scale, and grow.",
+    "badge": "UltraFast",
+    "feature_title": "Up to 20x Faster Than Traditional Web Hosting",
+    "feature_description": "Your site loads instantly, runs smoother, and ranks higher, thanks to AMD 4.2GHz CPUs, NVMe SSDs, PCIe Gen 5 architecture, 1 Gbps server throughput, and 8+ globally distributed data centers.",
+    "icons": {
+      "global_data_centers": "Global Data Centers",
+      "litespeed_servers": "LiteSpeed Servers",
+      "nvme_ssds": "NVMe SSDs"
+    },
+    "security": {
+      "badge": "Kraken 360",
+      "title": "Kraken 360 - Security You Can Trust",
+      "description": "From SSL encryption to DDoS defense and real-time monitoring, firewall protection, Kraken hosting keeps your website safe. Stay online, secure, and always protected.",
+      "features": {
+        "ddos": "DDoS protection",
+        "monitoring": "Real-time Monitoring",
+        "ssl": "free SSL"
+      }
+    }
+  },
+  "CoreFeatures": {
+    "ssl": {
+      "title": "Free SSL Certificate",
+      "description": "We provide a free 'Let's Encrypt' SSL certificate, instantly boosting SEO with Google."
+    },
+    "updates": {
+      "title": "Security & Updates",
+      "description": "We automatically update your instances & their plugins to the latest version & patch against common exploits."
+    },
+    "moneyback": {
+      "title": "Money Back Guarantee",
+      "description": "Try our hosting risk-free. If it's not right for you, get a full refund within 30 days."
+    }
+  },
+  "MigrationServices": {
+    "floating_text": "Wow that was easy...",
+    "title": "Free Migration Services",
+    "description": "Kraken Hosting is committed to making your website transfer from ANY provider absolutely hassle-free! At Kraken Hosting we want you to get up and running fast. Thats why you get a 100% worry-free, no-cost account migration by our experts.",
+    "support_title": "24/7/ 365 Support team!",
+    "cta_text": "Migrate to kraken Hosting today ..."
+  },
+  "MigrationSupport": {
+    "title": "24/7 Live Support",
+    "description": "Struggling? Our hosting professionals are readily available to help you through Live Chat. No matter if it's your first time setting up or an issue needs resolving, we can assist with any Shared Hosting requirement that may arise. Reach out now and let us make the web hosting process easy!",
+    "live_chat": "24/7 Live phone and chat Support",
+    "ticket": "Ticket Support"
+  },
+  "NextGenHosting": {
+    "title": "Next-Generation Hosting Built for Speed and Growth",
+    "subtitle": "One platform with optimized stack, managed security, pro tooling, and 24/7 help to keep your projects moving.",
+    "features": {
+      "ssd": {
+        "title": "SSD & NVMe Hosting",
+        "description": "Experience ultra-fast performance with our NVMe hosting, delivering rapid data access and unmatched reliability."
+      },
+      "cache": {
+        "title": "Built-In Cache",
+        "description": "Boost your site speed with built-in caching. Varnish, Redis, and Memcached work together to deliver faster page loads, lower CPU usage, and smoother performance for all applications."
+      },
+      "stack": {
+        "title": "Optimized Stack",
+        "description": "Our stack includes Apache and NGINX as web servers, PHP-FPM and MySQL/MariaDB as databases for better performance."
+      },
+      "php": {
+        "title": "PHP Versions",
+        "description": "We support PHP 5.6.x and the latest versions of PHP 8.x so you can test compatibility and switch versions accordingly."
+      },
+      "uptime": {
+        "title": "99.99% Uptime",
+        "description": "True hosting with no single point of failure. Our hosting dynamically move, balance and tune the clients instances to guarantee an extraordinary uptime."
+      },
+      "hardware": {
+        "title": "Ultra Optimized",
+        "description": "Built on SuperMicro hardware with AMD EPYC 4.2GHz CPUs, offering unmatched performance and redundancy across network, power, and storage."
+      }
+    }
+  },
+  "VisionSection": {
+    "title": "Unleash Your Vision. We Handle the Rest.",
+    "subtitle": "We know security and integrity are important to you. That's why Kraken Hosting has thought of absolutely everything, so you, our client, can focus on what you do best: your vision, your sales, your message. Let us take care of your website, web hosting and everything in between.",
+    "banner": {
+      "title": "Migrate to the Perfect Managed Hosting for Free!",
+      "description": "Everything associated with your website is perfectly copied, re-installed, and re-configured on your new server, With the least impact to your website and email services.",
+      "cta_button": "Choose Plan",
+      "guarantee": "30 Day Money-back Guarantee"
+    }
+  }
+}

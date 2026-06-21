@@ -1,0 +1,516 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Custom breakpoints for 2K/4K/8K screens using Tailwind v4 */
+@custom-media --screen-3xl (min-width: 1920px);
+@custom-media --screen-4xl (min-width: 2560px);
+@custom-media --screen-8k (min-width: 7680px);
+
+html {
+  /* Lenis handles smooth scrolling; fallback for hash links (e.g. #pricing) */
+  scroll-behavior: smooth;
+}
+
+@custom-variant dark (&:is(.dark *));
+
+/* 2K/4K/8K screen utility: Apply to sections for proper max-width */
+@layer utilities {
+  .container-ultrawide {
+    max-width: 1920px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* For 4K screens, increase max-width but still cap it */
+  @media (min-width: 2560px) {
+    .container-ultrawide {
+      max-width: 2400px;
+    }
+  }
+
+  /* For 8K screens */
+  @media (min-width: 7680px) {
+    .container-ultrawide {
+      max-width: 7200px;
+    }
+  }
+
+  .content-padding-x {
+    @apply px-3 min-[400px]:px-6 sm:px-10 lg:px-16 xl:px-24;
+  }
+
+  /* Shared hosting hero image - fluid, ratio-consistent from laptop to 8K */
+  .hero-image-fluid {
+    width: 100%;
+    height: clamp(420px, 52dvh, 800px);
+    margin-top: clamp(1rem, 3dvh, 3rem);
+  }
+  .hero-image-fluid-scale {
+    transform: scale(1.3);
+  }
+}
+
+/* 2K/4K responsive scaling for ultra-wide screens */
+/* 3xl: 1920px and up - 2K monitors */
+@media screen and (min-width: 1920px) {
+  html {
+    /* Slightly increase base font size for better readability on 2K+ */
+    font-size: 17px;
+  }
+
+  /* Scale blur effects up for 2K screens */
+  .gpu-accelerated {
+    filter: blur(var(--blur-2k, 120px));
+  }
+}
+
+/* 4xl: 2560px and up - 4K monitors */
+@media screen and (min-width: 2560px) {
+  html {
+    font-size: 18px;
+  }
+
+  /* Ensure sections don't have fixed heights that cut off content */
+  section {
+    min-height: auto !important;
+    height: auto !important;
+  }
+}
+
+/* Extra-wide: 3840px and up - True 4K */
+@media screen and (min-width: 3840px) {
+  html {
+    font-size: 20px;
+  }
+}
+
+/* 8K: 7680px and up */
+@media screen and (min-width: 7680px) {
+  html {
+    font-size: 32px;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+}
+
+:root {
+  /* Kraken Hosting Light Theme */
+  --background: #13191d;
+  /* #f8f9fa - Light background */
+  --foreground: oklch(0.228 0.013 266.34);
+  /* #212529 - Dark text */
+  --card: oklch(1 0 0);
+  /* #ffffff - White cards */
+  --card-foreground: oklch(0.228 0.013 266.34);
+  /* #212529 - Dark text on cards */
+  --popover: oklch(1 0 0);
+  /* #ffffff - White popover */
+  --popover-foreground: oklch(0.228 0.013 266.34);
+  /* #212529 - Dark text */
+  --primary: oklch(0.85 0.18 127);
+  /* #b4e82e - Lime green brand color */
+  --primary-foreground: oklch(0.19 0.02 240);
+  /* #1a2332 - Dark blue-gray for contrast */
+  --secondary: oklch(0.547 0.016 257.08);
+  /* #6c757d - Medium gray */
+  --secondary-foreground: oklch(1 0 0);
+  /* #ffffff - White text */
+  --muted: oklch(0.955 0.003 264.54);
+  /* #e9ecef - Light muted gray */
+  --muted-foreground: oklch(0.547 0.016 257.08);
+  /* #6c757d - Gray text */
+  --accent: oklch(0.85 0.18 127);
+  /* #b4e82e - Lime green accent */
+  --accent-foreground: oklch(0.19 0.02 240);
+  /* #1a2332 - Dark text */
+  --destructive: oklch(0.566 0.203 27.33);
+  /* #dc3545 - Red for errors */
+  --destructive-foreground: oklch(1 0 0);
+  /* #ffffff - White text */
+  --border: oklch(0.911 0.006 264.36);
+  /* #dee2e6 - Light border */
+  --input: oklch(0.911 0.006 264.36);
+  /* #dee2e6 - Input border */
+  --ring: oklch(0.85 0.18 127);
+  /* #b4e82e - Focus ring lime green */
+  --chart-1: oklch(0.85 0.18 127);
+  /* #b4e82e - Lime green */
+  --chart-2: oklch(0.537 0.175 264.05);
+  /* #0d6efd - Blue */
+  --chart-3: oklch(0.606 0.165 164.88);
+  /* #198754 - Green */
+  --chart-4: oklch(0.805 0.148 206.41);
+  /* #0dcaf0 - Cyan */
+  --chart-5: oklch(0.826 0.145 86.47);
+  /* #ffc107 - Yellow */
+  --radius: 0.5rem;
+  --sidebar: oklch(1 0 0);
+  /* #ffffff - White sidebar (matches card) */
+  --sidebar-foreground: oklch(0.228 0.013 266.34);
+  /* #212529 - Dark text */
+  --sidebar-primary: oklch(0.85 0.18 127);
+  /* #b4e82e - Lime green */
+  --sidebar-primary-foreground: oklch(0.19 0.02 240);
+  /* #1a2332 - Dark text */
+  --sidebar-accent: oklch(0.955 0.003 264.54);
+  /* #e9ecef - Light accent */
+  --sidebar-accent-foreground: oklch(0.228 0.013 266.34);
+  /* #212529 - Dark text */
+  --sidebar-border: oklch(0.911 0.006 264.36);
+  /* #dee2e6 - Border */
+  --sidebar-ring: oklch(0.85 0.18 127);
+  /* #b4e82e - Focus ring */
+  --breakpoint-3xl: 1920px;
+  --breakpoint-4xl: 2560px;
+}
+
+.dark {
+  /* Kraken Hosting Dark Theme */
+  --background: oklch(0.19 0.02 240);
+  /* #1a2332 - Dark blue-gray background */
+  --foreground: oklch(0.975 0.004 264.54);
+  /* #f8f9fa - Light text */
+  --card: oklch(0.23 0.02 240);
+  /* #24344a - Card background (lighter than main bg) */
+  --card-foreground: oklch(0.975 0.004 264.54);
+  /* #f8f9fa - Light text on cards */
+  --popover: oklch(0.23 0.02 240);
+  /* #24344a - Popover background */
+  --popover-foreground: oklch(0.975 0.004 264.54);
+  /* #f8f9fa - Light text */
+  --primary: oklch(0.85 0.18 127);
+  /* #b4e82e - Lime green brand color */
+  --primary-foreground: oklch(0.19 0.02 240);
+  /* #1a2332 - Dark background for contrast */
+  --secondary: oklch(0.35 0.02 240);
+  /* #2d3e54 - Medium dark blue-gray */
+  --secondary-foreground: oklch(0.975 0.004 264.54);
+  /* #f8f9fa - Light text */
+  --muted: oklch(0.35 0.02 240);
+  /* #2d3e54 - Muted dark background */
+  --muted-foreground: oklch(0.7 0.01 240);
+  /* #9ca3af - Light gray text */
+  --accent: oklch(0.85 0.18 127);
+  /* #b4e82e - Lime green accent */
+  --accent-foreground: oklch(0.19 0.02 240);
+  /* #1a2332 - Dark text */
+  --destructive: oklch(0.566 0.203 27.33);
+  /* #dc3545 - Red for errors */
+  --destructive-foreground: oklch(0.975 0.004 264.54);
+  /* #f8f9fa - Light text */
+  --border: oklch(0.35 0.02 240);
+  /* #2d3e54 - Dark border */
+  --input: oklch(0.35 0.02 240);
+  /* #2d3e54 - Input border */
+  --ring: oklch(0.85 0.18 127);
+  /* #b4e82e - Focus ring lime green */
+  --chart-1: oklch(0.85 0.18 127);
+  /* #b4e82e - Lime green */
+  --chart-2: oklch(0.537 0.175 264.05);
+  /* #0d6efd - Blue */
+  --chart-3: oklch(0.606 0.165 164.88);
+  /* #198754 - Green */
+  --chart-4: oklch(0.805 0.148 206.41);
+  /* #0dcaf0 - Cyan */
+  --chart-5: oklch(0.826 0.145 86.47);
+  /* #ffc107 - Yellow */
+  --sidebar: oklch(0.23 0.02 240);
+  /* #24344a - Dark sidebar (matches card) */
+  --sidebar-foreground: oklch(0.975 0.004 264.54);
+  /* #f8f9fa - Light text */
+  --sidebar-primary: oklch(0.85 0.18 127);
+  /* #b4e82e - Lime green */
+  --sidebar-primary-foreground: oklch(0.19 0.02 240);
+  /* #1a2332 - Dark text */
+  --sidebar-accent: oklch(0.35 0.02 240);
+  /* #2d3e54 - Dark accent */
+  --sidebar-accent-foreground: oklch(0.975 0.004 264.54);
+  /* #f8f9fa - Light text */
+  --sidebar-border: oklch(0.35 0.02 240);
+  /* #2d3e54 - Border */
+  --sidebar-ring: oklch(0.85 0.18 127);
+  /* #b4e82e - Focus ring */
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(0, -20px, 0);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+  will-change: transform;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -webkit-perspective: 1000px;
+  perspective: 1000px;
+}
+
+.animate-float-slow {
+  animation: float 8s ease-in-out infinite;
+  will-change: transform;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -webkit-perspective: 1000px;
+  perspective: 1000px;
+}
+
+.animate-float-delayed {
+  animation: float 7s ease-in-out 2s infinite;
+  will-change: transform;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -webkit-perspective: 1000px;
+  perspective: 1000px;
+}
+
+/* iOS Safari GPU layer promotion for blur elements */
+.gpu-accelerated {
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  will-change: auto;
+}
+
+/* Disable complex animations on mobile for performance */
+@media (max-width: 1024px) {
+
+  .animate-float,
+  .animate-float-slow,
+  .animate-float-delayed {
+    animation: none;
+  }
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+
+  .animate-float,
+  .animate-float-slow,
+  .animate-float-delayed {
+    animation: none;
+  }
+}
+
+/* CSS Animation Keyframes for replacing Framer Motion */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in-up {
+  opacity: 0;
+  animation-name: fadeInUp;
+  animation-fill-mode: forwards;
+  animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.animate-fade-in-right {
+  opacity: 0;
+  animation-name: fadeInRight;
+  animation-fill-mode: forwards;
+  animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.animate-fade-in-left {
+  opacity: 0;
+  animation-name: fadeInLeft;
+  animation-fill-mode: forwards;
+  animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.animate-fade-in {
+  opacity: 0;
+  animation-name: fadeIn;
+  animation-fill-mode: forwards;
+  animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Stagger delays */
+.delay-100 {
+  animation-delay: 100ms;
+}
+
+.delay-200 {
+  animation-delay: 200ms;
+}
+
+.delay-300 {
+  animation-delay: 300ms;
+}
+
+.delay-400 {
+  animation-delay: 400ms;
+}
+
+.delay-500 {
+  animation-delay: 500ms;
+}
+
+.delay-600 {
+  animation-delay: 600ms;
+}
+
+.delay-800 {
+  animation-delay: 800ms;
+}
+
+/* Duration utilities */
+.duration-400 {
+  animation-duration: 400ms;
+}
+
+.duration-600 {
+  animation-duration: 600ms;
+}
+
+.duration-800 {
+  animation-duration: 800ms;
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-zoom-in {
+  opacity: 0;
+  animation-name: zoomIn;
+  animation-fill-mode: forwards;
+  animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Accordion Transition */
+@keyframes zoomRotate {
+  from {
+    opacity: 0;
+    transform: scale(0.95) rotate(-2deg);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.animate-zoom-rotate {
+  opacity: 0;
+  animation-name: zoomRotate;
+  animation-fill-mode: forwards;
+  animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.accordion-content {
+  transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+.duration-1000 {
+  animation-duration: 1000ms;
+}

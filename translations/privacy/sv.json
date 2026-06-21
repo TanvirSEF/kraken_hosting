@@ -1,0 +1,14 @@
+{
+    "Privacy": {
+        "title": "Integritet och dataskydd",
+        "revised": "Reviderad: 12.12.2025",
+        "content": "KrakenHosting följer strikta interna integritetsprinciper:",
+        "list": [
+            "Vi säljer inte kunddata.",
+            "Vi övervakar inte kundaktivitet.",
+            "Vi behåller inte loggar om det inte krävs av värdlandets lagstiftning.",
+            "Vi svarar inte på utländska statliga begäran om det inte är lagligt krävt enligt tillämplig lokal lagstiftning."
+        ],
+        "footer": "För EU-kunder följer KrakenHosting GDPR-principerna, men är inte ett EU-registrerat företag. Se vår integritetspolicy för fullständiga detaljer."
+    }
+}

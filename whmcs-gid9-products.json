@@ -1,0 +1,422 @@
+{
+  "result": "success",
+  "totalresults": 6,
+  "products": {
+    "product": [
+      {
+        "pid": 39,
+        "gid": 9,
+        "type": "hostingaccount",
+        "name": "Kraken Secure Web",
+        "slug": "ultimate-secure-web",
+        "product_url": "https://my.krakenhosting.io/store/all-products/ultimate-secure-web",
+        "description": "<div class=\"list-info\">\n  ✓ <b>Security</b> Daily Malware Scanning with Automatic Removal\n</div>\n\n<div class=\"list-info\">\n  ✓ <b>Analysis</b> Comprehensive Risk Analysis\n</div>\n\n<div class=\"list-info\">\n  ✓ <b>Reports</b> Weekly Reports on Your Site's Activity\n</div>\n\n<div class=\"list-info\">\n  ✓ <b>Monitoring</b> Real-Time Monitoring via the Control Panel\n</div>",
+        "module": "plesk",
+        "paytype": "recurring",
+        "allowqty": 0,
+        "quantity_available": 0,
+        "pricing": {
+          "EUR": {
+            "prefix": "€",
+            "suffix": "EUR",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "11.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "110.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          },
+          "SEK": {
+            "prefix": "",
+            "suffix": "Kronor",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "117.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "1170.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          },
+          "USD": {
+            "prefix": "$",
+            "suffix": " USD",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "13.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "131.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          }
+        },
+        "customfields": {
+          "customfield": []
+        },
+        "configoptions": {
+          "configoption": []
+        }
+      },
+      {
+        "pid": 40,
+        "gid": 9,
+        "type": "hostingaccount",
+        "name": "BitNinja",
+        "slug": "bitninja",
+        "product_url": "https://my.krakenhosting.io/store/all-products/bitninja",
+        "description": "Ultimate security for your Linux server.",
+        "module": "plesk",
+        "paytype": "recurring",
+        "allowqty": 0,
+        "quantity_available": 0,
+        "pricing": {
+          "EUR": {
+            "prefix": "€",
+            "suffix": "EUR",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "11.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "110.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          },
+          "SEK": {
+            "prefix": "",
+            "suffix": "Kronor",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "117.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "1170.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          },
+          "USD": {
+            "prefix": "$",
+            "suffix": " USD",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "13.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "131.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          }
+        },
+        "customfields": {
+          "customfield": []
+        },
+        "configoptions": {
+          "configoption": []
+        }
+      },
+      {
+        "pid": 41,
+        "gid": 9,
+        "type": "hostingaccount",
+        "name": "Kraken Patchman",
+        "slug": "kraken-patchman",
+        "product_url": "https://my.krakenhosting.io/store/all-products/kraken-patchman",
+        "description": "<div class=\"list-info\">\n  ✓ <b>Security</b> Daily Malware Scanning with Automatic Removal\n</div>\n\n<div class=\"list-info\">\n  ✓ <b>Analysis</b> Comprehensive Risk Analysis\n</div>\n\n<div class=\"list-info\">\n  ✓ <b>Reports</b> Weekly Reports on Your Site's Activity\n</div>\n\n<div class=\"list-info\">\n  ✓ <b>Monitoring</b> Real-Time Monitoring via the Control Panel\n</div>",
+        "module": "plesk",
+        "paytype": "recurring",
+        "allowqty": 0,
+        "quantity_available": 0,
+        "pricing": {
+          "EUR": {
+            "prefix": "€",
+            "suffix": "EUR",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "11.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "110.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          },
+          "SEK": {
+            "prefix": "",
+            "suffix": "Kronor",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "117.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "1170.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          },
+          "USD": {
+            "prefix": "$",
+            "suffix": " USD",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "13.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "131.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          }
+        },
+        "customfields": {
+          "customfield": []
+        },
+        "configoptions": {
+          "configoption": []
+        }
+      },
+      {
+        "pid": 42,
+        "gid": 9,
+        "type": "hostingaccount",
+        "name": "Sectigo SSL Wildcard",
+        "slug": "sectigo-ssl-wildcard",
+        "product_url": "https://my.krakenhosting.io/store/all-products/sectigo-ssl-wildcard",
+        "description": "",
+        "module": "plesk",
+        "paytype": "recurring",
+        "allowqty": 0,
+        "quantity_available": 0,
+        "pricing": {
+          "EUR": {
+            "prefix": "€",
+            "suffix": "EUR",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "11.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "110.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          },
+          "SEK": {
+            "prefix": "",
+            "suffix": "Kronor",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "117.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "1170.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          },
+          "USD": {
+            "prefix": "$",
+            "suffix": " USD",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "13.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "131.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          }
+        },
+        "customfields": {
+          "customfield": []
+        },
+        "configoptions": {
+          "configoption": []
+        }
+      },
+      {
+        "pid": 43,
+        "gid": 9,
+        "type": "hostingaccount",
+        "name": "Managed Server",
+        "slug": "managed-server",
+        "product_url": "https://my.krakenhosting.io/store/all-products/managed-server",
+        "description": "",
+        "module": "plesk",
+        "paytype": "recurring",
+        "allowqty": 0,
+        "quantity_available": 0,
+        "pricing": {
+          "EUR": {
+            "prefix": "€",
+            "suffix": "EUR",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "11.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "110.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          },
+          "SEK": {
+            "prefix": "",
+            "suffix": "Kronor",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "117.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "1170.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          },
+          "USD": {
+            "prefix": "$",
+            "suffix": " USD",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "13.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "131.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          }
+        },
+        "customfields": {
+          "customfield": []
+        },
+        "configoptions": {
+          "configoption": []
+        }
+      },
+      {
+        "pid": 44,
+        "gid": 9,
+        "type": "hostingaccount",
+        "name": "Business VPN Plan",
+        "slug": "business-vpn-plan",
+        "product_url": "https://my.krakenhosting.io/store/all-products/business-vpn-plan",
+        "description": "",
+        "module": "plesk",
+        "paytype": "recurring",
+        "allowqty": 0,
+        "quantity_available": 0,
+        "pricing": {
+          "EUR": {
+            "prefix": "€",
+            "suffix": "EUR",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "11.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "110.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          },
+          "SEK": {
+            "prefix": "",
+            "suffix": "Kronor",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "117.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "1170.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          },
+          "USD": {
+            "prefix": "$",
+            "suffix": " USD",
+            "msetupfee": "0.00",
+            "qsetupfee": "0.00",
+            "ssetupfee": "0.00",
+            "asetupfee": "0.00",
+            "bsetupfee": "0.00",
+            "tsetupfee": "0.00",
+            "monthly": "13.00",
+            "quarterly": "-1.00",
+            "semiannually": "-1.00",
+            "annually": "131.00",
+            "biennially": "-1.00",
+            "triennially": "-1.00"
+          }
+        },
+        "customfields": {
+          "customfield": []
+        },
+        "configoptions": {
+          "configoption": []
+        }
+      }
+    ]
+  }
+}

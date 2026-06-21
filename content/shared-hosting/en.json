@@ -1,0 +1,96 @@
+{
+  "language": "en",
+  "hero": {
+    "title": "Up to 20x Faster",
+    "titleHighlight": "Shared Hosting",
+    "subtitle": "The best place to get secure, inexpensive shared web hosting services for bloggers, small-business owners, web designers, and developers. Get your website online and start building it right away.",
+    "ctaButton": "View plans",
+    "startingAt": "Starting at",
+    "price": "€6.99",
+    "period": "/mon",
+    "features": [
+      { "text": "99.99% Uptime Guarantee" },
+      { "text": "Free Real-Time Snapshot" },
+      { "text": "Free DDoS Protection" },
+      { "text": "24/7 Expert Support" }
+    ]
+  },
+  "pricing": {
+    "title": "Choose Your Shared Web Hosting Plan",
+    "subtitle": "Enjoy a risk-free experience with our superior 30-Day Money-Back Guarantee and budget friendly prices.",
+    "firstYear": "First Year",
+    "billingCycle": "Annual billing",
+    "managedText": "Managed WordPress",
+    "ctaButton": "Order now",
+    "plans": [
+      {
+        "name": "Shared Starter",
+        "description": "The ideal starting point into your digital journey",
+        "saveBadge": "You save 75%",
+        "price": "€0.9",
+        "renewal": "Then € 6.99/mo.",
+        "features": [
+          { "text": "Free domain" },
+          { "text": "1 website" },
+          { "text": "Website Builder" },
+          { "text": "3 email accounts" },
+          { "text": "50 GB SSD storage" },
+          { "text": "Daily backup" },
+          { "text": "SSL certificate" },
+          { "text": "One click installer" }
+        ]
+      },
+      {
+        "name": "Growster",
+        "description": "Your business is growing, and your website should too. The Growster plan is designed for those who have outgrown the basics and need more power",
+        "saveBadge": "You save 86%",
+        "price": "€20",
+        "renewal": "Then 11.99/mo.",
+        "features": [
+          { "text": "Free domain" },
+          { "text": "5 website" },
+          { "text": "Website Builder" },
+          { "text": "30 email accounts" },
+          { "text": "100 GB SSD storage" },
+          { "text": "Daily backup" },
+          { "text": "SSL certificate" },
+          { "text": "One click installer" }
+        ]
+      },
+      {
+        "name": "Entrepreneur",
+        "description": "Our Entrepreneur plan provides the professional foundation your growing business demands. It's balanced for performance and reliability, giving you the edge you need to stand out in a competitive market.",
+        "saveBadge": "You save 75%",
+        "price": "€50",
+        "renewal": "Then 16.99/mo.",
+        "features": [
+          { "text": "Free domain" },
+          { "text": "20 websites" },
+          { "text": "Website Builder" },
+          { "text": "50 email accounts" },
+          { "text": "200 GB SSD storage" },
+          { "text": "Daily backup" },
+          { "text": "SSL certificate" },
+          { "text": "One click installer" }
+        ]
+      },
+      {
+        "name": "Kraken",
+        "description": "Unrivaled power for elite projects. The Kraken is built for high-traffic and total performance. We provide the tools; you provide the vision.",
+        "saveBadge": "You save 75%",
+        "price": "€75",
+        "renewal": "Then 19.99/mo.",
+        "features": [
+          { "text": "Free domain" },
+          { "text": "50 websites" },
+          { "text": "Website Builder" },
+          { "text": "Unlimited email accounts" },
+          { "text": "250 GB SSD storage" },
+          { "text": "Daily backup" },
+          { "text": "SSL certificate" },
+          { "text": "One click installer" }
+        ]
+      }
+    ]
+  }
+}

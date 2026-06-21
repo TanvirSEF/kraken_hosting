@@ -1,0 +1,263 @@
+{
+    "VPSHero": {
+        "title": "VPS-hosting",
+        "subtitle": "Kör dina appar på nästa generations VPS-hosting med höghastighetsprestanda, flexibel skalning och root-nivå-kontroll. Idealisk för utvecklare och växande företag.",
+        "features": [
+            "99.99% upptidsgaranti",
+            "Gratis realtidsögonblicksbild",
+            "Gratis DDoS-skydd",
+            "24/7 experthjälp"
+        ],
+        "starting_at": "Från",
+        "price": "€9.90",
+        "period": "/mån*",
+        "cta_button": "Se planer",
+        "bottom_features": {
+            "bandwidth": "Obegränsad bandbredd och databaser",
+            "ddos": "Gratis DDoS-skydd",
+            "managed": "Hanterade servrar"
+        }
+    },
+    "VPSPricing": {
+        "title": "Bästa VPS-hostingplaner för varje projekt",
+        "subtitle": "Få den ideala mixen av prestanda, tillförlitlighet och värde med vår fullt hanterade VPS-hosting för alla dina projekt.",
+        "managed_server": "Hanterad server",
+        "order_now": "Beställ nu",
+        "plans": {
+            "basic": {
+                "name": "VPS Basic",
+                "description": "Perfekt prisvärd hosting för nybörjare.",
+                "price": "€9.90",
+                "period": "/mån",
+                "model": "Kraken-KVM-NVMe-2",
+                "original_price": "€9.90 - 1 månad",
+                "features": [
+                    "1 vCore @ 4.20+ GHz",
+                    "2GB RAM DDR5",
+                    "50 GB NVMe SSD",
+                    "1 IPv4 dedikerad IP",
+                    "Gratis SSL-certifikat",
+                    "Gratis 30-dagars pengarna-tillbaka"
+                ],
+                "bandwidth": "Obegränsad bandbredd 10 Gbit/s"
+            },
+            "business": {
+                "name": "VPS Business",
+                "description": "Kraftfull hosting byggd för medelstora företag.",
+                "price": "€12.99",
+                "period": "/mån",
+                "model": "Kraken-KVM-NVMe-3",
+                "original_price": "€13.00 - 1 månad",
+                "features": [
+                    "2 vCores @ 4.20+ GHz",
+                    "3GB RAM DDR5",
+                    "75 GB NVMe SSD",
+                    "1 IPv4 dedikerad IP",
+                    "Gratis SSL-certifikat",
+                    "Gratis 30-dagars pengarna-tillbaka"
+                ],
+                "bandwidth": "Obegränsad bandbredd 10 Gbit/s"
+            },
+            "growster": {
+                "name": "VPS Growster",
+                "description": "Avancerade resurser för expanderande projekt.",
+                "price": "€17.99",
+                "period": "/mån",
+                "model": "Kraken-KVM-NVMe-4",
+                "original_price": "€17.99 - 1 månad",
+                "features": [
+                    "2 vCores @ 4.20+ GHz",
+                    "4GB RAM DDR5",
+                    "100 GB NVMe SSD",
+                    "1 IPv4 dedikerad IP",
+                    "Gratis SSL-certifikat",
+                    "Gratis 30-dagars pengarna-tillbaka"
+                ],
+                "bandwidth": "Obegränsad bandbredd 10 Gbit/s"
+            },
+            "kraken_one": {
+                "name": "VPS Kraken one",
+                "description": "Den ultimata VPS-nivån med maximala resurser",
+                "price": "€32.00",
+                "period": "/mån",
+                "model": "Kraken-KVM-NVMe-8",
+                "original_price": "€32.00 - 1 månad",
+                "features": [
+                    "4 vCores @ 4.20+ GHz",
+                    "8GB RAM DDR5",
+                    "200 GB NVMe SSD",
+                    "1 IPv4 dedikerad IP",
+                    "Gratis SSL-certifikat",
+                    "Gratis 30-dagars pengarna-tillbaka"
+                ],
+                "bandwidth": "Obegränsad bandbredd 10 Gbit/s"
+            }
+        },
+        "bottom_cta": {
+            "title": "Behöver du mer kraft? Kolla in våra dedikerade servrar",
+            "subtitle": "Uppgradera till dedikerad VM-prestanda med höghastighets 4.3 GHz CPUer och fler resurser för tunga arbetsbelastningar.",
+            "button": "Dedikerade Servrar"
+        }
+    },
+    "VPSFeatures": {
+        "title": "Skala globalt med högpresterande VPS-hosting",
+        "subtitle": "Uppnå världsomspännande räckvidd med infrastruktur engineerad för maximal hastighet och kompromisslös tillförlitlighet. Våra flexibla VPS-lösningar säkerställer en sömlös digital upplevelse för dina användare, oavsett var de befinner sig.",
+        "cards": [
+            {
+                "title": "Företagsklassad prestanda.",
+                "description": "Distribuera arbetsbelastningar på kraftfull VPS-infrastruktur byggd för konsistens, hastighet och hög tillgänglighet.",
+                "image": "/images/vps/VPS (1).svg",
+                "alt": "Företagsklassad prestanda"
+            },
+            {
+                "title": "Boosta din SEO-prestanda",
+                "description": "Snabbare servrar betyder bättre SEO-rankningar, förbättrad användarupplevelse och mer global trafik.",
+                "image": "/images/vps/VPS (2).svg",
+                "alt": "Boosta SEO"
+            },
+            {
+                "title": "Obegränsad bandbredd",
+                "description": "Det finns inga gränser på mängden trafik din hostade webbplats eller app kan ta emot. Allt vi ber om är att du följer vår obegränsade policy.",
+                "image": "/images/vps/VPS (3).svg",
+                "alt": "Obegränsad bandbredd"
+            },
+            {
+                "title": "Blixtrande WordPress-prestanda och hastighet",
+                "description": "Få en omfattande WordPress-prestandalösning som dramatiskt snabbar upp dina webbplatser. Kraftfull caching, PHP-versionskontroll och mer!",
+                "image": "/images/vps/VPS (4).svg",
+                "alt": "Blixtrande prestanda"
+            },
+            {
+                "title": "Gratis SSL-certifikat",
+                "description": "Vi tillhandahåller ett gratis 'Let's Encrypt' SSL-certifikat, som omedelbart förbättrar SEO med Google.",
+                "image": "/images/vps/ssl.svg",
+                "alt": "Gratis SSL"
+            },
+            {
+                "title": "Säkerhet och uppdateringar",
+                "description": "Vi uppdaterar automatiskt dina instanser och deras tillägg till den senaste versionen och patchar mot vanliga säkerhetsproblem.",
+                "image": "/images/vps/security.svg",
+                "alt": "Säkerhet"
+            },
+            {
+                "title": "Pengarna-tillbaka-garanti",
+                "description": "Prova vår hosting riskfritt. Om det inte är rätt för dig, få en fullständig återbetalning inom 30 dagar.",
+                "image": "/images/vps/money-back.svg",
+                "alt": "Pengarna-tillbaka"
+            }
+        ]
+    },
+    "VPSDetailedFeatures": {
+        "migration": {
+            "floating_text": "Wow det var enkelt...",
+            "title": "Gratis migreringstjänster",
+            "description": "Din webbplats kan nu flyttas gratis till Kraken Hosting. Du kommer att få individualiserad service från vår personal. Med minsta möjliga störning på din webbplats och e-posttjänster kopieras allt som är associerat med din webbplats perfekt, installeras om och konfigureras om på din nya server."
+        },
+        "support": {
+            "title": "24/7 live-support",
+            "description": "Kämpar du? Våra hosting-proffs finns tillgängliga för att hjälpa dig via live-chatt. Oavsett om det är första gången du ställer in eller om ett problem behöver lösas, kan vi hjälpa med alla VPS-hosting-krav som kan uppstå. Kontakta oss nu och låt oss göra webbhosting-processen enkel!"
+        }
+    },
+    "VPSVisionSection": {
+        "title": "Släpp loss din vision. Vi sköter resten.",
+        "subtitle": "Vi vet att säkerhet och integritet är viktigt för dig. Det är därför Kraken Hosting har tänkt på absolut allt, så att du, vår kund, kan fokusera på det du gör bäst: din vision, dina försäljningar, ditt budskap. Låt oss ta hand om din webbplats, webbhosting och allt däremellan.",
+        "banner": {
+            "title": "Migrera till den perfekta VPS-hostingen gratis!",
+            "description": "Allt som är associerat med din webbplats kopieras perfekt, installeras om och konfigureras om på din nya server, med minsta möjliga påverkan på dina webbplats- och e-posttjänster.",
+            "cta_button": "Välj plan",
+            "guarantee": "30 dagars pengarna-tillbaka-garanti"
+        }
+    },
+    "VPSFAQ": {
+        "title": "Vanliga frågor om <span class=\"text-[#bff747]\">VPS</span>",
+        "items": [
+            {
+                "question": "Vad är en VPS (Virtual Private Server)?",
+                "answer": "En VPS är en virtualiserad server som fungerar som en dedikerad server i en delad hosting-miljö. Den ger dig dedikerade resurser, root-åtkomst och mer kontroll än delad hosting, till en bråkdel av kostnaden för en dedikerad server."
+            },
+            {
+                "question": "Ska jag välja VPS eller delad hosting?",
+                "answer": "Välj VPS om du behöver mer kraft, kontroll och dedikerade resurser. VPS är idealiskt för växande webbplatser, resurskrävande applikationer, eller när du behöver root-åtkomst. Delad hosting är bättre för små webbplatser med låg trafik."
+            },
+            {
+                "question": "Vilka är fördelarna med VPS jämfört med delad hosting?",
+                "answer": "VPS erbjuder dedikerade resurser, bättre prestanda, förbättrad säkerhet, root-åtkomst, anpassad mjukvaruinstallation och större skalbarhet jämfört med delad hosting."
+            },
+            {
+                "question": "Varför ska jag välja VPS istället för att sätta upp min egen privata dedikerade server?",
+                "answer": "VPS är mer kostnadseffektivt, enklare att hantera och kräver inget hårdvaruunderhåll. Du får liknande fördelar som en dedikerad server utan de höga kostnaderna och den tekniska komplexiteten."
+            },
+            {
+                "question": "Hur mycket kostar VPS-hosting?",
+                "answer": "VPS-hosting hos Kraken Hosting börjar till konkurrenskraftiga priser och skalas baserat på de resurser du behöver. Kolla vår prissida för aktuella planer och specialerbjudanden."
+            },
+            {
+                "question": "Ingår månatligt hantering i planen?",
+                "answer": "Ja! Våra hanterade VPS-planer inkluderar serverövervakning, säkerhetsuppdateringar, regelbundna backups och 24/7 teknisk support för att hålla din server igång smidigt."
+            },
+            {
+                "question": "Vilken typ av VPS-hantering tillhandahåller Kraken Hosting?",
+                "answer": "Vi erbjuder fullt hanterad VPS-hosting som inkluderar serverinstallation, säkerhetshärdning, mjukvaruuppdateringar, övervakning och proaktiv problemlösning."
+            },
+            {
+                "question": "Kan jag installera anpassad programvara på min virtuella serverhosting?",
+                "answer": "Absolut! Med root-åtkomst på din VPS kan du installera och konfigurera all programvara, applikationer eller kontrollpaneler som ditt projekt kräver."
+            },
+            {
+                "question": "Vad gör Kraken hosting till den bästa VPS-hostingleverantören?",
+                "answer": "Vi erbjuder högpresterande NVMe-lagring, företagsklassad hårdvara, 99.9% upptidsgaranti, gratis migrering, 24/7 experthjälp och konkurrenskraftiga priser."
+            },
+            {
+                "question": "Vilka ytterligare funktioner bör jag leta efter hos VPS-leverantörer?",
+                "answer": "Leta efter SSD/NVMe-lagring, skalningsalternativ, backup-lösningar, DDoS-skydd, flera datacenterplatser och kunnig kundsupport."
+            },
+            {
+                "question": "Vad är KVM? Vilka är fördelarna med KVM?",
+                "answer": "KVM (Kernel-based Virtual Machine) ger full virtualisering med dedikerade resurser, bättre isolering och möjlighet att köra valfritt operativsystem. Det erbjuder överlägsen prestanda och säkerhet jämfört med containerbaserad virtualisering."
+            },
+            {
+                "question": "Är port 25 öppen på Kraken Hosting VPS-hostingplaner?",
+                "answer": "Av säkerhetsskäl är port 25 blockerad som standard för att förhindra skräppost. Om du behöver det för legitima e-posttjänster, kontakta vårt supportteam för att diskutera alternativ."
+            }
+        ]
+    },
+    "VPSDeployment": {
+        "title": "Virtuell privat server med snabb OS- och app-distribution",
+        "subtitle": "Installera ditt föredragna operativsystem, förkonfigurerade appar eller kontrollpaneler, eller ladda upp din egen ISO för fullständig flexibilitet med bara några klick.",
+        "tabs": {
+            "applications": "Applikationer",
+            "plain_os": "Vanligt OS",
+            "control_panel": "Kontrollpanel"
+        },
+        "applications": [
+            { "name": "Laravel", "icon": "https://cdn.simpleicons.org/laravel/FF2D20" },
+            { "name": "Woo Commerce", "icon": "https://cdn.simpleicons.org/woocommerce/96588A" },
+            { "name": "Docker", "icon": "https://cdn.simpleicons.org/docker/2496ED" },
+            { "name": "N8N", "icon": "https://cdn.simpleicons.org/n8n/EA4B71" },
+            { "name": "VS Code", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" },
+            { "name": "Git Lab", "icon": "https://cdn.simpleicons.org/gitlab/FC6D26" },
+            { "name": "Wordpress", "icon": "https://cdn.simpleicons.org/wordpress/21759B" },
+            { "name": "Discourse", "icon": "https://cdn.simpleicons.org/discourse/FFF9AE" }
+        ],
+        "plain_os": [
+            { "name": "Ubuntu", "icon": "https://cdn.simpleicons.org/ubuntu/E95420" },
+            { "name": "Debian", "icon": "https://cdn.simpleicons.org/debian/A81D33" },
+            { "name": "CentOS", "icon": "https://cdn.simpleicons.org/centos/262577" },
+            { "name": "Fedora", "icon": "https://cdn.simpleicons.org/fedora/51A2DA" },
+            { "name": "Rocky Linux", "icon": "https://cdn.simpleicons.org/rockylinux/10B981" },
+            { "name": "Alma Linux", "icon": "https://cdn.simpleicons.org/almalinux/0F4266" },
+            { "name": "Arch Linux", "icon": "https://cdn.simpleicons.org/archlinux/1793D1" },
+            { "name": "OpenSUSE", "icon": "https://cdn.simpleicons.org/opensuse/73BA25" }
+        ],
+        "control_panel": [
+            { "name": "cPanel", "icon": "https://cdn.simpleicons.org/cpanel/FF6C2C" },
+            { "name": "Plesk", "icon": "https://cdn.simpleicons.org/plesk/52BBE6" },
+            { "name": "DirectAdmin", "icon": "https://cdn.simpleicons.org/directus/64F" },
+            { "name": "CyberPanel", "icon": "https://cdn.simpleicons.org/cpanel/00D4AA" },
+            { "name": "Webmin", "icon": "https://cdn.simpleicons.org/webmin/7DA0D0" },
+            { "name": "CloudPanel", "icon": "https://cdn.simpleicons.org/icloud/3693F3" },
+            { "name": "VirtualMin", "icon": "https://cdn.simpleicons.org/v/8B5CF6" },
+            { "name": "HestiaCP", "icon": "https://cdn.simpleicons.org/homeassistant/A855F7" }
+        ]
+    }
+}

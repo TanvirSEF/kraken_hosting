@@ -1,0 +1,73 @@
+{
+  "language": "en",
+  "hero": {
+    "title": "Managed WordPress",
+    "titleHighlight": "Hosting",
+    "subtitle": "Take your website to the next level with our LiteSpeed WordPress Hosting plans and experience our 5x faster loading times than competing services. our WP hosting solutions are precisely built to maximize speed and performance.",
+    "ctaButton": "View plans",
+    "price": "€11.00",
+    "period": "per year",
+    "originalPrice": "€54.00 per year",
+    "features": [
+      { "text": "99.99% Uptime Guarantee" },
+      { "text": "Enjoy Unlimited Bandwidth" },
+      { "text": "Free DDoS Protection" },
+      { "text": "24/7 Expert Support" }
+    ]
+  },
+  "pricing": {
+    "title": "Choose the Best Managed WordPress Hosting Plan",
+    "subtitle": "Grow your business with WordPress's hassle-free, reliable performance.",
+    "managedServer": "Managed server",
+    "ctaButton": "Order now",
+    "plans": [
+      {
+        "name": "Webhosting Basic",
+        "description": "The ideal starting point into WordPress hosting!",
+        "price": "€1.00 per year",
+        "originalPrice": "€54.00 per year",
+        "features": [
+          { "text": "5 Website" },
+          { "text": "30 GB NVMe SSD" },
+          { "text": "Free WordPress Manager" },
+          { "text": "10 Email Accounts" },
+          { "text": "WordPress Acceleration" },
+          { "text": "WP-CLI" },
+          { "text": "2 Databases" }
+        ]
+      },
+      {
+        "name": "Webhosting Starter",
+        "description": "Strong hosting built for medium businesses.",
+        "price": "€5.00 per year",
+        "originalPrice": "€110.00 per year",
+        "features": [
+          { "text": "50 Websites" },
+          { "text": "100 GB NVMe SSD" },
+          { "text": "Free WordPress Manager" },
+          { "text": "Free Emails" },
+          { "text": "WordPress Acceleration" },
+          { "text": "WordPress Multisite" },
+          { "text": "WP-CLI" },
+          { "text": "Unlimited Databases" }
+        ]
+      },
+      {
+        "name": "Webhosting Growster",
+        "description": "Advanced resources for expanding projects.",
+        "price": "€32.00 per year",
+        "originalPrice": "€220.00 per year",
+        "features": [
+          { "text": "100 Websites" },
+          { "text": "500 GB NVMe SSD" },
+          { "text": "Free WordPress Manager" },
+          { "text": "Free Emails" },
+          { "text": "WordPress Acceleration" },
+          { "text": "WordPress Multisite" },
+          { "text": "WP-CLI" },
+          { "text": "Unlimited Databases" }
+        ]
+      }
+    ]
+  }
+}

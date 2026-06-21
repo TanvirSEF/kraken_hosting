@@ -1,0 +1,58 @@
+{
+  "language": "en",
+  "hero": {
+    "title": "About KrakenHosting",
+    "description": "KrakenHosting has gradually evolved into a leading player in offshore web hosting. By collaborating closely with industry-leading partners, we ensure our customers always have access to the most cutting-edge technology in the web hosting industry.",
+    "whyChooseTitle": "Why Choose KrakenHosting?",
+    "features": [
+      { "text": "Leading offshore web hosting provider" },
+      { "text": "Identity, server & network protection" },
+      { "text": "Global multi-datacenter redundancy" },
+      { "text": "Privacy-focused hosting infrastructure" },
+      { "text": "24/7/365 managed expert support" }
+    ]
+  },
+  "mission": {
+    "title": "Our Mission: Protection And Peace Of Mind",
+    "description": "Our core philosophy is built on providing the highest possible level of protection to all our offshore customers. We prioritize identity protection, server security, and network protection in every aspect of our products and services."
+  },
+  "support": {
+    "title": "24/7 Expert Support, 365 Days A Year",
+    "description": "Through our 24/7 Managed Services program we deliver professional, expert-level support for all emergency situations.",
+    "cards": [
+      {
+        "title": "Real Support Operators",
+        "description": "Instant access to real engineers—no bots, no queues."
+      },
+      {
+        "title": "Ticketing System",
+        "description": "Track every request from open to resolution in real time."
+      },
+      {
+        "title": "Live Chat",
+        "description": "Get instant answers from our support agents directly via our Live Chat."
+      }
+    ]
+  },
+  "stats": {
+    "cards": [
+      {
+        "title": "2500+ Clients",
+        "description": "More than 2500 customers worldwide trust KrakenHosting for secure offshore hosting services."
+      },
+      {
+        "title": "8 Global Datacenters",
+        "description": "Eight worldwide data centers delivering high availability, redundancy, and performance."
+      },
+      {
+        "title": "99.9% Uptime SLA",
+        "description": "Guaranteed uptime with service level agreement — reliable infrastructure ensuring your services stay online."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Let's Secure Your Infrastructure",
+    "description": "KrakenHosting does not just deliver hosting; we deliver a reliable, secure, and globally redundant platform for your business success.",
+    "buttonText": "Contact Us"
+  }
+}

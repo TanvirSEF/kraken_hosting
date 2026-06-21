@@ -1,0 +1,68 @@
+{
+    "ManagedServerMetadata": {
+        "title": "Hanterad server - Kraken Hosting",
+        "description": "Kraken 360: Hanterad säkerhet och underhåll för din digitala närvaro."
+    },
+    "ManagedServerHero": {
+        "title": "Kraken 360: Hanterad säkerhet och underhåll",
+        "description": "Vi hanterar inte bara din server – vi tar hand om hela din digitala närvaro. De flesta leverantörer stannar vid serverdörren, men vi går hela vägen för att säkerställa din framgång. Med Kraken 360 hanterar vi inte bara din server, vi proaktivt skyddar och underhåller hela din digitala närvaro.",
+        "features": {
+            "managed_security": {
+                "title": "Hanterad säkerhet och underhåll",
+                "description": "Vi hanterar allt från omedelbara säkerhetspatchar till manuella WordPress-temuppdateringar."
+            },
+            "proactive_protection": {
+                "title": "Proaktivt skydd",
+                "description": "Kontinuerlig övervakning av skadlig programvara håller din webbplats säker från utvecklande hot."
+            },
+            "focus_business": {
+                "title": "Fokusera på ditt företag",
+                "description": "Vi hanterar allt tekniskt tungt arbete så att du kan spendera din tid där det viktigast."
+            },
+            "simple_interface": {
+                "title": "Enkelt gränssnitt",
+                "description": "Det enkla och eleganta gränssnittet låter dig bemästra Kraken 360 på nolltid"
+            }
+        }
+    },
+    "ManagedServerHowItWorks": {
+        "title": "Vad du får med Kraken 360 hanterad säkerhet och underhåll",
+        "blocks": {
+            "installation_support": {
+                "title": "Installationssupport",
+                "description": "Vi hjälper till med hela installationen, inklusive att bygga namnservrar, installera servern enligt dina specifika behov och konfigurera SSL, Apache, IIS och PHP/.NET-funktioner. Vi ställer också in ytterligare brandväggar, säkerhetstillägg och utgående SMTP-filter."
+            },
+            "monitoring_maintenance": {
+                "title": "24/7 övervakning och underhåll",
+                "description": "Vi övervakar din digitala närvaro 24/7 med vårt avancerade övervakningssystem, och om ett problem uppstår, fixar vi det omedelbart. Om servern till exempel slutar svara på port 80 och dina webbplatser går ner, våra teknikervarnas omedelbart för att felsöka och lösa problemet – dag eller natt. Med andra ord är din digitala närvaro vår prioritet 365 dagar om året."
+            },
+            "software_upgrades": {
+                "title": "Programvaruuppgraderingar",
+                "description": "Vi tar fullt ansvar för programvaran som levereras med din server, som cPanel, Plesk och OS-distributioner, och säkerställer att dessa alltid uppdateras till de senaste versionerna så snart de släpps."
+            },
+            "support": {
+                "title": "Kraken 360-support",
+                "description": "Du kan nå en av våra tekniker direkt när som helst via vårt telefonsupport eller webbchatt. Detta säkerställer att du hoppar över standardsupportkön och omedelbart talar med en expert om du har frågor eller funderingar angående din server, programvara eller webbplats."
+            }
+        }
+    },
+    "ManagedServerQuestions": {
+        "title": "Frågor om Kraken 360: Hanterad säkerhet och underhåll?",
+        "subtitle": "Fyll i formuläret nedan så kommer en av våra säljare att kontakta dig omedelbart.",
+        "left_content": {
+            "title": "Höj din infrastruktur med Kraken 360",
+            "subtitle": "Expert-hantering. Oöverträffad säkerhet. Garanterad trygghet.",
+            "description": "I en värld där digitala hot utvecklas varje sekund är det inte nog med en server – du behöver en fästning. De flesta leverantörer stannar vid hårdvaran, men vi tar full kontroll över ditt digitala ekosystem. Med Kraken 360 köper du inte bara en tjänst; du får ett dedikerat team av elittekniker som är engagerade i din upptid och säkerhet."
+        },
+        "pricing_card": {
+            "header": "Kom igång nu – Maximal säkerhet för endast €40 /månad",
+            "card_title": "Hanterad server",
+            "card_description": "Komplett hanterad tjänst för din server. Installation, övervakning, 24/7 teknisk support och uppdateringar.",
+            "price_prefix": "Från.",
+            "price_value": "€40",
+            "price_suffix": "/månad",
+            "dropdown_label": "1 månad - €40",
+            "button": "Beställ nu"
+        }
+    }
+}

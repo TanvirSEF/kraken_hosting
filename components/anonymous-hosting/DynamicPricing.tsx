@@ -1,0 +1,270 @@
+/**
+ * DynamicAnonymousPricing Component
+ * Dynamic pricing grid for anonymous hosting that integrates with WHMCS API
+ * 
+ * CURRENCY FIX: All cart URLs now include the currency parameter to ensure
+ * the checkout currency matches the displayed price currency.
+ */
+
+"use client";
+
+import { useState } from "react";
+import { FadeIn } from "@/components/ui/FadeIn";
+import { usePricing } from "@/hooks/usePricing";
+import { PricingSkeleton } from "@/components/pricing/PricingSkeleton";
+import { InlinePricingError } from "@/components/pricing/PricingError";
+import { getCheckoutUrl } from "@/lib/currency-utils";
+
+// Hardcoded card subtitles (descriptions)
+const PLAN_SUBTITLES: Record<string, string> = {
+  "kraken starter": "Entry-level anonymity for those who value privacy above all else. Deeply hidden, highly secure, and perfectly out of reach.",
+  "kraken grow": "Built for those who need a deeper layer of protection. A high-pressure environment that keeps your data safe and your site resilient against any threat.",
+  "kraken bigger": "Built for those who need a deeper layer of protection. A high-pressure environment that keeps your data safe and your site resilient against any threat.",
+};
+
+const getPlanSubtitle = (planName: string): string =>
+  PLAN_SUBTITLES[planName.toLowerCase().trim()] ?? "";
+
+interface DynamicAnonymousPricingProps {
+  gid: number;
+  currency?: string;
+  uiText: {
+    title: string;
+    subtitle: string;
+    managed_server: string;
+    order_now: string;
+  };
+  context?: string;
+  enableDynamicPricing?: boolean;
+  /** Max number of plans to display. If set, only the first N plans are shown. */
+  maxPlans?: number;
+}
+
+export const DynamicAnonymousPricing = ({
+  gid,
+  currency = "EUR",
+  uiText,
+  context = "anonymous",
+  enableDynamicPricing = true,
+  maxPlans,
+}: DynamicAnonymousPricingProps) => {
+  const { plans, loading, error, refetch } = usePricing({
+    gid,
+    currency,
+    enabled: enableDynamicPricing,
+    context,
+  });
+
+  const [isYearly, setIsYearly] = useState(false);
+
+  // Check if any plan has valid annual pricing (> 0)
+  // If no plans have annual pricing, hide the Yearly toggle
+  const hasAnyAnnualPricing = plans.some(
+    (plan) => plan.annualPrice && parseFloat(plan.annualPrice) > 0
+  );
+
+  // Filter plans based on selected billing cycle
+  // Only show plans that have valid pricing for the selected cycle
+  let visiblePlans = isYearly
+    ? plans.filter((plan) => plan.annualPrice && parseFloat(plan.annualPrice) > 0)
+    : plans;
+  if (maxPlans != null && maxPlans > 0) {
+    visiblePlans = visiblePlans.slice(0, maxPlans);
+  }
+
+  // Show loading skeleton
+  if (loading && plans.length === 0) {
+    return (
+      <section className="relative w-full bg-[#13191d] py-20 lg:py-32">
+        <div className="w-[90%] md:w-[85%] lg:w-[75%] mx-auto container-ultrawide relative z-10">
+          <PricingSkeleton count={3} />
+        </div>
+      </section>
+    );
+  }
+
+  // Show error when API fails
+  if (error) {
+    return (
+      <section className="relative w-full bg-[#13191d] py-20 lg:py-32">
+        <div className="w-[90%] md:w-[85%] lg:w-[75%] mx-auto container-ultrawide relative z-10">
+          <InlinePricingError message={error} onRetry={refetch} />
+        </div>
+      </section>
+    );
+  }
+
+  return (
+    <section id="pricing" className="relative w-full bg-[#13191d] py-20 lg:py-32">
+      <div className="w-[90%] lg:w-[85%] mx-auto container-ultrawide relative z-10">
+        {/* Section Header */}
+        <FadeIn
+          direction="up"
+          duration={600}
+          className="text-center mb-12 lg:mb-16 space-y-4 relative z-20"
+        >
+          <h2 className="font-bold leading-tight text-3xl md:text-4xl lg:text-5xl text-white">
+            {uiText.title}
+          </h2>
+          <p className="text-gray-400 text-sm lg:text-base xl:text-lg max-w-2xl mx-auto">
+            {uiText.subtitle}
+          </p>
+        </FadeIn>
+
+        {/* Billing Toggle - Only show if at least one plan has annual pricing */}
+        {hasAnyAnnualPricing && (
+          <div className="flex justify-center mb-8">
+            <div className="inline-flex bg-[#1a1f26] rounded-full p-1 border border-gray-700">
+              <button
+                onClick={() => setIsYearly(false)}
+                className={`px-6 py-2 rounded-full text-sm font-medium transition-all ${
+                  !isYearly
+                    ? "bg-[#BFF747] text-[#13191d]"
+                    : "text-gray-400 hover:text-white"
+                }`}
+              >
+                Monthly
+              </button>
+              <button
+                onClick={() => setIsYearly(true)}
+                className={`px-6 py-2 rounded-full text-sm font-medium transition-all ${
+                  isYearly
+                    ? "bg-[#BFF747] text-[#13191d]"
+                    : "text-gray-400 hover:text-white"
+                }`}
+              >
+                Yearly
+              </button>
+            </div>
+          </div>
+        )}
+
+        <div className={maxPlans === 3 ? "flex justify-center" : ""}>
+          <div className={`grid grid-cols-1 md:grid-cols-2 gap-6 items-start grid-rows-[repeat(6,auto)] md:grid-rows-[repeat(12,auto)] lg:grid-rows-[repeat(6,auto)] ${maxPlans === 3 ? "lg:grid-cols-3 lg:w-3/4" : "lg:grid-cols-4"}`}>
+          {visiblePlans.map((plan, index) => {
+            const isLastPlan = index === visiblePlans.length - 1;
+
+            const cardBg = isLastPlan
+              ? "bg-gradient-to-r from-[#BFF747] to-[#86efac]"
+              : "bg-[#000000]";
+            const titleColor = isLastPlan
+              ? "text-[#13191d]"
+              : "text-[#BFF747]";
+            const priceColor = isLastPlan
+              ? "text-[#13191d]"
+              : "text-[#BFF747]";
+            const featureBulletColor = isLastPlan
+              ? "bg-[#13191d]"
+              : "bg-white";
+            const featureTextColor = isLastPlan
+              ? "text-[#13191d]/90"
+              : "text-gray-300";
+            const periodTextColor = isLastPlan
+              ? "text-[#13191d]/80"
+              : "text-gray-400";
+            const billingTextColor = isLastPlan
+              ? "text-[#13191d]/70"
+              : "text-gray-500";
+            const cardBorder = isLastPlan
+              ? "border-0"
+              : "border border-[#1f2937]";
+            const progressBarBg = isLastPlan
+              ? "bg-[#13191d]/20"
+              : "bg-white/20";
+            const progressBarFill = isLastPlan
+              ? "bg-[#13191d]"
+              : "bg-gradient-to-r from-[#BFF747] to-[#86efac]";
+            const managedTextColor = isLastPlan
+              ? "text-[#13191d]/80"
+              : "text-[#BFF747]";
+
+            return (
+              <FadeIn
+                key={plan.id || index}
+                delay={index * 100}
+                direction="up"
+                duration={600}
+                className={`${cardBg} ${cardBorder} w-full rounded-2xl p-6 grid grid-rows-subgrid row-span-6 h-full relative overflow-hidden group shadow-lg shadow-black/20`}
+              >
+                {/* Header - Plan Name */}
+                <div className="mb-2">
+                  <h3 className={`text-xl lg:text-2xl font-bold ${titleColor}`}>
+                    {plan.name}
+                  </h3>
+                </div>
+
+                {/* Subtitle (hardcoded) */}
+                <p className={`text-sm leading-relaxed ${isLastPlan ? "text-[#13191d]/80" : "text-gray-300"} mb-4`}>
+                  {getPlanSubtitle(plan.name)}
+                </p>
+
+                {/* Progress Bar Divider */}
+                <div className="flex justify-end items-end pb-4">
+                  <div className={`w-5/14 h-4 rounded-full ${progressBarBg} overflow-hidden`}>
+                    <div 
+                      className={`h-full rounded-full ${progressBarFill} w-full`}
+                    />
+                  </div>
+                </div>
+
+                {/* Pricing */}
+                <div className="mb-6">
+                  <div className="flex items-baseline gap-1">
+                    <span className={`text-4xl lg:text-5xl font-bold ${priceColor}`}>
+                      {isYearly
+                        ? (plan.annualFormattedPrice || plan.formattedPrice)
+                        : (plan.monthlyFormattedPrice || plan.formattedPrice)
+                      }
+                    </span>
+                    <span className={`text-sm font-medium ${periodTextColor}`}>
+                      {isYearly ? '/Year' : '/Month'}
+                    </span>
+                  </div>
+                  <p className={`text-xs ${billingTextColor} mt-1`}>
+                    {isYearly ? 'Billed annually' : 'Billed monthly'}
+                  </p>
+                </div>
+
+                {/* Features */}
+                <div className="mb-8">
+                  <ul className="space-y-3">
+                    {plan.features.map((feature: string, idx: number) => (
+                      <li
+                        key={idx}
+                        className={`flex items-start gap-3 text-sm ${featureTextColor}`}
+                      >
+                        <span
+                          className={`mt-1.5 w-1.5 h-1.5 rounded-full flex-shrink-0 ${featureBulletColor}`}
+                        />
+                        <span>{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* Action Button */}
+                <div className="self-end space-y-3 text-center">
+                  <p className={`text-xs font-medium ${managedTextColor}`}>
+                    {uiText.managed_server}
+                  </p>
+                  <a
+                    href={getCheckoutUrl(plan.pid, plan.productUrl, currency)}
+                    className={`block w-full py-3 lg:py-4 rounded-xl font-bold text-sm lg:text-base text-center transition-all duration-200
+                      ${isLastPlan
+                        ? "bg-[#13191d] text-[#BFF747] hover:bg-black"
+                        : "border border-[#abb1b1] bg-transparent text-[#BFF747] hover:border-[#BFF747]"
+                      }
+                    `}
+                  >
+                    {uiText.order_now}
+                  </a>
+                </div>
+              </FadeIn>
+            );
+          })}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};

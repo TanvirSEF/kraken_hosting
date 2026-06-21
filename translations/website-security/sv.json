@@ -1,0 +1,66 @@
+{
+    "WebsiteSecurityMetadata": {
+        "title": "Webbplatssäkerhet - Kraken Hosting",
+        "description": "Skydda din server med BitNinja AI-driven säkerhet."
+    },
+    "WebsiteSecurityHero": {
+        "title": "BitNinja AI-driven säkerhet för",
+        "description": "Moln, VPS och dedikerade servrar. Övervakar och skyddar din server 24/7 från DDoS, skadlig programvara, attacker och andra hot till din webbplats!",
+        "features": {
+            "complete_security": {
+                "title": "Komplett serversäkerhet",
+                "description": "Hantera hela din servers säkerhet från BitNinjas enkla kontrollpanel"
+            },
+            "total_control": {
+                "title": "Full kontroll",
+                "description": "Övervaka svartlistade och vitlistade IP-adresser i realtid och lägg enkelt till dina egna."
+            },
+            "full_visibility": {
+                "title": "Full synlighet och kontroll",
+                "description": "Visa loggar för alla attacker, intrångsförsök och mer på din server"
+            },
+            "simple_interface": {
+                "title": "Enkelt gränssnitt",
+                "description": "Det enkla och eleganta gränssnittet låter dig bemästra Patchman på nolltid"
+            }
+        }
+    },
+    "HowItWorks": {
+        "title": "Hur fungerar BitNinja?",
+        "blocks": {
+            "easy_start": {
+                "title": "Lätt att komma igång",
+                "description": "BitNinja börjar skydda din server omedelbart utan behov av komplicerade installationsprocedurer. Så snart det är installerat kommer det att eliminera 99% av alla attacker, brute force-försök och DDoS-hot som din server utsätts för dagligen."
+            },
+            "integrated_products": {
+                "title": "Integrerade produkter",
+                "description": "Denna användarvänliga säkerhetssvit ger det mest omfattande verktygset för att hålla skadlig programvara, DDoS, spam, XSS, script-injektion, enumering, brute force, automatiserade attacker och virus borta. Denna fullstackproduktlinje kommer att skydda dina moln, virtuella och dedikerade servrar mot alla interna och externa hot."
+            },
+            "smart_system": {
+                "title": "Ett smart säkerhetssystem för din server",
+                "description": "BitNinja ökar din servers skyddskapacitet genom maskininlärning. Med BitNinja installerat på servrar över hela världen lär sig dessa system av varandra och patchar kontinuerligt sina egna tjänster automatiskt. Detta skapar ett globalt försvarsnätverk som ständigt uppdaterar och förbättrar sig själv. Följaktligen skyddar detta inte bara din server – det hjälper också till att göra andra servrar runt om i världen säkrare."
+            }
+        }
+    },
+    "WhyChoose": {
+        "title": "Sluta oroa dig för cyberhot och börja fokusera på ditt företag.",
+        "description": "I dagens digitala landskap är det inte en fråga om din server kommer att bli attackerad, utan när. BitNinja erbjuder ett kraftfullt, 'allt-i-ett' försvarssystem som ger din server det ultimata skyddet den förtjänar. Genom att kombinera avancerad maskininlärning med ett globalt nätverk av säkerhetsdata, ligger BitNinja alltid ett steg före hackare 24/7.",
+        "subtitle": "Varför välja BitNinja för din server?",
+        "bullets": [
+            "Omedelbar trygghet: Från installationsögonblicket börjar BitNinja neutralisera 99% av alla automatiserade attacker, brute force-försök och DDoS-hot.",
+            "Global intelligens: Dra nytta av ett världsomspännande försvarsnätverk. När ett nytt hot upptäcks på en server immuniseras omedelbart hela nätverket.",
+            "Enkelt hantering: Inga komplexa konfigurationer eller säkerhetsexpertis krävs. Allt hanteras via en elegant, intuitiv kontrollpanel.",
+            "Prestanda först: Kraftfull säkerhet behöver inte vara tung. BitNinja är optimerat för att skydda din server utan att kompromissa med hastighet eller tillförlitlighet."
+        ],
+        "closing": "Lämna inte dina data åt slumpen. Kom igång med BitNinja idag och gå med i ett globalt samhälle dedikerat till att göra internet till en säkrare plats.",
+        "pricing_card": {
+            "header": "Kom igång nu – Maximal säkerhet för endast €12 /månad",
+            "title": "BitNinja",
+            "subtitle": "Ultimata säkerheten för din Linux-server.",
+            "price_prefix": "Från.",
+            "price_value": "€13",
+            "dropdown_label": "1 månad - €13",
+            "button": "Beställ nu"
+        }
+    }
+}

@@ -1,0 +1,4748 @@
+fragment About_usParts on About_us {
+  __typename
+  AboutHero {
+    __typename
+    title
+    description
+    why_choose_title
+    features
+  }
+  Mission {
+    __typename
+    title
+    description
+  }
+  Support {
+    __typename
+    title
+    description
+    cards {
+      __typename
+      title
+      description
+    }
+  }
+  Stats {
+    __typename
+    cards {
+      __typename
+      title
+      description
+    }
+  }
+  Infrastructure {
+    __typename
+    title
+    description
+    locations
+  }
+  CTA {
+    __typename
+    title
+    description
+    button
+  }
+}
+
+fragment About_us_svParts on About_us_sv {
+  __typename
+  AboutHero {
+    __typename
+    title
+    description
+    why_choose_title
+    features
+  }
+  Mission {
+    __typename
+    title
+    description
+  }
+  Support {
+    __typename
+    title
+    description
+    cards {
+      __typename
+      title
+      description
+    }
+  }
+  Stats {
+    __typename
+    cards {
+      __typename
+      title
+      description
+    }
+  }
+  Infrastructure {
+    __typename
+    title
+    description
+    locations
+  }
+  CTA {
+    __typename
+    title
+    description
+    button
+  }
+}
+
+fragment AllParts on All {
+  __typename
+  title
+  subtitle
+  total_pages
+  categories {
+    __typename
+    main
+    hosting
+    specialized
+    security
+    legal
+  }
+  pages {
+    __typename
+    path
+    name
+    description
+    category
+  }
+}
+
+fragment All_svParts on All_sv {
+  __typename
+  title
+  subtitle
+  total_pages
+  categories {
+    __typename
+    main
+    hosting
+    specialized
+    security
+    legal
+  }
+  pages {
+    __typename
+    path
+    name
+    description
+    category
+  }
+}
+
+fragment Anonymous_hostingParts on Anonymous_hosting {
+  __typename
+  AnonymousHero {
+    __typename
+    title
+    subtitle
+    features
+    starting_at
+    price
+    period
+    cta_button
+    bottom_features {
+      __typename
+      security
+      ddos
+      managed
+    }
+  }
+  AnonymousPricing {
+    __typename
+    title
+    subtitle
+    managed_server
+    order_now
+    plans {
+      __typename
+      starter {
+        __typename
+        name
+        description
+        price
+        period
+        original_price
+        save_badge
+        features
+      }
+      grow {
+        __typename
+        name
+        description
+        price
+        period
+        original_price
+        save_badge
+        features
+      }
+      bigger {
+        __typename
+        name
+        description
+        price
+        period
+        original_price
+        save_badge
+        features
+      }
+    }
+    Features {
+      __typename
+      title
+      subtitle
+      uptime {
+        __typename
+        title
+        description
+      }
+      security_updates_large {
+        __typename
+        title
+        description
+      }
+      bandwidth {
+        __typename
+        title
+        description
+      }
+      backups {
+        __typename
+        title
+        description
+      }
+      ssl {
+        __typename
+        title
+        description
+      }
+      security_updates_small {
+        __typename
+        title
+        description
+      }
+      money_back {
+        __typename
+        title
+        description
+      }
+      plesk {
+        __typename
+        title
+        description
+      }
+      storage {
+        __typename
+        title
+        description
+      }
+      monitoring {
+        __typename
+        title
+        description
+      }
+    }
+    Support {
+      __typename
+      title
+      description
+      benefits
+      migration_title
+      migration_description
+      cta_button
+      guarantee
+    }
+    DetailedFeatures {
+      __typename
+      migration {
+        __typename
+        title
+        description
+        bubble_text
+      }
+      support {
+        __typename
+        title
+        description
+      }
+    }
+    Vision {
+      __typename
+      title
+      description
+    }
+    FAQ {
+      __typename
+      title
+      questions {
+        __typename
+        question
+        answer
+      }
+    }
+    AppDeployment {
+      __typename
+      title
+      description
+      tabs {
+        __typename
+        applications
+      }
+      applications
+    }
+  }
+}
+
+fragment Anonymous_hosting_svParts on Anonymous_hosting_sv {
+  __typename
+  AnonymousHero {
+    __typename
+    title
+    subtitle
+    features
+    starting_at
+    price
+    period
+    cta_button
+    bottom_features {
+      __typename
+      security
+      ddos
+      managed
+    }
+  }
+  AnonymousPricing {
+    __typename
+    title
+    subtitle
+    managed_server
+    order_now
+    plans {
+      __typename
+      starter {
+        __typename
+        name
+        description
+        price
+        period
+        original_price
+        save_badge
+        features
+      }
+      grow {
+        __typename
+        name
+        description
+        price
+        period
+        original_price
+        save_badge
+        features
+      }
+      bigger {
+        __typename
+        name
+        description
+        price
+        period
+        original_price
+        save_badge
+        features
+      }
+    }
+    Features {
+      __typename
+      title
+      subtitle
+      uptime {
+        __typename
+        title
+        description
+      }
+      security_updates_large {
+        __typename
+        title
+        description
+      }
+      bandwidth {
+        __typename
+        title
+        description
+      }
+      backups {
+        __typename
+        title
+        description
+      }
+      ssl {
+        __typename
+        title
+        description
+      }
+      security_updates_small {
+        __typename
+        title
+        description
+      }
+      money_back {
+        __typename
+        title
+        description
+      }
+      plesk {
+        __typename
+        title
+        description
+      }
+      storage {
+        __typename
+        title
+        description
+      }
+      monitoring {
+        __typename
+        title
+        description
+      }
+    }
+    Support {
+      __typename
+      title
+      description
+      benefits
+      migration_title
+      migration_description
+      cta_button
+      guarantee
+    }
+    DetailedFeatures {
+      __typename
+      migration {
+        __typename
+        title
+        description
+        bubble_text
+      }
+      support {
+        __typename
+        title
+        description
+      }
+    }
+    Vision {
+      __typename
+      title
+      description
+    }
+    FAQ {
+      __typename
+      title
+      questions {
+        __typename
+        question
+        answer
+      }
+    }
+    AppDeployment {
+      __typename
+      title
+      description
+      tabs {
+        __typename
+        applications
+      }
+      applications
+    }
+  }
+}
+
+fragment AupParts on Aup {
+  __typename
+  AUP {
+    __typename
+    title
+    revised
+    sections {
+      __typename
+      k_1 {
+        __typename
+        title
+        content
+      }
+      k_2 {
+        __typename
+        title
+        content
+        list {
+          __typename
+          title
+          description
+        }
+      }
+      k_3 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_4 {
+        __typename
+        title
+        content
+      }
+      k_5 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_6 {
+        __typename
+        title
+        content
+      }
+      k_7 {
+        __typename
+        title
+        content
+      }
+      k_8 {
+        __typename
+        title
+        content
+      }
+      k_9 {
+        __typename
+        title
+        content
+      }
+      k_10 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_11 {
+        __typename
+        title
+        content
+      }
+      k_12 {
+        __typename
+        title
+        content
+      }
+    }
+  }
+}
+
+fragment Aup_svParts on Aup_sv {
+  __typename
+  AUP {
+    __typename
+    title
+    reviderad
+    sections {
+      __typename
+      k_1 {
+        __typename
+        title
+        content
+      }
+      k_2 {
+        __typename
+        title
+        content
+        list {
+          __typename
+          title
+          description
+        }
+      }
+      k_3 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_4 {
+        __typename
+        title
+        content
+      }
+      k_5 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_6 {
+        __typename
+        title
+        content
+      }
+      k_7 {
+        __typename
+        title
+        content
+      }
+      k_8 {
+        __typename
+        title
+        content
+      }
+      k_9 {
+        __typename
+        title
+        content
+      }
+      k_10 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_11 {
+        __typename
+        title
+        content
+      }
+      k_12 {
+        __typename
+        title
+        content
+      }
+    }
+  }
+}
+
+fragment Client_areaParts on Client_area {
+  __typename
+  title
+}
+
+fragment Client_area_svParts on Client_area_sv {
+  __typename
+  title
+}
+
+fragment ContactParts on Contact {
+  __typename
+  Metadata {
+    __typename
+    title
+    description
+  }
+  Hero {
+    __typename
+    title
+    subtitle
+  }
+  Info {
+    __typename
+    email_title
+    email_desc
+    live_chat_title
+    live_chat_desc
+    ticket_title
+    ticket_desc
+    live_chat_button
+    ticket_button
+  }
+  Form {
+    __typename
+    title
+    response_time
+    name_label
+    name_placeholder
+    email_label
+    email_placeholder
+    subject_label
+    subject_placeholder
+    message_label
+    message_placeholder
+    submit_button
+  }
+}
+
+fragment Contact_svParts on Contact_sv {
+  __typename
+  Metadata {
+    __typename
+    title
+    description
+  }
+  Hero {
+    __typename
+    title
+    subtitle
+  }
+  Info {
+    __typename
+    email_title
+    email_desc
+    live_chat_title
+    live_chat_desc
+    ticket_title
+    ticket_desc
+    live_chat_button
+    ticket_button
+  }
+  Form {
+    __typename
+    title
+    response_time
+    name_label
+    name_placeholder
+    email_label
+    email_placeholder
+    subject_label
+    subject_placeholder
+    message_label
+    message_placeholder
+    submit_button
+  }
+}
+
+fragment CopyrightParts on Copyright {
+  __typename
+  Copyright {
+    __typename
+    title
+    revised
+    overview {
+      __typename
+      title
+      content
+    }
+    sections {
+      __typename
+      k_1 {
+        __typename
+        title
+        content
+      }
+      k_2 {
+        __typename
+        title
+        content
+      }
+      k_3 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_4 {
+        __typename
+        title
+        content
+      }
+      k_5 {
+        __typename
+        title
+        content
+      }
+      k_6 {
+        __typename
+        title
+        content
+      }
+      k_7 {
+        __typename
+        title
+        content
+      }
+      k_8 {
+        __typename
+        title
+        content
+      }
+      k_9 {
+        __typename
+        title
+        content
+      }
+      k_10 {
+        __typename
+        title
+        content
+      }
+    }
+  }
+}
+
+fragment Copyright_svParts on Copyright_sv {
+  __typename
+  Copyright {
+    __typename
+    title
+    revised
+    overview {
+      __typename
+      title
+      content
+    }
+    sections {
+      __typename
+      k_1 {
+        __typename
+        title
+        content
+      }
+      k_2 {
+        __typename
+        title
+        content
+      }
+      k_3 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_4 {
+        __typename
+        title
+        content
+      }
+      k_5 {
+        __typename
+        title
+        content
+      }
+      k_6 {
+        __typename
+        title
+        content
+      }
+      k_7 {
+        __typename
+        title
+        content
+      }
+      k_8 {
+        __typename
+        title
+        content
+      }
+      k_9 {
+        __typename
+        title
+        content
+      }
+      k_10 {
+        __typename
+        title
+        content
+      }
+    }
+  }
+}
+
+fragment DedicatedParts on Dedicated {
+  __typename
+  DedicatedMetadata {
+    __typename
+    title
+    description
+  }
+  DedicatedHero {
+    __typename
+    title
+    subtitle
+    features
+    starting_at
+    price
+    period
+    cta_button
+    bottom_features {
+      __typename
+      uptime
+      ddos
+      managed
+    }
+    regions_title
+    regions {
+      __typename
+      europe
+      north_america
+      asia
+      south_america
+      africa
+      middle_east
+      oceania
+    }
+  }
+  DedicatedPricing {
+    __typename
+    title
+    subtitle
+    managed_server
+    order_now
+    plans {
+      __typename
+      starter {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+      business {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+      enterprise {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+      extreme {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+    }
+    bottom_cta {
+      __typename
+      title
+      subtitle
+      button
+    }
+  }
+  DedicatedFeatures {
+    __typename
+    title
+    subtitle
+    cards {
+      __typename
+      title
+      description
+      image
+      alt
+    }
+  }
+  DedicatedDetailedFeatures {
+    __typename
+    migration {
+      __typename
+      floating_text
+      title
+      description
+    }
+    support {
+      __typename
+      title
+      description
+    }
+  }
+  DedicatedVisionSection {
+    __typename
+    title
+    subtitle
+    banner {
+      __typename
+      title
+      description
+      cta_button
+      guarantee
+    }
+  }
+  DedicatedFAQ {
+    __typename
+    title
+    items {
+      __typename
+      question
+      answer
+    }
+  }
+  DedicatedDeployment {
+    __typename
+    title
+    subtitle
+    tabs {
+      __typename
+      applications
+      plain_os
+      control_panel
+    }
+    applications {
+      __typename
+      name
+      icon
+    }
+    plain_os {
+      __typename
+      name
+      icon
+    }
+    control_panel {
+      __typename
+      name
+      icon
+    }
+  }
+}
+
+fragment Dedicated_svParts on Dedicated_sv {
+  __typename
+  DedicatedMetadata {
+    __typename
+    title
+    description
+  }
+  DedicatedHero {
+    __typename
+    title
+    subtitle
+    features
+    starting_at
+    price
+    period
+    cta_button
+    bottom_features {
+      __typename
+      uptime
+      ddos
+      managed
+    }
+    regions_title
+    regions {
+      __typename
+      europe
+      north_america
+      asia
+      south_america
+      africa
+      middle_east
+      oceania
+    }
+  }
+  DedicatedPricing {
+    __typename
+    title
+    subtitle
+    managed_server
+    order_now
+    plans {
+      __typename
+      starter {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+      business {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+      enterprise {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+      extreme {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+    }
+    bottom_cta {
+      __typename
+      title
+      subtitle
+      button
+    }
+  }
+  DedicatedFeatures {
+    __typename
+    title
+    subtitle
+    cards {
+      __typename
+      title
+      description
+      image
+      alt
+    }
+  }
+  DedicatedDetailedFeatures {
+    __typename
+    migration {
+      __typename
+      floating_text
+      title
+      description
+    }
+    support {
+      __typename
+      title
+      description
+    }
+  }
+  DedicatedVisionSection {
+    __typename
+    title
+    subtitle
+    banner {
+      __typename
+      title
+      description
+      cta_button
+      guarantee
+    }
+  }
+  DedicatedFAQ {
+    __typename
+    title
+    items {
+      __typename
+      question
+      answer
+    }
+  }
+  DedicatedDeployment {
+    __typename
+    title
+    subtitle
+    tabs {
+      __typename
+      applications
+      plain_os
+      control_panel
+    }
+    applications {
+      __typename
+      name
+      icon
+    }
+    plain_os {
+      __typename
+      name
+      icon
+    }
+    control_panel {
+      __typename
+      name
+      icon
+    }
+  }
+}
+
+fragment DomainParts on Domain {
+  __typename
+  DomainMetadata {
+    __typename
+    title
+    description
+  }
+  DomainHero {
+    __typename
+    title
+    description
+    bottom_features {
+      __typename
+      ssl
+      ddos
+      support
+    }
+  }
+  DomainPageSearch {
+    __typename
+    title
+    subtitle
+    placeholder
+    cta_button
+    searching
+    tlds {
+      __typename
+      se {
+        __typename
+        price
+        promo
+      }
+      com {
+        __typename
+        price
+        promo
+      }
+      es {
+        __typename
+        price
+        promo
+      }
+    }
+    results {
+      __typename
+      available
+      unavailable
+    }
+  }
+  ControlSection {
+    __typename
+    title
+    features {
+      __typename
+      title
+      description
+    }
+  }
+  FreeDomainSection {
+    __typename
+    title
+    subtitle
+    tlds {
+      __typename
+      se {
+        __typename
+        price
+        promo
+      }
+      com {
+        __typename
+        price
+        promo
+      }
+    }
+  }
+  ManagementSection {
+    __typename
+    title
+    subtitle
+    content {
+      __typename
+      title
+      text
+    }
+    quote
+  }
+  TLDGridSection {
+    __typename
+    title
+    cta_button
+    tlds {
+      __typename
+      name
+      description
+      price
+      renewal
+      promo
+    }
+  }
+  StartupSection {
+    __typename
+    title
+    description
+    emphasis
+    slogan
+  }
+  HostingPlansSection {
+    __typename
+    plans {
+      __typename
+      name
+      description
+      save_badge
+      price
+      renewal
+      features
+    }
+    billing_cycle
+    first_year
+    managed_text
+    cta_button
+  }
+  SslCertificatesSection {
+    __typename
+    header_small
+    title
+    description
+    features
+    read_more
+  }
+  DomainSupportSection {
+    __typename
+    title
+    description
+  }
+  DomainFAQSection {
+    __typename
+    title
+    subtitle
+    questions {
+      __typename
+      question
+      answer
+    }
+  }
+  DomainVisionSection {
+    __typename
+    title
+    subtitle
+  }
+}
+
+fragment Domain_svParts on Domain_sv {
+  __typename
+  DomainMetadata {
+    __typename
+    title
+    description
+  }
+  DomainHero {
+    __typename
+    title
+    description
+    bottom_features {
+      __typename
+      ssl
+      ddos
+      support
+    }
+  }
+  DomainPageSearch {
+    __typename
+    title
+    subtitle
+    placeholder
+    cta_button
+    searching
+    tlds {
+      __typename
+      se {
+        __typename
+        price
+        promo
+      }
+      com {
+        __typename
+        price
+        promo
+      }
+      es {
+        __typename
+        price
+        promo
+      }
+    }
+    results {
+      __typename
+      available
+      unavailable
+    }
+  }
+  ControlSection {
+    __typename
+    title
+    features {
+      __typename
+      title
+      description
+    }
+  }
+  FreeDomainSection {
+    __typename
+    title
+    subtitle
+    tlds {
+      __typename
+      se {
+        __typename
+        price
+        promo
+      }
+      com {
+        __typename
+        price
+        promo
+      }
+    }
+  }
+  ManagementSection {
+    __typename
+    title
+    subtitle
+    content {
+      __typename
+      title
+      text
+    }
+    quote
+  }
+  TLDGridSection {
+    __typename
+    title
+    cta_button
+    tlds {
+      __typename
+      name
+      description
+      price
+      renewal
+      promo
+    }
+  }
+  StartupSection {
+    __typename
+    title
+    description
+    emphasis
+    slogan
+  }
+  HostingPlansSection {
+    __typename
+    plans {
+      __typename
+      name
+      description
+      save_badge
+      price
+      renewal
+      features
+    }
+    billing_cycle
+    first_year
+    managed_text
+    cta_button
+  }
+  SslCertificatesSection {
+    __typename
+    header_small
+    title
+    description
+    features
+    read_more
+  }
+  DomainSupportSection {
+    __typename
+    title
+    description
+  }
+  DomainFAQSection {
+    __typename
+    title
+    subtitle
+    questions {
+      __typename
+      question
+      answer
+    }
+  }
+  DomainVisionSection {
+    __typename
+    title
+    subtitle
+  }
+}
+
+fragment FooterParts on Footer {
+  __typename
+  branding {
+    __typename
+    text
+    suffix
+    tagline_1
+    tagline_2
+  }
+  newsletter {
+    __typename
+    placeholder
+    button
+  }
+  columns {
+    __typename
+    quick_links {
+      __typename
+      title
+      items {
+        __typename
+        shared
+        vps
+        managed
+        about
+        contact
+      }
+    }
+    legal {
+      __typename
+      title
+      items {
+        __typename
+        terms
+        aup
+        sla
+        privacy
+        copyright
+      }
+    }
+    questions {
+      __typename
+      title
+      email_label
+    }
+    accept {
+      __typename
+      title
+    }
+  }
+  copyright
+}
+
+fragment Footer_svParts on Footer_sv {
+  __typename
+  branding {
+    __typename
+    text
+    suffix
+    tagline_1
+    tagline_2
+  }
+  newsletter {
+    __typename
+    placeholder
+    button
+  }
+  columns {
+    __typename
+    quick_links {
+      __typename
+      title
+      items {
+        __typename
+        shared
+        vps
+        managed
+        about
+        contact
+      }
+    }
+    legal {
+      __typename
+      title
+      items {
+        __typename
+        terms
+        aup
+        sla
+        privacy
+        copyright
+      }
+    }
+    questions {
+      __typename
+      title
+      email_label
+    }
+    accept {
+      __typename
+      title
+    }
+  }
+  copyright
+}
+
+fragment HomeParts on Home {
+  __typename
+  SiteMetadata {
+    __typename
+    title
+    description
+  }
+  HomeMetadata {
+    __typename
+    title
+    description
+  }
+  Hero {
+    __typename
+    title
+    title_highlight
+    subtitle
+    cta_primary
+    features
+    pricing {
+      __typename
+      first_year
+      price
+      period
+      original_price
+    }
+    ready_text
+    get_started_from
+    price_suffix
+    bottom_icons {
+      __typename
+      bandwidth
+      ddos
+      wordpress
+    }
+  }
+  DomainSearch {
+    __typename
+    title
+    subtitle
+    placeholder
+    cta_button
+    searching
+    results {
+      __typename
+      available
+      unavailable
+    }
+    tlds {
+      __typename
+      se {
+        __typename
+        price
+        promo
+      }
+      com {
+        __typename
+        price
+        promo
+      }
+      es {
+        __typename
+        price
+        promo
+      }
+    }
+  }
+  PricingPlans {
+    __typename
+    title
+    subtitle
+    managed_server
+    order_now
+    plans {
+      __typename
+      shared_mini {
+        __typename
+        name
+        description
+        price
+        period
+        original_price
+        first_year
+        features
+      }
+      vps_basic {
+        __typename
+        name
+        description
+        price
+        period
+        original_price
+        features
+      }
+      growster {
+        __typename
+        name
+        description
+        price
+        period
+        original_price
+        first_year
+        features
+      }
+    }
+  }
+  UltraFastHosting {
+    __typename
+    title
+    subtitle
+    badge
+    feature_title
+    feature_description
+    icons {
+      __typename
+      global_data_centers
+      litespeed_servers
+      nvme_ssds
+    }
+    security {
+      __typename
+      badge
+      title
+      description
+      features {
+        __typename
+        ddos
+        monitoring
+        ssl
+      }
+    }
+  }
+  CoreFeatures {
+    __typename
+    ssl {
+      __typename
+      title
+      description
+    }
+    updates {
+      __typename
+      title
+      description
+    }
+    moneyback {
+      __typename
+      title
+      description
+    }
+  }
+  MigrationServices {
+    __typename
+    floating_text
+    title
+    description
+    support_title
+    cta_text
+  }
+  MigrationSupport {
+    __typename
+    title
+    description
+    live_chat
+    ticket
+  }
+  NextGenHosting {
+    __typename
+    title
+    subtitle
+    features {
+      __typename
+      ssd {
+        __typename
+        title
+        description
+      }
+      cache {
+        __typename
+        title
+        description
+      }
+      stack {
+        __typename
+        title
+        description
+      }
+      php {
+        __typename
+        title
+        description
+      }
+      uptime {
+        __typename
+        title
+        description
+      }
+      hardware {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  VisionSection {
+    __typename
+    title
+    subtitle
+    banner {
+      __typename
+      title
+      description
+      cta_button
+      guarantee
+    }
+  }
+}
+
+fragment Home_svParts on Home_sv {
+  __typename
+  SiteMetadata {
+    __typename
+    title
+    description
+  }
+  HomeMetadata {
+    __typename
+    title
+    description
+  }
+  Hero {
+    __typename
+    title
+    title_highlight
+    subtitle
+    cta_primary
+    features
+    pricing {
+      __typename
+      first_year
+      price
+      period
+      original_price
+    }
+    ready_text
+    get_started_from
+    price_suffix
+    bottom_icons {
+      __typename
+      bandwidth
+      ddos
+      wordpress
+    }
+  }
+  DomainSearch {
+    __typename
+    title
+    subtitle
+    placeholder
+    cta_button
+    searching
+    results {
+      __typename
+      available
+      unavailable
+    }
+    tlds {
+      __typename
+      se {
+        __typename
+        price
+        promo
+      }
+      com {
+        __typename
+        price
+        promo
+      }
+      es {
+        __typename
+        price
+        promo
+      }
+    }
+  }
+  PricingPlans {
+    __typename
+    title
+    subtitle
+    managed_server
+    order_now
+    plans {
+      __typename
+      shared_mini {
+        __typename
+        name
+        description
+        price
+        period
+        original_price
+        first_year
+        features
+      }
+      vps_basic {
+        __typename
+        name
+        description
+        price
+        period
+        original_price
+        features
+      }
+      growster {
+        __typename
+        name
+        description
+        price
+        period
+        original_price
+        first_year
+        features
+      }
+    }
+  }
+  UltraFastHosting {
+    __typename
+    title
+    subtitle
+    badge
+    feature_title
+    feature_description
+    icons {
+      __typename
+      global_data_centers
+      litespeed_servers
+      nvme_ssds
+    }
+    security {
+      __typename
+      badge
+      title
+      description
+      features {
+        __typename
+        ddos
+        monitoring
+        ssl
+      }
+    }
+  }
+  CoreFeatures {
+    __typename
+    ssl {
+      __typename
+      title
+      description
+    }
+    updates {
+      __typename
+      title
+      description
+    }
+    moneyback {
+      __typename
+      title
+      description
+    }
+  }
+  MigrationServices {
+    __typename
+    floating_text
+    title
+    description
+    support_title
+    cta_text
+  }
+  MigrationSupport {
+    __typename
+    title
+    description
+    live_chat
+    ticket
+  }
+  NextGenHosting {
+    __typename
+    title
+    subtitle
+    features {
+      __typename
+      ssd {
+        __typename
+        title
+        description
+      }
+      cache {
+        __typename
+        title
+        description
+      }
+      stack {
+        __typename
+        title
+        description
+      }
+      php {
+        __typename
+        title
+        description
+      }
+      uptime {
+        __typename
+        title
+        description
+      }
+      hardware {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  VisionSection {
+    __typename
+    title
+    subtitle
+    banner {
+      __typename
+      title
+      description
+      cta_button
+      guarantee
+    }
+  }
+}
+
+fragment Kraken_secure_webParts on Kraken_secure_web {
+  __typename
+  KrakenSecureWebMetadata {
+    __typename
+    title
+    description
+  }
+  KrakenSecureWebHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      security {
+        __typename
+        title
+      }
+      seo {
+        __typename
+        title
+      }
+      padlock {
+        __typename
+        title
+      }
+    }
+  }
+  KrakenSecureWebBenefits {
+    __typename
+    title
+    blocks {
+      __typename
+      trust_credibility {
+        __typename
+        title
+        description
+      }
+      threat_mitigation {
+        __typename
+        title
+        description
+      }
+      data_integrity {
+        __typename
+        title
+        description
+      }
+      sovereignty {
+        __typename
+        title
+        description
+      }
+      performance_trust {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  KrakenSecureWebInstallation {
+    __typename
+    headline_line1
+    headline_line2
+    headline_line3
+    pricing {
+      __typename
+      title
+      subtitle
+      from
+      price
+      period
+      features
+      duration_option
+      button
+    }
+  }
+}
+
+fragment Kraken_secure_web_svParts on Kraken_secure_web_sv {
+  __typename
+  KrakenSecureWebMetadata {
+    __typename
+    title
+    description
+  }
+  KrakenSecureWebHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      security {
+        __typename
+        title
+      }
+      seo {
+        __typename
+        title
+      }
+      padlock {
+        __typename
+        title
+      }
+    }
+  }
+  KrakenSecureWebBenefits {
+    __typename
+    title
+    blocks {
+      __typename
+      trust_credibility {
+        __typename
+        title
+        description
+      }
+      threat_mitigation {
+        __typename
+        title
+        description
+      }
+      data_integrity {
+        __typename
+        title
+        description
+      }
+      sovereignty {
+        __typename
+        title
+        description
+      }
+      performance_trust {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  KrakenSecureWebInstallation {
+    __typename
+    headline_line1
+    headline_line2
+    headline_line3
+    pricing {
+      __typename
+      title
+      subtitle
+      from
+      price
+      period
+      features
+      duration_option
+      button
+    }
+  }
+}
+
+fragment Managed_serverParts on Managed_server {
+  __typename
+  ManagedServerMetadata {
+    __typename
+    title
+    description
+  }
+  ManagedServerHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      managed_security {
+        __typename
+        title
+        description
+      }
+      proactive_protection {
+        __typename
+        title
+        description
+      }
+      focus_business {
+        __typename
+        title
+        description
+      }
+      simple_interface {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  ManagedServerHowItWorks {
+    __typename
+    title
+    blocks {
+      __typename
+      installation_support {
+        __typename
+        title
+        description
+      }
+      monitoring_maintenance {
+        __typename
+        title
+        description
+      }
+      software_upgrades {
+        __typename
+        title
+        description
+      }
+      support {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  ManagedServerQuestions {
+    __typename
+    title
+    subtitle
+    left_content {
+      __typename
+      title
+      subtitle
+      description
+    }
+    pricing_card {
+      __typename
+      header
+      card_title
+      card_description
+      price_prefix
+      price_value
+      price_suffix
+      dropdown_label
+      button
+    }
+  }
+}
+
+fragment Managed_server_svParts on Managed_server_sv {
+  __typename
+  ManagedServerMetadata {
+    __typename
+    title
+    description
+  }
+  ManagedServerHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      managed_security {
+        __typename
+        title
+        description
+      }
+      proactive_protection {
+        __typename
+        title
+        description
+      }
+      focus_business {
+        __typename
+        title
+        description
+      }
+      simple_interface {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  ManagedServerHowItWorks {
+    __typename
+    title
+    blocks {
+      __typename
+      installation_support {
+        __typename
+        title
+        description
+      }
+      monitoring_maintenance {
+        __typename
+        title
+        description
+      }
+      software_upgrades {
+        __typename
+        title
+        description
+      }
+      support {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  ManagedServerQuestions {
+    __typename
+    title
+    subtitle
+    left_content {
+      __typename
+      title
+      subtitle
+      description
+    }
+    pricing_card {
+      __typename
+      header
+      card_title
+      card_description
+      price_prefix
+      price_value
+      price_suffix
+      dropdown_label
+      button
+    }
+  }
+}
+
+fragment Media_serversParts on Media_servers {
+  __typename
+  title
+}
+
+fragment Media_servers_svParts on Media_servers_sv {
+  __typename
+  title
+}
+
+fragment NavbarParts on Navbar {
+  __typename
+  logo {
+    __typename
+    text
+    suffix
+  }
+  menu {
+    __typename
+    domain
+    hosting {
+      __typename
+      title
+      items {
+        __typename
+        shared {
+          __typename
+          title
+          description
+        }
+        privacy_shared {
+          __typename
+          title
+          description
+        }
+        wordpress {
+          __typename
+          title
+          description
+        }
+        vps {
+          __typename
+          title
+          description
+        }
+        dedicated {
+          __typename
+          title
+          description
+        }
+      }
+    }
+    security {
+      __typename
+      title
+      items {
+        __typename
+        products {
+          __typename
+          title
+          description
+        }
+        kraken_secure {
+          __typename
+          title
+          description
+        }
+        website_security {
+          __typename
+          title
+          description
+        }
+        patchman {
+          __typename
+          title
+          description
+        }
+        ssl {
+          __typename
+          title
+          description
+        }
+        managed {
+          __typename
+          title
+          description
+        }
+        vpn {
+          __typename
+          title
+          description
+        }
+      }
+    }
+    about
+    contact
+  }
+  client_area
+}
+
+fragment Navbar_svParts on Navbar_sv {
+  __typename
+  logo {
+    __typename
+    text
+    suffix
+  }
+  menu {
+    __typename
+    domain
+    hosting {
+      __typename
+      title
+      items {
+        __typename
+        shared {
+          __typename
+          title
+          description
+        }
+        privacy_shared {
+          __typename
+          title
+          description
+        }
+        wordpress {
+          __typename
+          title
+          description
+        }
+      }
+    }
+    servers {
+      __typename
+      title
+      items {
+        __typename
+        vps {
+          __typename
+          title
+          description
+        }
+        dedicated {
+          __typename
+          title
+          description
+        }
+      }
+    }
+    security {
+      __typename
+      title
+      items {
+        __typename
+        products {
+          __typename
+          title
+          description
+        }
+        kraken_secure {
+          __typename
+          title
+          description
+        }
+        website_security {
+          __typename
+          title
+          description
+        }
+        patchman {
+          __typename
+          title
+          description
+        }
+        ssl {
+          __typename
+          title
+          description
+        }
+        managed {
+          __typename
+          title
+          description
+        }
+        vpn {
+          __typename
+          title
+          description
+        }
+      }
+    }
+    about
+    contact
+  }
+  client_area
+}
+
+fragment PatchmanParts on Patchman {
+  __typename
+  PatchmanMetadata {
+    __typename
+    title
+    description
+  }
+  PatchmanHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      automatic_protection {
+        __typename
+        title
+        description
+      }
+      quick_learning {
+        __typename
+        title
+        description
+      }
+      patch_1_click {
+        __typename
+        title
+        description
+      }
+      simple_interface {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  PatchmanHowItWorks {
+    __typename
+    title
+    blocks {
+      __typename
+      cms_protection {
+        __typename
+        title
+        description
+      }
+      malicious_code {
+        __typename
+        title
+        description
+      }
+      undo_updates {
+        __typename
+        title
+        description
+      }
+      automatic_workflows {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  PatchmanCTA {
+    __typename
+    title
+    button
+  }
+}
+
+fragment Patchman_svParts on Patchman_sv {
+  __typename
+  PatchmanMetadata {
+    __typename
+    title
+    description
+  }
+  PatchmanHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      automatic_protection {
+        __typename
+        title
+        description
+      }
+      quick_learning {
+        __typename
+        title
+        description
+      }
+      patch_1_click {
+        __typename
+        title
+        description
+      }
+      simple_interface {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  PatchmanHowItWorks {
+    __typename
+    title
+    blocks {
+      __typename
+      cms_protection {
+        __typename
+        title
+        description
+      }
+      malicious_code {
+        __typename
+        title
+        description
+      }
+      undo_updates {
+        __typename
+        title
+        description
+      }
+      automatic_workflows {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  PatchmanCTA {
+    __typename
+    title
+    button
+  }
+}
+
+fragment PrivacyParts on Privacy {
+  __typename
+  Privacy {
+    __typename
+    title
+    revised
+    content
+    list
+    footer
+  }
+}
+
+fragment Privacy_svParts on Privacy_sv {
+  __typename
+  Privacy {
+    __typename
+    title
+    revised
+    content
+    list
+    footer
+  }
+}
+
+fragment ProductsParts on Products {
+  __typename
+  ProductsMetadata {
+    __typename
+    title
+    description
+  }
+  ProductsHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      k_24_7_support {
+        __typename
+        title
+        description
+      }
+      daily_backup {
+        __typename
+        title
+        description
+      }
+      money_back {
+        __typename
+        title
+        description
+      }
+      k_24_7_monitoring {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  ProductsList {
+    __typename
+    title
+    cards {
+      __typename
+      sectigo_ssl {
+        __typename
+        title
+        description
+        price_value
+        price_prefix
+        dropdown_label
+      }
+      bitninja {
+        __typename
+        title
+        description
+        price_value
+        price_prefix
+        dropdown_label
+      }
+      patchman {
+        __typename
+        title
+        description
+        price_value
+        price_prefix
+        dropdown_label
+      }
+      managed_server {
+        __typename
+        title
+        description
+        price_value
+        price_prefix
+        dropdown_label
+      }
+      secure_web {
+        __typename
+        title
+        description
+        price_value
+        price_prefix
+        dropdown_label
+      }
+      id_protection {
+        __typename
+        title
+        description
+        price_value
+        price_prefix
+        dropdown_label
+      }
+      secure_vpn {
+        __typename
+        title
+        description
+        tagline
+        price_value
+        price_prefix
+        dropdown_label
+      }
+    }
+    button
+  }
+  ProductsVision {
+    __typename
+    title
+    description
+  }
+}
+
+fragment Products_svParts on Products_sv {
+  __typename
+  ProductsMetadata {
+    __typename
+    title
+    description
+  }
+  ProductsHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      k_24_7_support {
+        __typename
+        title
+        description
+      }
+      daily_backup {
+        __typename
+        title
+        description
+      }
+      money_back {
+        __typename
+        title
+        description
+      }
+      k_24_7_monitoring {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  ProductsList {
+    __typename
+    title
+    cards {
+      __typename
+      sectigo_ssl {
+        __typename
+        title
+        description
+        price_value
+        price_prefix
+        dropdown_label
+      }
+      bitninja {
+        __typename
+        title
+        description
+        price_value
+        price_prefix
+        dropdown_label
+      }
+      patchman {
+        __typename
+        title
+        description
+        price_value
+        price_prefix
+        dropdown_label
+      }
+      managed_server {
+        __typename
+        title
+        description
+        price_value
+        price_prefix
+        dropdown_label
+      }
+      secure_web {
+        __typename
+        title
+        description
+        price_value
+        price_prefix
+        dropdown_label
+      }
+      id_protection {
+        __typename
+        title
+        description
+        price_value
+        price_prefix
+        dropdown_label
+      }
+      secure_vpn {
+        __typename
+        title
+        description
+        tagline
+        price_value
+        price_prefix
+        dropdown_label
+      }
+    }
+    button
+  }
+  ProductsVision {
+    __typename
+    title
+    description
+  }
+}
+
+fragment Shared_hostingParts on Shared_hosting {
+  __typename
+  SharedHostingMetadata {
+    __typename
+    title
+    description
+  }
+  HostingHero {
+    __typename
+    title
+    subtitle
+    features
+    starting_at
+    price
+    period
+    cta_button
+    bottom_features {
+      __typename
+      bandwidth
+      ddos
+      managed
+    }
+  }
+  Pricing {
+    __typename
+    title
+    subtitle
+    first_year
+    billing_cycle
+    managed_text
+    cta_button
+    plans {
+      __typename
+      name
+      description
+      save_badge
+      price
+      renewal
+      features
+    }
+  }
+  Features {
+    __typename
+    title
+    subtitle
+    uptime {
+      __typename
+      title
+      description
+    }
+    security_updates_large {
+      __typename
+      title
+      description
+    }
+    bandwidth {
+      __typename
+      title
+      description
+    }
+    backups {
+      __typename
+      title
+      description
+    }
+    ssl {
+      __typename
+      title
+      description
+    }
+    security_updates_small {
+      __typename
+      title
+      description
+    }
+    money_back {
+      __typename
+      title
+      description
+    }
+    plesk {
+      __typename
+      title
+      description
+    }
+    storage {
+      __typename
+      title
+      description
+    }
+    monitoring {
+      __typename
+      title
+      description
+    }
+  }
+  SupportSection {
+    __typename
+    title
+    description
+    benefits
+    migration_title
+    migration_description
+    cta_button
+    guarantee
+  }
+  AppDeployment {
+    __typename
+    title
+    description
+    tabs {
+      __typename
+      applications
+    }
+    applications
+  }
+  DetailedFeatures {
+    __typename
+    migration {
+      __typename
+      title
+      description
+      bubble_text
+    }
+    support {
+      __typename
+      title
+      description
+    }
+  }
+  SharedVisionSection {
+    __typename
+    title
+    description
+    cta {
+      __typename
+      title
+      description
+      button
+      guarantee
+    }
+  }
+  FAQ {
+    __typename
+    title
+    questions {
+      __typename
+      question
+      answer
+    }
+  }
+}
+
+fragment Shared_hosting_svParts on Shared_hosting_sv {
+  __typename
+  SharedHostingMetadata {
+    __typename
+    title
+    description
+  }
+  HostingHero {
+    __typename
+    title
+    subtitle
+    features
+    starting_at
+    price
+    period
+    cta_button
+    bottom_features {
+      __typename
+      bandwidth
+      ddos
+      managed
+    }
+  }
+  Pricing {
+    __typename
+    title
+    subtitle
+    first_year
+    billing_cycle
+    managed_text
+    cta_button
+    plans {
+      __typename
+      name
+      description
+      save_badge
+      price
+      renewal
+      features
+    }
+  }
+  Features {
+    __typename
+    title
+    subtitle
+    uptime {
+      __typename
+      title
+      description
+    }
+    security_updates_large {
+      __typename
+      title
+      description
+    }
+    bandwidth {
+      __typename
+      title
+      description
+    }
+    backups {
+      __typename
+      title
+      description
+    }
+    ssl {
+      __typename
+      title
+      description
+    }
+    security_updates_small {
+      __typename
+      title
+      description
+    }
+    money_back {
+      __typename
+      title
+      description
+    }
+    plesk {
+      __typename
+      title
+      description
+    }
+    storage {
+      __typename
+      title
+      description
+    }
+    monitoring {
+      __typename
+      title
+      description
+    }
+  }
+  SupportSection {
+    __typename
+    title
+    description
+    benefits
+    migration_title
+    migration_description
+    cta_button
+    guarantee
+  }
+  AppDeployment {
+    __typename
+    title
+    description
+    tabs {
+      __typename
+      applications
+    }
+    applications
+  }
+  DetailedFeatures {
+    __typename
+    migration {
+      __typename
+      title
+      description
+      bubble_text
+    }
+    support {
+      __typename
+      title
+      description
+    }
+  }
+  SharedVisionSection {
+    __typename
+    title
+    description
+    cta {
+      __typename
+      title
+      description
+      button
+      guarantee
+    }
+  }
+  FAQ {
+    __typename
+    title
+    questions {
+      __typename
+      question
+      answer
+    }
+  }
+}
+
+fragment SlaParts on Sla {
+  __typename
+  SLA {
+    __typename
+    title
+    revised
+    sections {
+      __typename
+      k_1 {
+        __typename
+        title
+        content
+      }
+      k_2 {
+        __typename
+        title
+        content
+        list {
+          __typename
+          term
+          definition
+        }
+      }
+      k_3 {
+        __typename
+        title
+        definitions {
+          __typename
+          term
+          definition
+        }
+        support {
+          __typename
+          term
+          definition
+          list
+        }
+      }
+      k_4 {
+        __typename
+        title
+        content
+        credits {
+          __typename
+          condition
+          value
+        }
+        footer
+      }
+      k_5 {
+        __typename
+        title
+        list
+        footer
+      }
+      k_6 {
+        __typename
+        title
+        content
+      }
+      k_7 {
+        __typename
+        title
+        content
+      }
+      k_8 {
+        __typename
+        title
+        content
+      }
+      k_9 {
+        __typename
+        title
+        content
+        list
+      }
+      k_10 {
+        __typename
+        title
+        content
+      }
+      k_11 {
+        __typename
+        title
+        content
+      }
+    }
+  }
+}
+
+fragment Sla_svParts on Sla_sv {
+  __typename
+  SLA {
+    __typename
+    title
+    revised
+    sections {
+      __typename
+      k_1 {
+        __typename
+        title
+        content
+      }
+      k_2 {
+        __typename
+        title
+        content
+        list {
+          __typename
+          term
+          definition
+        }
+      }
+      k_3 {
+        __typename
+        title
+        definitions {
+          __typename
+          term
+          definition
+        }
+        support {
+          __typename
+          term
+          definition
+          list
+        }
+      }
+      k_4 {
+        __typename
+        title
+        content
+        credits {
+          __typename
+          condition
+          value
+        }
+        footer
+      }
+      k_5 {
+        __typename
+        title
+        list
+        footer
+      }
+      k_6 {
+        __typename
+        title
+        content
+      }
+      k_7 {
+        __typename
+        title
+        content
+      }
+      k_8 {
+        __typename
+        title
+        content
+      }
+      k_9 {
+        __typename
+        title
+        content
+        list
+      }
+      k_10 {
+        __typename
+        title
+        content
+      }
+      k_11 {
+        __typename
+        title
+        content
+      }
+    }
+  }
+}
+
+fragment SslParts on Ssl {
+  __typename
+  SslMetadata {
+    __typename
+    title
+    description
+  }
+  SslHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      security {
+        __typename
+        title
+      }
+      seo {
+        __typename
+        title
+      }
+      padlock {
+        __typename
+        title
+      }
+    }
+  }
+  SslBenefits {
+    __typename
+    title
+    blocks {
+      __typename
+      brand_trust {
+        __typename
+        title
+        description
+      }
+      encryption {
+        __typename
+        title
+        description
+      }
+      seo {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  SslInstallation {
+    __typename
+    title
+    steps {
+      __typename
+      order {
+        __typename
+        title
+        description
+      }
+      install {
+        __typename
+        title
+        description
+      }
+      redirect {
+        __typename
+        title
+        description
+      }
+    }
+    pricing {
+      __typename
+      title
+      subtitle
+      from
+      price
+      duration
+      button
+    }
+  }
+}
+
+fragment Ssl_svParts on Ssl_sv {
+  __typename
+  SslMetadata {
+    __typename
+    title
+    description
+  }
+  SslHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      security {
+        __typename
+        title
+      }
+      seo {
+        __typename
+        title
+      }
+      padlock {
+        __typename
+        title
+      }
+    }
+  }
+  SslBenefits {
+    __typename
+    title
+    blocks {
+      __typename
+      brand_trust {
+        __typename
+        title
+        description
+      }
+      encryption {
+        __typename
+        title
+        description
+      }
+      seo {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  SslInstallation {
+    __typename
+    title
+    steps {
+      __typename
+      order {
+        __typename
+        title
+        description
+      }
+      install {
+        __typename
+        title
+        description
+      }
+      redirect {
+        __typename
+        title
+        description
+      }
+    }
+    pricing {
+      __typename
+      title
+      subtitle
+      from
+      price
+      duration
+      button
+    }
+  }
+}
+
+fragment TermsParts on Terms {
+  __typename
+  Terms {
+    __typename
+    title
+    revised
+    overview {
+      __typename
+      title
+      content
+      agreement
+    }
+    sections {
+      __typename
+      k_1 {
+        __typename
+        title
+        content
+      }
+      k_2 {
+        __typename
+        title
+        content
+      }
+      k_3 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_4 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_5 {
+        __typename
+        title
+        list
+        footer
+      }
+      k_6 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_7 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_8 {
+        __typename
+        title
+        list
+      }
+      k_9 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_10 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_11 {
+        __typename
+        title
+        content
+        list
+      }
+      k_12 {
+        __typename
+        title
+        content
+        list
+      }
+      k_13 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_14 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_15 {
+        __typename
+        title
+        content
+      }
+      k_16 {
+        __typename
+        title
+        content
+      }
+      k_17 {
+        __typename
+        title
+        content
+      }
+    }
+  }
+}
+
+fragment Terms_svParts on Terms_sv {
+  __typename
+  Terms {
+    __typename
+    title
+    revised
+    overview {
+      __typename
+      title
+      content
+      agreement
+    }
+    sections {
+      __typename
+      k_1 {
+        __typename
+        title
+        content
+      }
+      k_2 {
+        __typename
+        title
+        content
+      }
+      k_3 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_4 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_5 {
+        __typename
+        title
+        list
+        footer
+      }
+      k_6 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_7 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_8 {
+        __typename
+        title
+        list
+      }
+      k_9 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_10 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_11 {
+        __typename
+        title
+        content
+        list
+      }
+      k_12 {
+        __typename
+        title
+        content
+        list
+      }
+      k_13 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_14 {
+        __typename
+        title
+        content
+        list
+        footer
+      }
+      k_15 {
+        __typename
+        title
+        content
+      }
+      k_16 {
+        __typename
+        title
+        content
+      }
+      k_17 {
+        __typename
+        title
+        content
+      }
+    }
+  }
+}
+
+fragment VpnParts on Vpn {
+  __typename
+  VPNMetadata {
+    __typename
+    title
+    description
+  }
+  VPNHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      security {
+        __typename
+        title
+        description
+      }
+      privacy {
+        __typename
+        title
+        description
+      }
+      simplicity {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  WhatIsVpn {
+    __typename
+    banner_title
+    content_title
+    content_description
+    bullets {
+      __typename
+      point_1
+      point_2
+      point_3
+    }
+    pricing_card {
+      __typename
+      card_title
+      card_description
+      price_prefix
+      price_value
+      price_suffix
+      dropdown_label
+      button
+    }
+  }
+  WhoIsVpnFor {
+    __typename
+    title
+    startups {
+      __typename
+      title
+      description
+    }
+    smbs {
+      __typename
+      title
+      description
+    }
+    enterprises {
+      __typename
+      title
+      description
+    }
+  }
+  WhyKrakenVpn {
+    __typename
+    title
+    fast {
+      __typename
+      title
+      description
+    }
+    secure {
+      __typename
+      title
+      description
+    }
+  }
+}
+
+fragment Vpn_svParts on Vpn_sv {
+  __typename
+  VPNMetadata {
+    __typename
+    title
+    description
+  }
+  VPNHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      security {
+        __typename
+        title
+        description
+      }
+      privacy {
+        __typename
+        title
+        description
+      }
+      simplicity {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  WhatIsVpn {
+    __typename
+    banner_title
+    content_title
+    content_description
+    bullets {
+      __typename
+      point_1
+      point_2
+      point_3
+    }
+    pricing_card {
+      __typename
+      card_title
+      card_description
+      price_prefix
+      price_value
+      price_suffix
+      dropdown_label
+      button
+    }
+  }
+  WhoIsVpnFor {
+    __typename
+    title
+    startups {
+      __typename
+      title
+      description
+    }
+    smbs {
+      __typename
+      title
+      description
+    }
+    enterprises {
+      __typename
+      title
+      description
+    }
+  }
+  WhyKrakenVpn {
+    __typename
+    title
+    fast {
+      __typename
+      title
+      description
+    }
+    secure {
+      __typename
+      title
+      description
+    }
+  }
+}
+
+fragment VpsParts on Vps {
+  __typename
+  VPSHero {
+    __typename
+    title
+    subtitle
+    features
+    starting_at
+    price
+    period
+    cta_button
+    bottom_features {
+      __typename
+      bandwidth
+      ddos
+      managed
+    }
+  }
+  VPSPricing {
+    __typename
+    title
+    subtitle
+    managed_server
+    order_now
+    plans {
+      __typename
+      basic {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+      business {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+      growster {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+      kraken_one {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+    }
+    bottom_cta {
+      __typename
+      title
+      subtitle
+      button
+    }
+  }
+  VPSFeatures {
+    __typename
+    title
+    subtitle
+    cards {
+      __typename
+      title
+      description
+      image
+      alt
+    }
+  }
+  VPSDetailedFeatures {
+    __typename
+    migration {
+      __typename
+      floating_text
+      title
+      description
+    }
+    support {
+      __typename
+      title
+      description
+    }
+  }
+  VPSVisionSection {
+    __typename
+    title
+    subtitle
+    banner {
+      __typename
+      title
+      description
+      cta_button
+      guarantee
+    }
+  }
+  VPSFAQ {
+    __typename
+    title
+    items {
+      __typename
+      question
+      answer
+    }
+  }
+  VPSDeployment {
+    __typename
+    title
+    subtitle
+    tabs {
+      __typename
+      applications
+      plain_os
+      control_panel
+    }
+    applications {
+      __typename
+      name
+      icon
+    }
+    plain_os {
+      __typename
+      name
+      icon
+    }
+    control_panel {
+      __typename
+      name
+      icon
+    }
+  }
+}
+
+fragment Vps_svParts on Vps_sv {
+  __typename
+  VPSHero {
+    __typename
+    title
+    subtitle
+    features
+    starting_at
+    price
+    period
+    cta_button
+    bottom_features {
+      __typename
+      bandwidth
+      ddos
+      managed
+    }
+  }
+  VPSPricing {
+    __typename
+    title
+    subtitle
+    managed_server
+    order_now
+    plans {
+      __typename
+      basic {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+      business {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+      growster {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+      kraken_one {
+        __typename
+        name
+        description
+        price
+        period
+        model
+        original_price
+        features
+        bandwidth
+      }
+    }
+    bottom_cta {
+      __typename
+      title
+      subtitle
+      button
+    }
+  }
+  VPSFeatures {
+    __typename
+    title
+    subtitle
+    cards {
+      __typename
+      title
+      description
+      image
+      alt
+    }
+  }
+  VPSDetailedFeatures {
+    __typename
+    migration {
+      __typename
+      floating_text
+      title
+      description
+    }
+    support {
+      __typename
+      title
+      description
+    }
+  }
+  VPSVisionSection {
+    __typename
+    title
+    subtitle
+    banner {
+      __typename
+      title
+      description
+      cta_button
+      guarantee
+    }
+  }
+  VPSFAQ {
+    __typename
+    title
+    items {
+      __typename
+      question
+      answer
+    }
+  }
+  VPSDeployment {
+    __typename
+    title
+    subtitle
+    tabs {
+      __typename
+      applications
+      plain_os
+      control_panel
+    }
+    applications {
+      __typename
+      name
+      icon
+    }
+    plain_os {
+      __typename
+      name
+      icon
+    }
+    control_panel {
+      __typename
+      name
+      icon
+    }
+  }
+}
+
+fragment Website_securityParts on Website_security {
+  __typename
+  WebsiteSecurityMetadata {
+    __typename
+    title
+    description
+  }
+  WebsiteSecurityHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      complete_security {
+        __typename
+        title
+        description
+      }
+      total_control {
+        __typename
+        title
+        description
+      }
+      full_visibility {
+        __typename
+        title
+        description
+      }
+      simple_interface {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  HowItWorks {
+    __typename
+    title
+    blocks {
+      __typename
+      easy_start {
+        __typename
+        title
+        description
+      }
+      integrated_products {
+        __typename
+        title
+        description
+      }
+      smart_system {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  WhyChoose {
+    __typename
+    title
+    description
+    subtitle
+    bullets
+    closing
+    pricing_card {
+      __typename
+      header
+      title
+      subtitle
+      price_prefix
+      price_value
+      dropdown_label
+      button
+    }
+  }
+}
+
+fragment Website_security_svParts on Website_security_sv {
+  __typename
+  WebsiteSecurityMetadata {
+    __typename
+    title
+    description
+  }
+  WebsiteSecurityHero {
+    __typename
+    title
+    description
+    features {
+      __typename
+      complete_security {
+        __typename
+        title
+        description
+      }
+      total_control {
+        __typename
+        title
+        description
+      }
+      full_visibility {
+        __typename
+        title
+        description
+      }
+      simple_interface {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  HowItWorks {
+    __typename
+    title
+    blocks {
+      __typename
+      easy_start {
+        __typename
+        title
+        description
+      }
+      integrated_products {
+        __typename
+        title
+        description
+      }
+      smart_system {
+        __typename
+        title
+        description
+      }
+    }
+  }
+  WhyChoose {
+    __typename
+    title
+    description
+    subtitle
+    bullets
+    closing
+    pricing_card {
+      __typename
+      header
+      title
+      subtitle
+      price_prefix
+      price_value
+      dropdown_label
+      button
+    }
+  }
+}
+
+fragment Wordpress_hostingParts on Wordpress_hosting {
+  __typename
+  WordPressMetadata {
+    __typename
+    title
+    description
+  }
+  Hero {
+    __typename
+    title
+    subtitle
+    cta_primary
+    features
+    starting_at
+    bottom_icons {
+      __typename
+      bandwidth
+      ddos
+      wordpress
+    }
+  }
+  WordPressPackages {
+    __typename
+    title
+    features
+    badges {
+      __typename
+      one_click {
+        __typename
+        title
+        subtitle
+      }
+      five_seconds {
+        __typename
+        title
+        subtitle
+      }
+    }
+  }
+  PricingPlans {
+    __typename
+    title
+    subtitle
+    managed_server
+    order_now
+    plan_subtitles
+    plans {
+      __typename
+      webhosting_basic {
+        __typename
+        name
+        description
+        price
+        original_price
+        features
+      }
+      webhosting_starter {
+        __typename
+        name
+        description
+        price
+        original_price
+        features
+      }
+      webhosting_growster {
+        __typename
+        name
+        description
+        price
+        original_price
+        features
+      }
+      webhosting_kraken {
+        __typename
+        name
+        description
+        price
+        original_price
+        features
+      }
+    }
+  }
+  WordPressFeatures {
+    __typename
+    title
+    subtitle
+    cards {
+      __typename
+      title
+      description
+      image
+      alt
+    }
+  }
+  WordPressDetailedFeatures {
+    __typename
+    app_installs {
+      __typename
+      title
+      description
+    }
+    migration {
+      __typename
+      floating_text
+      title
+      description
+    }
+    support {
+      __typename
+      title
+      description
+    }
+  }
+  WordPressVisionSection {
+    __typename
+    title
+    subtitle
+    banner {
+      __typename
+      title
+      description
+      cta_button
+      guarantee
+    }
+  }
+  WordPressFAQ {
+    __typename
+    title
+    items {
+      __typename
+      question
+      answer
+    }
+  }
+}
+
+fragment Wordpress_hosting_svParts on Wordpress_hosting_sv {
+  __typename
+  WordPressMetadata {
+    __typename
+    title
+    description
+  }
+  Hero {
+    __typename
+    title
+    subtitle
+    cta_primary
+    features
+    pricing {
+      __typename
+      first_year
+      price
+      period
+      original_price
+    }
+    bottom_icons {
+      __typename
+      bandwidth
+      ddos
+      wordpress
+    }
+  }
+  WordPressPackages {
+    __typename
+    title
+    features
+    badges {
+      __typename
+      one_click {
+        __typename
+        title
+        subtitle
+      }
+      five_seconds {
+        __typename
+        title
+        subtitle
+      }
+    }
+  }
+  PricingPlans {
+    __typename
+    title
+    subtitle
+    managed_server
+    order_now
+    plan_subtitles
+    plans {
+      __typename
+      webhosting_basic {
+        __typename
+        name
+        description
+        price
+        original_price
+        first_year
+        features
+      }
+      webhosting_starter {
+        __typename
+        name
+        description
+        price
+        original_price
+        first_year
+        features
+      }
+      webhosting_growster {
+        __typename
+        name
+        description
+        price
+        original_price
+        first_year
+        features
+      }
+      webhosting_kraken {
+        __typename
+        name
+        description
+        price
+        original_price
+        first_year
+        features
+      }
+    }
+  }
+  WordPressFeatures {
+    __typename
+    title
+    subtitle
+    cards {
+      __typename
+      title
+      description
+      image
+      alt
+    }
+  }
+  WordPressDetailedFeatures {
+    __typename
+    app_installs {
+      __typename
+      title
+      description
+    }
+    migration {
+      __typename
+      floating_text
+      title
+      description
+    }
+    support {
+      __typename
+      title
+      description
+    }
+  }
+  WordPressVisionSection {
+    __typename
+    title
+    subtitle
+    banner {
+      __typename
+      title
+      description
+      cta_button
+      guarantee
+    }
+  }
+  WordPressFAQ {
+    __typename
+    title
+    items {
+      __typename
+      question
+      answer
+    }
+  }
+}

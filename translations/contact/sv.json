@@ -1,0 +1,33 @@
+{
+    "Metadata": {
+        "title": "Kontakta oss | Kraken Hosting",
+        "description": "Kontakta Kraken Hostings supportteam. Vi är tillgängliga 24/7/365 för att hjälpa dig."
+    },
+    "Hero": {
+        "title": "Ta <span class=\"text-[#bff747]\">kontakt</span>",
+        "subtitle": "Vi är här för att hjälpa dig 24/7/365. Kontakta oss via någon av kanalerna nedan."
+    },
+    "Info": {
+        "email_title": "Skicka e-post",
+        "email_desc": "För allmänna frågor och support",
+        "live_chat_title": "Live-chatt",
+        "live_chat_desc": "Chatta med vårt supportteam direkt för snabba svar",
+        "ticket_title": "Supportticket",
+        "ticket_desc": "Öppna en ticket för teknisk assistans från Kundzonen",
+        "live_chat_button": "Starta chatt",
+        "ticket_button": "Öppna ticket"
+    },
+    "Form": {
+        "title": "Skicka ett meddelande",
+        "response_time": "Vi svarar vanligtvis inom 24 timmar.",
+        "name_label": "Ditt namn",
+        "name_placeholder": "John Doe",
+        "email_label": "E-postadress",
+        "email_placeholder": "john@example.com",
+        "subject_label": "Ämne",
+        "subject_placeholder": "Hur kan vi hjälpa?",
+        "message_label": "Meddelande",
+        "message_placeholder": "Berätta mer om din förfrågan...",
+        "submit_button": "Skicka meddelande"
+    }
+}

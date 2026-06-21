@@ -1,0 +1,277 @@
+{
+    "DedicatedMetadata": {
+        "title": "Dedicated Server Hosting | Kraken Hosting",
+        "description": "High-performance dedicated server hosting with full root access, enterprise-grade hardware, and 24/7 support. Perfect for demanding applications and high-traffic websites."
+    },
+    "DedicatedHero": {
+        "title": "Enterprise <span class=\"text-[#89d957]\">Dedicated Servers</span>",
+        "subtitle": "Experience unmatched performance with bare-metal dedicated servers. Full root access, enterprise-grade hardware, and complete isolation for your most demanding workloads.",
+        "features": [
+            "100% Dedicated Resources",
+            "Full Root Access",
+            "DDoS Protection Included",
+            "24/7 Expert Support"
+        ],
+        "starting_at": "Starting at",
+        "price": "€99.00",
+        "period": "/mo*",
+        "cta_button": "View plans",
+        "bottom_features": {
+            "uptime": "99.99% Uptime SLA",
+            "ddos": "Free DDoS Protection",
+            "managed": "Fully Managed Options"
+        },
+        "regions_title": "Available Regions",
+        "regions": {
+            "europe": "Europe",
+            "north_america": "North America",
+            "asia": "Asia",
+            "south_america": "South America",
+            "africa": "Africa",
+            "middle_east": "Middle East",
+            "oceania": "Oceania"
+        }
+    },
+    "DedicatedPricing": {
+        "title": "Dedicated Server Plans",
+        "subtitle": "Choose from our range of high-performance dedicated servers, each built with enterprise-grade components and optimized for reliability.",
+        "managed_server": "Managed server",
+        "order_now": "Order now",
+        "plans": {
+            "starter": {
+                "name": "Dedicated Starter",
+                "description": "Entry-level dedicated server for small businesses.",
+                "price": "€99.00",
+                "period": "/mo",
+                "model": "Kraken-DED-STARTER",
+                "original_price": "€99.00 - 1 month",
+                "features": [
+                    "Intel Xeon E3-1230 v6",
+                    "16GB DDR4 ECC RAM",
+                    "2x 500GB SSD",
+                    "1 IPv4 Dedicated IP",
+                    "Free DDoS Protection",
+                    "10 Gbit/s Port Speed"
+                ],
+                "bandwidth": "Unmetered Bandwidth 10 Gbit/s"
+            },
+            "business": {
+                "name": "Dedicated Business",
+                "description": "Powerful server for growing businesses.",
+                "price": "€149.00",
+                "period": "/mo",
+                "model": "Kraken-DED-BUSINESS",
+                "original_price": "€149.00 - 1 month",
+                "features": [
+                    "Intel Xeon E5-1650 v4",
+                    "32GB DDR4 ECC RAM",
+                    "2x 1TB NVMe SSD",
+                    "1 IPv4 Dedicated IP",
+                    "Free DDoS Protection",
+                    "10 Gbit/s Port Speed"
+                ],
+                "bandwidth": "Unmetered Bandwidth 10 Gbit/s"
+            },
+            "enterprise": {
+                "name": "Dedicated Enterprise",
+                "description": "High-performance server for demanding workloads.",
+                "price": "€249.00",
+                "period": "/mo",
+                "model": "Kraken-DED-ENTERPRISE",
+                "original_price": "€249.00 - 1 month",
+                "features": [
+                    "Dual Intel Xeon Gold 6230",
+                    "64GB DDR4 ECC RAM",
+                    "4x 2TB NVMe SSD (RAID)",
+                    "2 IPv4 Dedicated IPs",
+                    "Free DDoS Protection",
+                    "10 Gbit/s Port Speed"
+                ],
+                "bandwidth": "Unmetered Bandwidth 10 Gbit/s"
+            },
+            "extreme": {
+                "name": "Dedicated Extreme",
+                "description": "Maximum power for enterprise applications.",
+                "price": "€499.00",
+                "period": "/mo",
+                "model": "Kraken-DED-EXTREME",
+                "original_price": "€499.00 - 1 month",
+                "features": [
+                    "Dual AMD EPYC 7543",
+                    "128GB DDR4 ECC RAM",
+                    "8x 4TB NVMe SSD (RAID)",
+                    "4 IPv4 Dedicated IPs",
+                    "Free DDoS Protection",
+                    "25 Gbit/s Port Speed"
+                ],
+                "bandwidth": "Unmetered Bandwidth 25 Gbit/s"
+            }
+        },
+        "bottom_cta": {
+            "title": "Need a custom configuration?",
+            "subtitle": "Contact our sales team for custom dedicated server solutions tailored to your specific requirements.",
+            "button": "Contact Sales >"
+        }
+    },
+    "DedicatedFeatures": {
+        "title": "Enterprise-Grade Dedicated Server Hosting",
+        "subtitle": "Deploy your critical applications on powerful bare-metal servers with complete resource isolation, maximum performance, and full control over your hosting environment.",
+        "cards": [
+            {
+                "title": "100% Dedicated Resources",
+                "description": "No resource sharing. All CPU, RAM, and storage are exclusively yours for maximum performance and predictability.",
+                "image": "/images/vps/VPS (1).svg",
+                "alt": "Dedicated Resources"
+            },
+            {
+                "title": "Full Root Access",
+                "description": "Complete control over your server environment. Install any software, configure any settings, and customize to your needs.",
+                "image": "/images/vps/VPS (2).svg",
+                "alt": "Root Access"
+            },
+            {
+                "title": "Enterprise Hardware",
+                "description": "Built with enterprise-grade components including ECC RAM, server-grade CPUs, and enterprise SSDs for maximum reliability.",
+                "image": "/images/vps/VPS (3).svg",
+                "alt": "Enterprise Hardware"
+            },
+            {
+                "title": "Advanced DDoS Protection",
+                "description": "Protect your server from volumetric attacks with our enterprise-grade DDoS mitigation included free with every server.",
+                "image": "/images/vps/VPS (4).svg",
+                "alt": "DDoS Protection"
+            },
+            {
+                "title": "Free SSL Certificate",
+                "description": "Secure your websites with a free 'Let's Encrypt' SSL certificate, instantly boosting SEO and user trust.",
+                "image": "/images/vps/ssl.svg",
+                "alt": "Free SSL"
+            },
+            {
+                "title": "24/7 Server Monitoring",
+                "description": "Our team monitors your server around the clock, proactively addressing issues before they impact your services.",
+                "image": "/images/vps/security.svg",
+                "alt": "Server Monitoring"
+            },
+            {
+                "title": "Money Back Guarantee",
+                "description": "Try our dedicated hosting risk-free. If it's not right for you, get a full refund within 30 days.",
+                "image": "/images/vps/money-back.svg",
+                "alt": "Money Back"
+            }
+        ]
+    },
+    "DedicatedDetailedFeatures": {
+        "migration": {
+            "floating_text": "Seamless migration...",
+            "title": "Free Migration Services",
+            "description": "Move your existing infrastructure to Kraken Hosting for free. Our expert team will handle the entire migration process, ensuring minimal downtime and a smooth transition for your dedicated server environment."
+        },
+        "support": {
+            "title": "24/7 Expert Support",
+            "description": "Our certified engineers are available around the clock to assist with any server-related issues. From initial setup to ongoing maintenance, we're here to ensure your dedicated server performs optimally."
+        }
+    },
+    "DedicatedVisionSection": {
+        "title": "Power Your Vision with Bare-Metal Performance",
+        "subtitle": "When your business demands the highest level of performance, security, and control, dedicated servers deliver. Focus on growing your business while we handle the infrastructure, security, and reliability.",
+        "banner": {
+            "title": "Ready to Go Dedicated?",
+            "description": "Experience the power of bare-metal servers with full control, enterprise hardware, and expert support. Migrate your infrastructure today with zero hassle.",
+            "cta_button": "Choose Plan",
+            "guarantee": "30 Day Money-back Guarantee"
+        }
+    },
+    "DedicatedFAQ": {
+        "title": "Frequently Asked Questions About <span class=\"text-[#bff747]\">Dedicated Servers</span>",
+        "items": [
+            {
+                "question": "What is a dedicated server?",
+                "answer": "A dedicated server is a physical server exclusively rented by one client. Unlike shared or VPS hosting, you get 100% of the server's resources (CPU, RAM, storage) with no sharing, providing maximum performance and control."
+            },
+            {
+                "question": "What are the advantages of a dedicated server over VPS?",
+                "answer": "Dedicated servers offer complete resource isolation, no 'noisy neighbor' issues, better performance for resource-intensive applications, enhanced security, and full hardware access. Ideal for high-traffic websites, databases, and enterprise applications."
+            },
+            {
+                "question": "Do I need technical knowledge to manage a dedicated server?",
+                "answer": "While dedicated servers offer full control, our managed services option includes server administration, security updates, and monitoring. You can focus on your business while we handle the technical aspects."
+            },
+            {
+                "question": "What operating systems can I install?",
+                "answer": "You can install any operating system you prefer, including various Linux distributions (Ubuntu, CentOS, Debian, etc.), Windows Server, or custom ISOs. Full root access gives you complete flexibility."
+            },
+            {
+                "question": "Is DDoS protection included?",
+                "answer": "Yes! All our dedicated servers include enterprise-grade DDoS protection at no additional cost, protecting your server from volumetric attacks and ensuring your services remain online."
+            },
+            {
+                "question": "Can I upgrade my server resources?",
+                "answer": "Yes, we offer flexible upgrade options. You can upgrade RAM, storage, or migrate to a more powerful server as your needs grow. Contact our sales team for upgrade options."
+            },
+            {
+                "question": "What support is included?",
+                "answer": "All dedicated servers include 24/7 technical support, server monitoring, and network management. Our managed hosting option adds OS updates, security patches, and proactive server administration."
+            },
+            {
+                "question": "How quickly can my server be deployed?",
+                "answer": "Standard dedicated servers are typically deployed within 24-48 hours after payment verification. Custom configurations may take additional time depending on hardware availability."
+            },
+            {
+                "question": "What is the difference between managed and unmanaged dedicated servers?",
+                "answer": "Unmanaged servers give you full control but require you to handle all administration. Managed servers include our team handling OS updates, security patches, monitoring, and general server maintenance."
+            },
+            {
+                "question": "Do you offer RAID configurations?",
+                "answer": "Yes, we offer various RAID configurations (RAID 0, 1, 5, 10) for data redundancy and improved performance. RAID configuration can be selected during ordering or set up on request."
+            },
+            {
+                "question": "What bandwidth is included?",
+                "answer": "All our dedicated servers include unmetered bandwidth on high-speed ports (10 Gbit/s or 25 Gbit/s depending on the plan). Fair usage policy applies."
+            },
+            {
+                "question": "Can I host game servers on dedicated servers?",
+                "answer": "Absolutely! Dedicated servers are perfect for game hosting due to their high performance and low latency. You can host any game server that meets our acceptable use policy."
+            }
+        ]
+    },
+    "DedicatedDeployment": {
+        "title": "Dedicated Server with Flexible OS & App Deployment",
+        "subtitle": "Choose your preferred operating system, control panel, or custom configuration. Our dedicated servers support any deployment scenario you need.",
+        "tabs": {
+            "applications": "Applications",
+            "plain_os": "Plain OS",
+            "control_panel": "Control Panel"
+        },
+        "applications": [
+            { "name": "Docker", "icon": "https://cdn.simpleicons.org/docker/2496ED" },
+            { "name": "Kubernetes", "icon": "https://cdn.simpleicons.org/kubernetes/326CE5" },
+            { "name": "Nginx", "icon": "https://cdn.simpleicons.org/nginx/009639" },
+            { "name": "Apache", "icon": "https://cdn.simpleicons.org/apache/D22128" },
+            { "name": "MySQL", "icon": "https://cdn.simpleicons.org/mysql/4479A1" },
+            { "name": "PostgreSQL", "icon": "https://cdn.simpleicons.org/postgresql/4169E1" },
+            { "name": "Redis", "icon": "https://cdn.simpleicons.org/redis/DC382D" },
+            { "name": "MongoDB", "icon": "https://cdn.simpleicons.org/mongodb/47A248" }
+        ],
+        "plain_os": [
+            { "name": "Ubuntu Server", "icon": "https://cdn.simpleicons.org/ubuntu/E95420" },
+            { "name": "Debian", "icon": "https://cdn.simpleicons.org/debian/A81D33" },
+            { "name": "CentOS", "icon": "https://cdn.simpleicons.org/centos/262577" },
+            { "name": "Rocky Linux", "icon": "https://cdn.simpleicons.org/rockylinux/10B981" },
+            { "name": "Alma Linux", "icon": "https://cdn.simpleicons.org/almalinux/0F4266" },
+            { "name": "Windows Server", "icon": "https://cdn.simpleicons.org/windows/0078D6" },
+            { "name": "Fedora Server", "icon": "https://cdn.simpleicons.org/fedora/51A2DA" },
+            { "name": "Proxmox VE", "icon": "https://cdn.simpleicons.org/proxmox/E57000" }
+        ],
+        "control_panel": [
+            { "name": "cPanel", "icon": "https://cdn.simpleicons.org/cpanel/FF6C2C" },
+            { "name": "Plesk", "icon": "https://cdn.simpleicons.org/plesk/52BBE6" },
+            { "name": "DirectAdmin", "icon": "https://cdn.simpleicons.org/directus/64F" },
+            { "name": "CyberPanel", "icon": "https://cdn.simpleicons.org/cpanel/00D4AA" },
+            { "name": "Webmin", "icon": "https://cdn.simpleicons.org/webmin/7DA0D0" },
+            { "name": "CloudPanel", "icon": "https://cdn.simpleicons.org/icloud/3693F3" },
+            { "name": "VirtualMin", "icon": "https://cdn.simpleicons.org/v/8B5CF6" },
+            { "name": "HestiaCP", "icon": "https://cdn.simpleicons.org/homeassistant/A855F7" }
+        ]
+    }
+}

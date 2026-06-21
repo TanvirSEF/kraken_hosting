@@ -1,0 +1,69 @@
+{
+    "VPNMetadata": {
+        "title": "Kraken Secure VPN - Anonym och säker",
+        "description": "Skydda din digitala identitet med Kraken Secure VPN. Företagsklassad kryptering, noll loggar och total frihet."
+    },
+    "VPNHero": {
+        "title": "Kraken Secure VPN",
+        "description": "Återerövra din digitala frihet. Kraken Secure VPN krypterar din anslutning, maskerar din identitet och ger en säker tunnel genom internetts kaosa. Surfa utan gränser, bläddra utan spår.",
+        "features": {
+            "security": {
+                "title": "Stålhärdad säkerhet",
+                "description": "Företagsklassad kryptering som skyddar varje paket."
+            },
+            "privacy": {
+                "title": "Total integritet",
+                "description": "Dina data är bara dina. Vi säkerställer att ingen annan ser dem."
+            },
+            "simplicity": {
+                "title": "Omedelbart skydd",
+                "description": "Säkra din anslutning med en enda intuitiv klickning."
+            }
+        }
+    },
+    "WhatIsVpn": {
+        "banner_title": "Vad är företags-VPN?",
+        "content_title": "vad du får",
+        "content_description": "Hybridarbete är här för att stanna, och detsamma gäller för de risker och cyberhot det skapar. Det är därför varje modernt företag behöver ett virtuellt privat nätverk (VPN).",
+        "bullets": {
+            "point_1": "Krypterar känslig data under transport",
+            "point_2": "Säkrar fjärråtkomst",
+            "point_3": "Stärker efterlevnaden"
+        },
+        "pricing_card": {
+            "card_title": "Företags-VPN-plan",
+            "card_description": "Säkra hela ditt team med en enkel plan.",
+            "price_prefix": "Från",
+            "price_value": "€9.99",
+            "price_suffix": "/användare/mån",
+            "dropdown_label": "12 månader - €9.99/användare",
+            "button": "Starta gratis provperiod"
+        }
+    },
+    "WhoIsVpnFor": {
+        "title": "Vem är företags-VPN för?",
+        "startups": {
+            "title": "Startups",
+            "description": "Prisvärd företagsklassad säkerhet som växer med dig"
+        },
+        "smbs": {
+            "title": "SM-företag",
+            "description": "Enkelt, snabbutplacerat skydd för fjärrteam och hybridarbete"
+        },
+        "enterprises": {
+            "title": "Företag",
+            "description": "Sömlös plats-till-plats-anslutning som håller globala team säkra"
+        }
+    },
+    "WhyKrakenVpn": {
+        "title": "Varför Kraken VPN är det bästa för företag",
+        "fast": {
+            "title": "En av de snabbaste VPN",
+            "description": "Ett VPN-protokoll av ny generation som erbjuder förbättrad anslutning, snabbare hastigheter och bättre säkerhetsåtgärder än andra VPN-protokoll."
+        },
+        "secure": {
+            "title": "Säkrar företag av alla storlekar",
+            "description": "NordLayer kan sömlöst integrera med din nuvarande svit av applikationer och resurser utan störningar för din arbetsstyrka. Detta gör NordLayer till ett utmärkt val som VPN för små företag eller VPN för företagsnätverk."
+        }
+    }
+}

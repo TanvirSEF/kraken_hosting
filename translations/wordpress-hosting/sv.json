@@ -1,0 +1,258 @@
+{
+    "WordPressMetadata": {
+        "title": "Hanterad WordPress-hosting - Kraken Hosting",
+        "description": "Upplev 5x snabbare laddningstider med vår LiteSpeed WordPress-hosting."
+    },
+    "Hero": {
+        "title": "Hanterad WordPress <span class=\"bg-gradient-to-r from-[#89d957] to-[#c9e265] bg-clip-text text-transparent\">hosting</span>",
+        "subtitle": "Ta din webbplats till nästa nivå med våra LiteSpeed WordPress-hostingplaner och upplev våra 5x snabbare laddningstider än konkurrerande tjänster. Våra WP-hostinglösningar är precisionsbyggda för att maximera hastighet och prestanda.",
+        "cta_primary": "Se planer",
+        "features": [
+            "99.99% upptidsgaranti",
+            "Njut av obegränsad bandbredd",
+            "Gratis DDoS-skydd",
+            "24/7 experthjälp"
+        ],
+        "pricing": {
+            "first_year": "Första året",
+            "price": "€11.00",
+            "period": "per år",
+            "original_price": "€54.00 per år"
+        },
+        "bottom_icons": {
+            "bandwidth": "Obegränsad bandbredd och databaser",
+            "ddos": "Gratis DDoS-skydd",
+            "wordpress": "Gratis WordPress Manager och SSL"
+        }
+    },
+    "WordPressPackages": {
+        "title": "Ingår i alla WordPress-paket",
+        "features": [
+            "WordPress är det enklaste CMS:et i världen",
+            "Över 10 000 gratis teman att välja mellan",
+            "Installera WordPress med bara 1 klick",
+            "Perfekt verktyg för din bloggwebbplats",
+            "Mobilresponsiv för både mobil och surfplatta",
+            "Anpassa WordPress med din egen kod och HTML"
+        ],
+        "badges": {
+            "one_click": {
+                "title": "Installera WordPress med",
+                "subtitle": "Bara 1 klick"
+            },
+            "five_seconds": {
+                "title": "Installera WordPress på",
+                "subtitle": "5 sekunder"
+            }
+        }
+    },
+    "PricingPlans": {
+        "title": "Välj den bästa hanterade WordPress-hostingplanen",
+        "subtitle": "Utveckla ditt företag med WordPress problemfri, tillförlitlig prestanda.",
+        "managed_server": "Hanterad server",
+        "order_now": "Beställ nu",
+        "plan_subtitles": [
+            "Den idealiska utgångspunkten för WordPress-hosting!",
+            "Kraftfull hosting byggd för medelstora företag.",
+            "Avancerade resurser för expanderande projekt.",
+            "För de som kräver topprestanda – väcka Kraken i din hosting."
+        ],
+        "plans": {
+            "webhosting_basic": {
+                "name": "Webhosting Basic",
+                "description": "Den idealiska utgångspunkten för WordPress-hosting!",
+                "price": "€1.00 per år",
+                "original_price": "€54.00 per år",
+                "first_year": "Första året",
+                "features": [
+                    "5 webbplatser",
+                    "30 GB NVMe SSD",
+                    "Gratis WordPress Manager",
+                    "10 e-postkonton",
+                    "WordPress-acceleration",
+                    "WP-CLI",
+                    "2 databaser"
+                ]
+            },
+            "webhosting_starter": {
+                "name": "Webhosting Starter",
+                "description": "Kraftfull hosting byggd för medelstora företag.",
+                "price": "€5.00 per år",
+                "original_price": "€110.00 per år",
+                "first_year": "Första året",
+                "features": [
+                    "50 webbplatser",
+                    "100 GB NVMe SSD",
+                    "Gratis WordPress Manager",
+                    "Gratis e-post",
+                    "WordPress-acceleration",
+                    "WordPress Multisite",
+                    "WP-CLI",
+                    "Obegränsade databaser"
+                ]
+            },
+            "webhosting_growster": {
+                "name": "Webhosting Growster",
+                "description": "Avancerade resurser för expanderande projekt.",
+                "price": "€32.00 per år",
+                "original_price": "€220.00 per år",
+                "first_year": "Första året",
+                "features": [
+                    "100 webbplatser",
+                    "500 GB NVMe SSD",
+                    "Gratis WordPress Manager",
+                    "Gratis e-post",
+                    "WordPress-acceleration",
+                    "WordPress Multisite",
+                    "WP-CLI",
+                    "Obegränsade databaser"
+                ]
+            },
+            "webhosting_kraken": {
+                "name": "Webhosting Kraken",
+                "description": "För de som kräver topprestanda – väcka Kraken i din hosting.",
+                "price": "€32.00 per år",
+                "original_price": "€220.00 per år",
+                "first_year": "Första året",
+                "features": [
+                    "300 webbplatser",
+                    "500 GB NVMe SSD",
+                    "Gratis WordPress Manager",
+                    "Gratis e-post",
+                    "WordPress-acceleration",
+                    "WordPress Multisite",
+                    "WP-CLI",
+                    "Obegränsade databaser"
+                ]
+            }
+        }
+    },
+    "WordPressFeatures": {
+        "title": "Kraftfulla hanterade WordPress-hostingfunktioner",
+        "subtitle": "Vi är en kraftfull, men enkel hostingleverantör. Starta din WordPress-blogg på vår lättanvända WordPress-plan. Vår 30-dagars pengarna-tillbaka-garanti ger dig trygghet!",
+        "cards": [
+            {
+                "title": "Omedelbar WordPress-installation",
+                "description": "Vi installerar WordPress åt dig! Dra nytta av vår automatiserade WordPress-installation och våra unika och kraftfulla servrar.",
+                "image": "/images/wordpress-hosting/features/setup.svg",
+                "alt": "Omedelbar WordPress-installation"
+            },
+            {
+                "title": "Automatiserade backups",
+                "description": "Kraken Hosting gör backups enkelt, vi skapar backups av din WordPress-webbplats dagligen.",
+                "image": "/images/wordpress-hosting/features/backups.svg",
+                "alt": "Automatiserade backups"
+            },
+            {
+                "title": "Obegränsad bandbredd",
+                "description": "Det finns inga gränser på mängden trafik din hostade webbplats eller app kan ta emot. Allt vi ber om är att du följer vår obegränsade policy.",
+                "image": "/images/wordpress-hosting/features/bandwidth.svg",
+                "alt": "Obegränsad bandbredd"
+            },
+            {
+                "title": "Blixtrande WordPress-prestanda och hastighet",
+                "description": "Få en omfattande WordPress-prestandalösning som dramatiskt snabbar upp dina webbplatser. Kraftfull caching, PHP-versionskontroll och mer!",
+                "image": "/images/wordpress-hosting/features/speed.svg",
+                "alt": "Blixtrande prestanda"
+            },
+            {
+                "title": "Gratis SSL-certifikat",
+                "description": "Vi tillhandahåller ett gratis 'Let's Encrypt' SSL-certifikat, som omedelbart förbättrar SEO med Google.",
+                "image": "/images/wordpress-hosting/features/ssl.svg",
+                "alt": "Gratis SSL"
+            },
+            {
+                "title": "Säkerhet och uppdateringar",
+                "description": "Vi uppdaterar automatiskt dina instanser och deras tillägg till den senaste versionen och patchar mot vanliga säkerhetsproblem.",
+                "image": "/images/wordpress-hosting/features/security.svg",
+                "alt": "Säkerhet"
+            },
+            {
+                "title": "Pengarna-tillbaka-garanti",
+                "description": "Prova vår hosting riskfritt. Om det inte är rätt för dig, få en fullständig återbetalning inom 30 dagar.",
+                "image": "/images/wordpress-hosting/features/money-back.svg",
+                "alt": "Pengarna-tillbaka"
+            }
+        ]
+    },
+    "WordPressDetailedFeatures": {
+        "app_installs": [
+            {
+                "title": "Omedelbar WordPress-installation",
+                "description": "Vi installerar WordPress åt dig! Dra nytta av vår automatiserade WordPress-installation och våra unika och kraftfulla servrar."
+            },
+            {
+                "title": "Automatiserade backups",
+                "description": "Kraken Hosting gör backups enkelt, vi skapar backups av din WordPress-webbplats dagligen."
+            },
+            {
+                "title": "Obegränsad bandbredd",
+                "description": "Det finns inga gränser på mängden trafik din hostade webbplats eller app kan ta emot. Allt vi ber om är att du följer vår obegränsade policy."
+            }
+        ],
+        "migration": {
+            "floating_text": "Wow det var enkelt...",
+            "title": "Gratis migreringstjänster",
+            "description": "Din webbplats kan nu flyttas gratis till Kraken Hosting. Du kommer att få individualiserad service från vår personal. Med minsta möjliga störning på din webbplats och e-posttjänster kopieras allt som är associerat med din webbplats perfekt, installeras om och konfigureras om på din nya server."
+        },
+        "support": {
+            "title": "24/7 live-support",
+            "description": "Kämpar du? Våra hosting-proffs finns tillgängliga för att hjälpa dig via live-chatt. Oavsett om det är första gången du ställer in eller om ett problem behöver lösas, kan vi hjälpa med alla delade hosting-krav som kan uppstå. Kontakta oss nu och låt oss göra webbhosting-processen enkel!"
+        }
+    },
+    "WordPressVisionSection": {
+        "title": "Släpp loss din vision. Vi sköter resten.",
+        "subtitle": "Vi vet att säkerhet och integritet är viktigt för dig. Det är därför Kraken Hosting har tänkt på absolut allt, så att du, vår kund, kan fokusera på det du gör bäst: din vision, dina försäljningar, ditt budskap. Låt oss ta hand om din webbplats, webbhosting och allt däremellan.",
+        "banner": {
+            "title": "Migrera till den perfekta WordPress-hostingen gratis!",
+            "description": "Allt som är associerat med din webbplats kopieras perfekt, installeras om och konfigureras om på din nya server, med minsta möjliga påverkan på dina webbplats- och e-posttjänster.",
+            "cta_button": "Välj plan",
+            "guarantee": "30 dagars pengarna-tillbaka-garanti"
+        }
+    },
+    "WordPressFAQ": {
+        "title": "Vanliga frågor om <span class=\"text-[#bff747]\">WordPress</span>",
+        "items": [
+            {
+                "question": "Vilken WordPress-hostingplan ska jag köpa?",
+                "answer": "Den bästa planen beror på dina specifika behov. Om du precis börjar är vår starter-plan perfekt. För webbplatser med hög trafik eller e-handelsbutiker levererar vi mer resurser och kraft med våra högre nivåers planer."
+            },
+            {
+                "question": "Vem passar WordPress bäst för?",
+                "answer": "WordPress är perfekt för alla! Från bloggare och småföretag till stora företag och e-handelsbutiker, dess flexibilitet gör det till världens mest populära CMS."
+            },
+            {
+                "question": "Hur får jag WordPress-hjälp?",
+                "answer": "Vårt supportteam är tillgängligt 24/7. Du kan också komma åt vår omfattande kunskapsbas eller gå med i de livliga WordPress-communityforumen för hjälp."
+            },
+            {
+                "question": "Vad är skillnaden mellan webbhosting och WordPress-hosting?",
+                "answer": "WordPress-hosting är specifikt optimerat för WordPress-webbplatser och ger dig bättre prestanda och säkerhet. Det inkluderar ofta funktioner som en-klicks-installation och automatiska uppdateringar som vanlig webbhosting kanske inte erbjuder."
+            },
+            {
+                "question": "Varför ska jag välja WordPress-hosting?",
+                "answer": "Att välja WordPress-hosting säkerställer att din webbplats körs på servrar optimerade för WordPress-prestanda, vilket ger snabbare laddningstider, bättre säkerhet och specialiserat stöd."
+            },
+            {
+                "question": "Vilka är fördelarna med hanterad WordPress-hosting?",
+                "answer": "Hanterad WordPress-hosting tar hand om det tekniska - uppdateringar, backups och säkerhet - så att du kan fokusera på att skapa innehåll och växa ditt företag."
+            },
+            {
+                "question": "Kan jag använda WordPress-hosting för e-handelswebbplatser?",
+                "answer": "Absolut! WordPress med WooCommerce är en kraftfull kombination för att bygga onlinebutiker. Vår hosting är optimerad för att hantera e-handelstrafikens krav."
+            },
+            {
+                "question": "Vad är UltaPress och hur fungerar det?",
+                "answer": "UltaPress är vår proprietära optimeringsmotor utformad för att accelerera WordPress-webbplatser, vilket säkerställer blixtsnabba laddningstider och överlägsen prestanda."
+            },
+            {
+                "question": "Hur hjälper UltaPress med design?",
+                "answer": "UltaPress inkluderar verktyg och teman som effektiviserar designprocessen, vilket gör det enklare än någonsin att bygga professionellt utseende webbplatser utan kodningskunskaper."
+            },
+            {
+                "question": "Vad är WordPress-hosting?",
+                "answer": "WordPress-hosting är en form av webbhosting specifikt optimerad för att köra WordPress-webbplatser, med funktioner och prestandaförbättringar skräddarsydda för plattformen."
+            }
+        ]
+    }
+}

@@ -1,0 +1,108 @@
+{
+    "SLA": {
+        "title": "Servicenivåavtal",
+        "revised": "Reviderad: 12.12.2025",
+        "sections": {
+            "1": {
+                "title": "1. Syfte och omfattning",
+                "content": "Detta SLA beskriver servicenivåmål, ersättningar och begränsningar som gäller för alla KrakenHostings offshore-tjänster, inklusive VPS, dedikerade servrar, molnmiljöer och anpassade hostinglösningar."
+            },
+            "2": {
+                "title": "2. Upptidsgaranti",
+                "content": "Upptid beräknas månadsvis och representerar nätverkstillgänglighet från vår infrastruktur till uppströms-backbone-leverantörer.",
+                "list": [
+                    {
+                        "term": "Standard hosting:",
+                        "definition": "99,9 % månadsupptid"
+                    },
+                    {
+                        "term": "Premium hosting:",
+                        "definition": "99,99 % månadsupptid"
+                    }
+                ]
+            },
+            "3": {
+                "title": "3. Viktiga definitioner",
+                "definitions": [
+                    {
+                        "term": "Nertid:",
+                        "definition": "Period under vilken Kunden inte kan nå servern på grund av ett fel i KrakenHostings nätverk, verifierat av vår övervakning."
+                    },
+                    {
+                        "term": "Utesluten otillgänglighet:",
+                        "definition": "Schemalagt underhåll, kundfelkonfiguration, tredje parts programvarufel, DDoS eller annan fientlig trafik, force majeure-händelser, uppströms-avbrott eller eventuella problem utanför KrakenHostings direkta kontroll."
+                    }
+                ],
+                "support": {
+                    "term": "Supportresponstid:",
+                    "definition": "Tid mellan skapande av ticket och första mänskliga bekräftelse (inte lösning).",
+                    "list": [
+                        "Standard SLA: ≤ 120 min",
+                        "Premium SLA: ≤ 30 min"
+                    ]
+                }
+            },
+            "4": {
+                "title": "4. Åtgärder – Servicekrediter",
+                "content": "Om vi inte uppfyller det månatliga upptidsmålet kan du begära servicekrediter:",
+                "credits": [
+                    {
+                        "condition": "< 99,9 %",
+                        "value": "10 % av månadsavgiften"
+                    },
+                    {
+                        "condition": "< 99,0 %",
+                        "value": "25 % av månadsavgiften"
+                    },
+                    {
+                        "condition": "< 95,0 %",
+                        "value": "50 % av månadsavgiften (maximum)"
+                    }
+                ],
+                "footer": "Krediter appliceras på framtida fakturor, kan inte bytas mot kontanter och är din enda ersättning för SLA-överträdelser."
+            },
+            "5": {
+                "title": "5. Begäran om servicekrediter",
+                "list": [
+                    "Öppna en supportticket inom 48 timmar från incidentens start.",
+                    "Inkludera kontouppgifter och en tydlig beskrivning av avbrottet.",
+                    "Låt oss verifiera händelsen med vår interna övervakning."
+                ],
+                "footer": "Begäran mottagna efter 48 timmar kan nekas."
+            },
+            "6": {
+                "title": "6. Schemalagt underhåll",
+                "content": "Vi kan utföra underhåll för att bevara prestanda, säkerhet eller efterlevnad. Underhållsfönster utesluts från upptidsberäkningar och, när det är möjligt, tillkännages i förväg."
+            },
+            "7": {
+                "title": "7. Hårdvaruersättning",
+                "content": "Om en dedikerad serverkomponent misslyckas kommer vi att ersätta den inom två (2) timmar efter bekräftad diagnos. Timern startar när vi bekräftar tickern och slutar när den nya delen är installerad och påslagen."
+            },
+            "8": {
+                "title": "8. Övervakning och verifiering",
+                "content": "Endast KrakenHostings interna övervakningsdata används för att fastställa nertid för SLA-ändamål. Externa övervakare kan konsulteras men är inte auktoritativa."
+            },
+            "9": {
+                "title": "9. SLA-undantag",
+                "content": "Detta SLA täcker inte avbrott orsakade av:",
+                "list": [
+                    "Allmänna villkor eller AUP-överträdelser",
+                    "Kundinstallerad programvara eller skript",
+                    "Skadlig programvara eller säkerhetsintrång på kundsidan",
+                    "DDoS-attacker riktade mot din tjänst",
+                    "Konfigurationsändringar gjorda av dig",
+                    "Force majeure-händelser (naturkatastrofer, krig, sanktioner, etc.)",
+                    "Uppströmsleverantörsavbrott utanför vår kontroll"
+                ]
+            },
+            "10": {
+                "title": "10. Ändringar av detta SLA",
+                "content": "Vi kan uppdatera detta SLA när som helst; den reviderade versionen träder i kraft omedelbart vid publicering på vår webbplats. Fortsatt användning av Tjänsterna efter publicering utgör godkännande av det uppdaterade SLA."
+            },
+            "11": {
+                "title": "11. Kontakt",
+                "content": "Frågor eller kreditbegäranden, vänligen kontakta:"
+            }
+        }
+    }
+}

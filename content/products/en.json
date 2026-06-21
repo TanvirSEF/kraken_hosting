@@ -1,0 +1,84 @@
+{
+  "language": "en",
+  "hero": {
+    "title": "Protect your website with advanced security",
+    "description": "Comprehensive protection designed to neutralize threats before they reach your site. We combine advanced encryption, real-time monitoring, and proactive defense to ensure your business remains untouchable and online.",
+    "features": [
+      {
+        "title": "24/7 support",
+        "description": "Our dedicated support team is available 24/7 via chat, email, and phone, and helps you as soon as you need us!"
+      },
+      {
+        "title": "Daily backup",
+        "description": "We run a backup of our entire server environment every night in case you happen to delete or break something"
+      },
+      {
+        "title": "30-day money-back guarantee",
+        "description": "We guarantee that you will be satisfied with our services and therefore offer a 45-day money-back guarantee on your web hosting."
+      },
+      {
+        "title": "24/7 monitoring",
+        "description": "We monitor our services around the clock, and if anything goes down, our technicians receive an alert immediately."
+      }
+    ]
+  },
+  "productsList": {
+    "title": "Security services for your website",
+    "buttonText": "Order now",
+    "products": [
+      {
+        "title": "Sectigo SSL Wildcard",
+        "description": "is an important addition to have on your website.",
+        "price": "€140",
+        "pricePrefix": "From.",
+        "duration": "12 month - €140"
+      },
+      {
+        "title": "BitNinja",
+        "description": "Ultimate security for your Linux server.",
+        "price": "€13",
+        "pricePrefix": "From.",
+        "duration": "1 month - €13"
+      },
+      {
+        "title": "Kraken Patchman",
+        "description": "Automate security updates.",
+        "price": "€10",
+        "pricePrefix": "From.",
+        "duration": "1 month - €10"
+      },
+      {
+        "title": "Managed Server",
+        "description": "Complete managed service for your server. Installation, monitoring, 24/7 technical support, and updates.",
+        "price": "€40",
+        "pricePrefix": "From.",
+        "duration": "1 month - €40"
+      },
+      {
+        "title": "Kraken Secure Web",
+        "description": "Our cleanup scanner that automatically removes malicious code from the website's database and files.",
+        "price": "€150",
+        "pricePrefix": "From.",
+        "duration": "12 month - €150"
+      },
+      {
+        "title": "ID Protection - Business",
+        "description": "With Kraken ID Protection, we guarantee that you will not be spammed by salespeople and companies.",
+        "price": "€150",
+        "pricePrefix": "From.",
+        "duration": "12 month - €150"
+      },
+      {
+        "title": "Kraken Secure VPN",
+        "description": "Browse securely by encrypting your traffic from prying eyes, hide your IP address and location. With Kraken VPN you are safe",
+        "price": "€150",
+        "pricePrefix": "From.",
+        "duration": "12 month - €150"
+      }
+    ]
+  },
+  "visionSection": {
+    "title": "Unleash Your Vision. We Handle the Rest.",
+    "description": "We know security and integrity are important to you. That's why Kraken Hosting has thought of absolutely everything, so you, our client, can focus on what you do best: your vision, your sales, your message. Let us take care of your website, web hosting and everything in between."
+  }
+}

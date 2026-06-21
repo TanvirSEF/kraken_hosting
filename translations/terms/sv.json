@@ -1,0 +1,164 @@
+{
+    "Terms": {
+        "title": "Allmänna villkor",
+        "revised": "Reviderad: 12.12.2025",
+        "overview": {
+            "title": "Översikt",
+            "content": "LÄS DETTA AVTAL NOGGRANT INNAN DU ANVÄNDER NÅGON KRAKEN-TJÄNST. DETTA ÄR ETT JURIDISKT BINDANDE AVTAL MELLAN KUNDEN (häri kallad \"Kunden\") OCH KRAKEN.",
+            "agreement": "Kraken åtar sig att tillhandahålla och leverera tjänster till Kunden, med förbehåll för följande Tjänstevillkor. Användning av Kraken-tjänsten utgör accept och godkännande av våra Allmänna villkor. Vi förbehåller oss rätten att göra ändringar i de tillhandahållna Tjänstevillkoren efter behov, utan meddelande till våra kunder."
+        },
+        "sections": {
+            "1": {
+                "title": "1. Tjänstens natur",
+                "content": "KrakenHosting tillhandahåller integritetsfokuserade och jurisdiktionellt distribuerade hostingtjänster. Serverplatser kan variera över flera länder, och infrastruktur kan ändras utan föregående meddelande. Alla Tjänster tillhandahålls \"i befintligt skick\", utan garantier, och med förståelsen för att offshore-hosting opererar under andra juridiska förväntningar än inhemska hostingleverantörer."
+            },
+            "2": {
+                "title": "2. Kontoregistrering",
+                "content": "För att skapa ett konto måste du tillhandahålla korrekt och uppdaterad information. Vi förbehåller oss rätten att vägra tjänst, begära verifiering eller avsluta konton efter eget gottfinnande. Du är ansvarig för all aktivitet som genomförs genom ditt konto."
+            },
+            "3": {
+                "title": "3. Policy för acceptabel användning (AUP)",
+                "content": "Kunder får inte använda Tjänsterna för:",
+                "list": [
+                    "Sexuellt utnyttjande av barn (nolltolerans)",
+                    "Skadlig programvara, utpressningsprogram, botnät",
+                    "Phishing, identitetsstöld eller finansbedrägerischeman",
+                    "Skicka oombedda massmejl (SPAM)",
+                    "Aktiviteter som avsiktligt orsakar skada på nätverk eller tredje parter",
+                    "Värdskap av innehåll som är olagligt enligt allmänt erkända internationella standarder"
+                ],
+                "footer": "Gråzons- eller högriskinnehåll (IPTV, vuxet innehåll, kryptotjänster, integritetsverktyg, proxies, etc.) är tillåtet så länge det inte kränker lagarna i värdlandet och inte hotar infrastrukturstabiliteten. Vi förbehåller oss rätten att avgöra vad som utgör missbruk."
+            },
+            "4": {
+                "title": "4. Kundens ansvar",
+                "content": "Du är ensamt ansvarig för:",
+                "list": [
+                    "Innehållet du är värd för",
+                    "Säkerheten och konfigurationen av din server",
+                    "Underhåll av säkerhetskopior",
+                    "Säkerställande av efterlevnad av alla tillämpliga lagar relevanta för din användning",
+                    "Svara på vidarebefordrade klagomål"
+                ],
+                "footer": "KrakenHosting är inte ansvarigt för dataförlust, felkonfiguration, intrång orsakade av svaga autentiseringsuppgifter eller misslyckande med att säkra din miljö."
+            },
+            "5": {
+                "title": "5. Betalningsvillkor",
+                "list": [
+                    "Betalning måste slutföras före tjänsteaktivering.",
+                    "Försenade eller uteblivna betalningar resulterar i automatisk suspension.",
+                    "Vi återställer inte data från utgångna tjänster.",
+                    "Kryptobetalningar är slutgiltiga och återbetalas inte på grund av blockchainens oföränderlighet.",
+                    "Återbetalningar (om några) ges endast efter KrakenHostings eget gottfinnande."
+                ],
+                "footer": "Chargebacks resulterar i omedelbart kontoupphörande."
+            },
+            "6": {
+                "title": "6. Servicenivåavtal (SLA)",
+                "content": "Vi siktar på 99,9% upptid månadsvis, exklusive:",
+                "list": [
+                    "Schemalagt underhåll",
+                    "Extern nätverksavbrott",
+                    "Cyberattacker (t.ex. DDoS)",
+                    "Force majeure-händelser",
+                    "Kundorsakade konfigurationsproblem"
+                ],
+                "footer": "Om upptiden faller under SLA kan kunder begära servicekrediter. Servicekrediter är den enda ersättningen för avbrott."
+            },
+            "7": {
+                "title": "7. Missbruks- och meddelandehantering",
+                "content": "KrakenHosting är en offshore-leverantör. Vi verkställer inte utländska rättsliga meddelanden automatiskt. Dock:",
+                "list": [
+                    "Giltiga klagomål kan vidarebefordras till kunden",
+                    "Endast klagomål baserade på värdlandets lagar kan kräva åtgärd",
+                    "Upprepade, allvarliga missbruk som påverkar nätverkshälsan kan resultera i suspension"
+                ],
+                "footer": "KrakenHosting övervakar inte kundinnehåll och är inte ansvarigt för värdat material."
+            },
+            "8": {
+                "title": "8. Immateriella rättigheter",
+                "list": [
+                    "Du behåller ägandet av allt innehåll du laddar upp.",
+                    "Du ger KrakenHosting en icke-exklusiv licens att lagra, överföra och bearbeta data uteslutande för leverans av Tjänsterna.",
+                    "KrakenHosting äger all operativ programvara, backend-system, varumärke, infrastruktur och immateriella rättigheter relaterade till Tjänsten."
+                ]
+            },
+            "9": {
+                "title": "9. Integritet och dataskydd",
+                "content": "KrakenHosting följer strikta interna integritetsprinciper:",
+                "list": [
+                    "Vi säljer inte kunddata.",
+                    "Vi övervakar inte kundaktivitet.",
+                    "Vi behåller inte loggar om det inte krävs av värdlandets lagstiftning.",
+                    "Vi svarar inte på utländska statliga begäran om det inte är lagligt krävt enligt tillämplig lokal lagstiftning."
+                ],
+                "footer": "För EU-kunder följer KrakenHosting GDPR-principerna, men är inte ett EU-registrerat företag. Se vår Integritetspolicy för fullständiga detaljer."
+            },
+            "10": {
+                "title": "10. Suspension och uppsägning",
+                "content": "Vi kan suspendera eller säga upp tjänst om:",
+                "list": [
+                    "Betalningar är försenade",
+                    "AUP överträds",
+                    "Upprepade missbruksklagomål hotar operativ stabilitet",
+                    "Bedräglig, falsk eller vilseledande information tillhandahålls",
+                    "Aktiviteter presenterar juridiska eller tekniska risker"
+                ],
+                "footer": "Ingen återbetalning tillhandahålls vid överträdelse eller uppsägning."
+            },
+            "11": {
+                "title": "11. Begränsning av ansvar",
+                "content": "Till den omfattning som tillåts av internationella kommersiella standarder:",
+                "list": [
+                    "Tjänster tillhandahålls utan garantier av något slag",
+                    "KrakenHosting är inte ansvarigt för:\n  – Förlorade vinster\n  – Affärsavbrott\n  – Dataförlust\n  – Säkerhetsintrång orsakade av användarens oaktsamhet\n  – Tredje parts åtgärder",
+                    "Vårt totala ansvar är strikt begränsat till det belopp som betalats av kunden under de senaste 12 månaderna."
+                ]
+            },
+            "12": {
+                "title": "12. Skadeslöshet",
+                "content": "Du samtycker till att hålla KrakenHosting skadeslöst mot eventuella anspråk, skador eller skulder som uppstår från:",
+                "list": [
+                    "Ditt innehåll",
+                    "Dina aktiviteter vid användning av Tjänsterna",
+                    "Rättsliga tvister som involverar ditt värdinnehåll",
+                    "Överträdelser av dessa Villkor"
+                ]
+            },
+            "13": {
+                "title": "13. Force majeure",
+                "content": "Vi är inte ansvariga för förseningar eller fel orsakade av omständigheter utanför vår rimliga kontroll, inklusive:",
+                "list": [
+                    "Naturkatastrofer",
+                    "Cyberattacker",
+                    "Politisk instabilitet",
+                    "Ström- eller globala nätverksfel",
+                    "Krig, sanktioner eller regulatoriska åtgärder"
+                ],
+                "footer": "Tjänster kan vara delvis eller helt otillgängliga under sådana händelser."
+            },
+            "14": {
+                "title": "14. Lagval och tvistlösning (Internationell/multijurisdiktionell)",
+                "content": "Detta Avtal regleras av allmänna principer för internationell kommersiell lagstiftning och gränsöverskridande digitala servicenormer. Eftersom KrakenHosting driver servrar i flera jurisdiktioner, och eftersom platser kan ändras över tid, ska ingen enskild nationell lag uteslutande reglera detta Avtal.\n\nVarje tvist, anspråk eller kontrovers ska uteslutande lösas genom bindande medling, genomförd:",
+                "list": [
+                    "På engelska",
+                    "Av en neutral medlare som parterna gemensamt kommer överens om",
+                    "Antingen remot via säker online-plattform, eller",
+                    "På en gemensamt överenskommen fysisk plats"
+                ],
+                "footer": "Medlingsbeslut är slutgiltiga och bindande. Klassåtgärder och grupptvister är inte tillåtna. Varje part bär sina egna rättsliga kostnader om inte medlaren beslutar annorlunda."
+            },
+            "15": {
+                "title": "15. Ändringar av villkoren",
+                "content": "Vi kan uppdatera eller modifiera dessa Villkor när som helst. Uppdaterade Villkor träder i kraft omedelbart vid publicering. Fortsatt användning av Tjänsterna utgör godkännande av det uppdaterade Avtalet."
+            },
+            "16": {
+                "title": "16. Företagsinformation",
+                "content": "Denna webbplats och de tjänster som erbjuds drivs av Northlayer Web Services LLC. PixelPilot Holdings LLC agerar som moderbolag."
+            },
+            "17": {
+                "title": "17. Kontakt",
+                "content": "KrakenHosting Juridik och Support"
+            }
+        }
+    }
+}

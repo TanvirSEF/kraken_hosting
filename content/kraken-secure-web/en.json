@@ -1,0 +1,51 @@
+{
+  "language": "en",
+  "hero": {
+    "title": "We protect your data and guarantee your anonymity",
+    "features": [
+      { "title": "100% anonymous" },
+      { "title": "No Personal Info Required" },
+      { "title": "Malware removal" }
+    ]
+  },
+  "benefits": {
+    "title": "Why you need to protect your website from hackers",
+    "blocks": [
+      {
+        "title": "Trust and Credibility",
+        "description": "In an era of increasing digital threats, a standard hosting plan isn't always enough. Kraken Secure provides a fortified layer of defense designed specifically for users who demand absolute privacy and resilience. Here is why Kraken Secure is the ultimate choice for your digital assets:"
+      },
+      {
+        "title": "Proactive Threat Mitigation",
+        "description": "We don't just react to attacks; we prevent them. Our infrastructure is designed to identify and neutralize malicious traffic, protecting your site from hackers and DDoS attempts before they reach your front door."
+      },
+      {
+        "title": "Ironclad Data Integrity",
+        "description": "By combining advanced server-side hardening with industry-leading encryption, we ensure that your sensitive data remains yours. Your information is stored in high-security offshore environments, far beyond the reach of unauthorized interference."
+      },
+      {
+        "title": "Operational Sovereignty",
+        "description": "Most security providers bow to external pressure or meritless complaints. Kraken Secure is built on the principle of a free internet, ensuring your services stay online regardless of the noise or takedown attempts from third parties."
+      },
+      {
+        "title": "Maximum Performance & Trust",
+        "description": "Security shouldn't slow you down. Our optimization ensures that while your site is locked down tight, it still delivers lightning-fast load times, while the included SSL/TLS protocols signal immediate trust to your visitors."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Kraken Secure Web",
+    "subtitle": "Scan and remove security threats",
+    "from": "From",
+    "price": "€11",
+    "period": "/month",
+    "duration": "12 month - €110",
+    "button": "Order now",
+    "features": [
+      { "text": "DAILY MALWARE SCANNING WITH AUTOMATIC REMOVAL" },
+      { "text": "COMPREHENSIVE RISK ANALYSIS" },
+      { "text": "WEEKLY REPORTS ON YOUR SITE'S ACTIVITY" },
+      { "text": "REAL-TIME MONITORING VIA THE CONTROL PAN" }
+    ]
+  }
+}

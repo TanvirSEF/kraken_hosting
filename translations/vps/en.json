@@ -1,0 +1,263 @@
+{
+    "VPSHero": {
+        "title": "VPS Hosting",
+        "subtitle": "Run your apps on next-generation VPS hosting with high-speed performance, flexible scaling, and root-level control. Ideal for developers and growing businesses.",
+        "features": [
+            "99.99% Uptime Guarantee",
+            "Free Real-Time Snapshot",
+            "Free DDoS Protection",
+            "24/7 Expert Support"
+        ],
+        "starting_at": "Starting at",
+        "price": "€9.90",
+        "period": "/mo*",
+        "cta_button": "View plans",
+        "bottom_features": {
+            "bandwidth": "Unlimited Bandwidth & Databases",
+            "ddos": "Free DDoS Protection",
+            "managed": "Managed servers"
+        }
+    },
+    "VPSPricing": {
+        "title": "Best VPS Hosting Plans for Every Project",
+        "subtitle": "Get the ideal mix of performance, reliability, and value with our fully managed VPS hosting for all your projects.",
+        "managed_server": "Managed server",
+        "order_now": "Order now",
+        "plans": {
+            "basic": {
+                "name": "VPS Basic",
+                "description": "Perfect affordable hosting for beginners.",
+                "price": "€9.90",
+                "period": "/mo",
+                "model": "Kraken-KVM-NVMe-2",
+                "original_price": "€9.90 - 1 month",
+                "features": [
+                    "1 vCore @ 4.20+ GHz",
+                    "2GB RAM DDR5",
+                    "50 GB NVMe SSD",
+                    "1 IPv4 Dedicated IP",
+                    "Free SSL Certificate(s)",
+                    "Free 30-Days Money-Back"
+                ],
+                "bandwidth": "Unmetered Bandwidth 10 Gbit/s"
+            },
+            "business": {
+                "name": "VPS Business",
+                "description": "Strong hosting built for medium businesses.",
+                "price": "€12.99",
+                "period": "/mo",
+                "model": "Kraken-KVM-NVMe-3",
+                "original_price": "€13.00 - 1 month",
+                "features": [
+                    "2 vCores @ 4.20+ GHz",
+                    "3GB RAM DDR5",
+                    "75 GB NVMe SSD",
+                    "1 IPv4 Dedicated IP",
+                    "Free SSL Certificate(s)",
+                    "Free 30-Days Money-Back"
+                ],
+                "bandwidth": "Unmetered Bandwidth 10 Gbit/s"
+            },
+            "growster": {
+                "name": "VPS Growster",
+                "description": "Advanced resources for expanding projects.",
+                "price": "€17.99",
+                "period": "/mo",
+                "model": "Kraken-KVM-NVMe-4",
+                "original_price": "€17.99 - 1 month",
+                "features": [
+                    "2 vCores @ 4.20+ GHz",
+                    "4GB RAM DDR5",
+                    "100 GB NVMe SSD",
+                    "1 IPv4 Dedicated IP",
+                    "Free SSL Certificate(s)",
+                    "Free 30-Days Money-Back"
+                ],
+                "bandwidth": "Unmetered Bandwidth 10 Gbit/s"
+            },
+            "kraken_one": {
+                "name": "VPS Kraken one",
+                "description": "The ultimate VPS tier with maximum resources",
+                "price": "€32.00",
+                "period": "/mo",
+                "model": "Kraken-KVM-NVMe-8",
+                "original_price": "€32.00 - 1 month",
+                "features": [
+                    "4 vCores @ 4.20+ GHz",
+                    "8GB RAM DDR5",
+                    "200 GB NVMe SSD",
+                    "1 IPv4 Dedicated IP",
+                    "Free SSL Certificate(s)",
+                    "Free 30-Days Money-Back"
+                ],
+                "bandwidth": "Unmetered Bandwidth 10 Gbit/s"
+            }
+        },
+        "bottom_cta": {
+            "title": "Need more power? Check our Dedicated Servers",
+            "subtitle": "Upgrade to dedicated VM performance with high-clock 4.3 GHz CPUs and more resources for heavier workloads.",
+            "button": "Dedicated Servers"
+        }
+    },
+    "VPSFeatures": {
+        "title": "Scale Globally with High-Performance VPS Hosting",
+        "subtitle": "Achieve worldwide reach with infrastructure engineered for maximum speed and uncompromising reliability. Our flexible VPS solutions ensure a seamless digital experience for your users, no matter where they are located.",
+        "cards": [
+            {
+                "title": "Enterprise-Grade Performance.",
+                "description": "Deploy workloads on powerful VPS infrastructure built for consistency, speed, and high availability.",
+                "image": "/images/vps/VPS (1).svg",
+                "alt": "Enterprise-Grade Performance"
+            },
+            {
+                "title": "Boost Your SEO Performance",
+                "description": "Faster servers mean better SEO rankings, improved user experience, and more global traffic.",
+                "image": "/images/vps/VPS (2).svg",
+                "alt": "Boost SEO"
+            },
+            {
+                "title": "Unlimited Bandwidth",
+                "description": "There are no limits on the amount of traffic your hosted site or app can receive. All we ask is that you comply with our unlimited policy.",
+                "image": "/images/vps/VPS (3).svg",
+                "alt": "Unlimited Bandwidth"
+            },
+            {
+                "title": "Blazing WordPress Performance and Speed",
+                "description": "Get a comprehensive WordPress performance solution that dramatically speeds up your sites. powerful caching, PHP version control & more!",
+                "image": "/images/vps/VPS (4).svg",
+                "alt": "Blazing Performance"
+            },
+            {
+                "title": "Free SSL Certificate",
+                "description": "We provide a free 'Let's Encrypt' SSL certificate, instantly boosting SEO with Google.",
+                "image": "/images/vps/ssl.svg",
+                "alt": "Free SSL"
+            },
+            {
+                "title": "Security & Updates",
+                "description": "We automatically update your instances & their plugins to the latest version & patch against common exploits.",
+                "image": "/images/vps/security.svg",
+                "alt": "Security"
+            },
+            {
+                "title": "Money Back Guarantee",
+                "description": "Try our hosting risk-free. If it's not right for you, get a full refund within 30 days.",
+                "image": "/images/vps/money-back.svg",
+                "alt": "Money Back"
+            }
+        ]
+    },
+    "VPSDetailedFeatures": {
+        "migration": {
+            "floating_text": "Wow that was easy...",
+            "title": "Free Migration Services",
+            "description": "Your website can now be moved for free to Kraken Hosting. You will receive individualized service from our staff. With the least amount of disruption to your website and email services, everything related to your website is flawlessly replicated, reinstalled, and reconfigured on your new server."
+        },
+        "support": {
+            "title": "24/7 Live Support",
+            "description": "Struggling? Our hosting professionals are readily available to help you through Live Chat. No matter if it's your first time setting up or an issue needs resolving, we can assist with any VPS Hosting requirement that may arise. Reach out now and let us make the web hosting process easy!"
+        }
+    },
+    "VPSVisionSection": {
+        "title": "Unleash Your Vision. We Handle the Rest.",
+        "subtitle": "We know security and integrity are important to you. That's why Kraken Hosting has thought of absolutely everything, so you, our client, can focus on what you do best: your vision, your sales, your message. Let us take care of your website, web hosting and everything in between.",
+        "banner": {
+            "title": "Migrate to the Perfect VPS Hosting for Free!",
+            "description": "Everything associated with your website is perfectly copied, re-installed, and re-configured on your new server, With the least impact to your website and email services.",
+            "cta_button": "Choose Plan",
+            "guarantee": "30 Day Money-back Guarantee"
+        }
+    },
+    "VPSFAQ": {
+        "title": "Frequently Asked Questions About <span class=\"text-[#bff747]\">VPS</span>",
+        "items": [
+            {
+                "question": "What is a VPS (Virtual Private Server)?",
+                "answer": "A VPS is a virtualized server that acts like a dedicated server within a shared hosting environment. It gives you dedicated resources, root access, and more control than shared hosting, at a fraction of the cost of a dedicated server."
+            },
+            {
+                "question": "Should I choose VPS or shared hosting?",
+                "answer": "Choose VPS if you need more power, control, and dedicated resources. VPS is ideal for growing websites, resource-intensive applications, or when you need root access. Shared hosting is better for small websites with low traffic."
+            },
+            {
+                "question": "What are the advantages of a VPS over a shared hosting?",
+                "answer": "VPS offers dedicated resources, better performance, improved security, root access, custom software installation, and greater scalability compared to shared hosting."
+            },
+            {
+                "question": "Why should I choose a VPS over setting up my own private dedicated server?",
+                "answer": "VPS is more cost-effective, easier to manage, and requires no hardware maintenance. You get similar benefits to a dedicated server without the high costs and technical complexity."
+            },
+            {
+                "question": "How much does VPS hosting cost?",
+                "answer": "VPS hosting at Kraken Hosting starts at competitive prices and scales based on the resources you need. Check our pricing page for current plans and special offers."
+            },
+            {
+                "question": "Is monthly management included in the plan?",
+                "answer": "Yes! Our managed VPS plans include server monitoring, security updates, regular backups, and 24/7 technical support to keep your server running smoothly."
+            },
+            {
+                "question": "What type of VPS management does Kraken Hosting provide?",
+                "answer": "We offer fully managed VPS hosting which includes server setup, security hardening, software updates, monitoring, and proactive issue resolution."
+            },
+            {
+                "question": "Can I install custom software on my virtual server hosting?",
+                "answer": "Absolutely! With root access on your VPS, you can install and configure any software, applications, or control panels that your project requires."
+            },
+            {
+                "question": "What makes Kraken hosting the best VPS hosting provider?",
+                "answer": "We offer high-performance NVMe storage, enterprise-grade hardware, 99.9% uptime guarantee, free migration, 24/7 expert support, and competitive pricing."
+            },
+            {
+                "question": "What additional features should I look for in VPS providers?",
+                "answer": "Look for SSD/NVMe storage, scalability options, backup solutions, DDoS protection, multiple data center locations, and quality customer support."
+            },
+            {
+                "question": "What is KVM? What are the benefits of KVM?",
+                "answer": "KVM (Kernel-based Virtual Machine) provides full virtualization with dedicated resources, better isolation, and the ability to run any operating system. It offers superior performance and security compared to container-based virtualization."
+            },
+            {
+                "question": "Is Port 25 Open on Kraken Hosting VPS Hosting Plans?",
+                "answer": "For security reasons, Port 25 is blocked by default to prevent spam. If you need it for legitimate email services, contact our support team to discuss options."
+            }
+        ]
+    },
+    "VPSDeployment": {
+        "title": "Virtual Private Server with Fast OS & App Deployment",
+        "subtitle": "Install your preferred operating system, pre-configured apps, or control panels, or upload your own ISO for complete flexibility in just a few clicks.",
+        "tabs": {
+            "applications": "Applications",
+            "plain_os": "Plain OS",
+            "control_panel": "Control Panel"
+        },
+        "applications": [
+            { "name": "Laravel", "icon": "https://cdn.simpleicons.org/laravel/FF2D20" },
+            { "name": "Woo Commerce", "icon": "https://cdn.simpleicons.org/woocommerce/96588A" },
+            { "name": "Docker", "icon": "https://cdn.simpleicons.org/docker/2496ED" },
+            { "name": "N8N", "icon": "https://cdn.simpleicons.org/n8n/EA4B71" },
+            { "name": "VS Code", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" },
+            { "name": "Git Lab", "icon": "https://cdn.simpleicons.org/gitlab/FC6D26" },
+            { "name": "Wordpress", "icon": "https://cdn.simpleicons.org/wordpress/21759B" },
+            { "name": "Discourse", "icon": "https://cdn.simpleicons.org/discourse/FFF9AE" }
+        ],
+        "plain_os": [
+            { "name": "Ubuntu", "icon": "https://cdn.simpleicons.org/ubuntu/E95420" },
+            { "name": "Debian", "icon": "https://cdn.simpleicons.org/debian/A81D33" },
+            { "name": "CentOS", "icon": "https://cdn.simpleicons.org/centos/262577" },
+            { "name": "Fedora", "icon": "https://cdn.simpleicons.org/fedora/51A2DA" },
+            { "name": "Rocky Linux", "icon": "https://cdn.simpleicons.org/rockylinux/10B981" },
+            { "name": "Alma Linux", "icon": "https://cdn.simpleicons.org/almalinux/0F4266" },
+            { "name": "Arch Linux", "icon": "https://cdn.simpleicons.org/archlinux/1793D1" },
+            { "name": "OpenSUSE", "icon": "https://cdn.simpleicons.org/opensuse/73BA25" }
+        ],
+        "control_panel": [
+            { "name": "cPanel", "icon": "https://cdn.simpleicons.org/cpanel/FF6C2C" },
+            { "name": "Plesk", "icon": "https://cdn.simpleicons.org/plesk/52BBE6" },
+            { "name": "DirectAdmin", "icon": "https://cdn.simpleicons.org/directus/64F" },
+            { "name": "CyberPanel", "icon": "https://cdn.simpleicons.org/cpanel/00D4AA" },
+            { "name": "Webmin", "icon": "https://cdn.simpleicons.org/webmin/7DA0D0" },
+            { "name": "CloudPanel", "icon": "https://cdn.simpleicons.org/icloud/3693F3" },
+            { "name": "VirtualMin", "icon": "https://cdn.simpleicons.org/v/8B5CF6" },
+            { "name": "HestiaCP", "icon": "https://cdn.simpleicons.org/homeassistant/A855F7" }
+        ]
+    }
+}

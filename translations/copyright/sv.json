@@ -1,0 +1,59 @@
+{
+    "Copyright": {
+        "title": "Copyright och ansvarsfriskrivning",
+        "revised": "Reviderad: 12.12.2025",
+        "overview": {
+            "title": "Översikt",
+            "content": "Denna copyright- och ansvarsfriskrivningspolicy (\"Policy\") gäller allt innehåll, tjänster och material som tillhandahålls genom KrakenHosting (\"vi\", \"oss\", \"vår\"). Genom att få tillgång till eller använda vår webbplats eller Tjänster godkänner du (\"Användare\", \"Kund\", \"Klient\") denna Policy, som utgör en integrerad del av våra Allmänna villkor."
+        },
+        "sections": {
+            "1": {
+                "title": "1. Ägande av webbplatsinnehåll",
+                "content": "Allt textinnehåll, grafik, logotyper, ikoner, designelement, gränssnittskomponenter, bilder, programvara och allt annat material som visas på eller görs tillgängligt via krakenhosting.io är den exklusiva egendomen hos KrakenHosting eller dess licensgivare, om inte annat uttryckligen anges. Alla rättigheter är reserverade. Inget innehåll får kopieras, reproduceras, modifieras, distribueras eller användas för kommersiella syften utan föregående skriftligt tillstånd från KrakenHosting."
+            },
+            "2": {
+                "title": "2. Kundvärdat innehåll",
+                "content": "KrakenHosting gör inte anspråk på ägande av några data eller innehåll som kunder laddar upp, lagrar eller överför på våra servrar. Kunder är ensamt ansvariga för att säkerställa att de har lagliga rättigheter att vara värd för sina data, eventuella upphovsrätts-, varumärkes- eller immateriella frågor relaterat till sitt innehåll, och för att svara på klagomål eller anspråk som vi vidarebefordrar. KrakenHosting övervakar, verifierar eller modererar inte kundvärt innehåll."
+            },
+            "3": {
+                "title": "3. Copyright-klagomål (Offshore-/multijurisdiktionshantering)",
+                "content": "KrakenHosting driver servrar över flera jurisdiktioner, varav många inte erkänner utländska copyright-system. Följaktligen:",
+                "list": [
+                    "KrakenHosting agerar inte automatiskt på utländska copyright-begäranden.",
+                    "Meddelanden som inte är rättsligt bindande under det tillämpliga värdlandets lagstiftning kan ignoreras eller vidarebefordras till kunden för frivillig granskning.",
+                    "Endast giltiga och verkställbara klagomål utfärdade under lagarna i serverns verksamhetsland kan leda till erforderlig åtgärd.",
+                    "KrakenHosting är inte medlare i copyright-tvister och har inget ansvar för att lösa sådana frågor."
+                ],
+                "footer": "Om ett klagomål hotar nätverksstabilitet, rättslig efterlevnad i värdlandet eller operativ integritet, kan vi vidta lämpliga åtgärder, inklusive suspension eller uppsägning av tjänst."
+            },
+            "4": {
+                "title": "4. Inget juridiskt råd",
+                "content": "Allt innehåll som tillhandahålls på krakenhosting.io — inklusive text, dokumentation, artiklar, FAQ:er och guider — erbjuds endast för allmänna informationssyften. KrakenHosting tillhandahåller inte juridiska råd, efterlevnadsgarantier eller vägledning angående upphovsrätt eller immateriell lagstiftning. Användare bör konsultera kvalificerade juridiska professionella för eventuella juridiska frågor relaterat till sitt värdinnehåll eller sina aktiviteter."
+            },
+            "5": {
+                "title": "5. Riktighet i information och ansvarsfriskrivning",
+                "content": "Vi strävar efter att tillhandahålla korrekt och aktuell information, men KrakenHosting gör inga representationer eller garantier rörande riktighet, fullständighet, tillförlitlighet, lämplighet eller tillgänglighet. Information, produkter eller tjänster på vår webbplats kan ändras när som helst utan förevarning. KrakenHosting är inte ansvarigt för fel eller utelämnanden, föråldrat innehåll, missförstånd, förluster som uppstår till följd av beroende på webbplatsinformation, eller tredje parts innehåll eller externa länkar. All användning av information som tillhandahålls på vår webbplats sker på användarens egen risk."
+            },
+            "6": {
+                "title": "6. Varumärken och tredje parts rättigheter",
+                "content": "Alla varumärken, tjänstemärken, logotyper och varunamn som visas på krakenhosting.io tillhör KrakenHosting eller respektive ägare. Användning av KrakenHosting-varumärken utan uttryckligt tillstånd är sträng förbjudet. Omnämnande av tredje parts produkter eller enheter implicerar inte något godkännande."
+            },
+            "7": {
+                "title": "7. Kundersättning",
+                "content": "Genom att använda våra Tjänster godkänner du att hålla KrakenHosting skadeslös från eventuella copyright-anspråk, varumärkesdispyer, immateriella utmaningar, rättsliga eller regulatoriska åtgärder, eller skador, förluster eller ansvar som uppstår till följd av ditt värdinnehåll. Detta gäller oavsett jurisdiktion."
+            },
+            "8": {
+                "title": "8. Förhållande till Allmänna villkor",
+                "content": "Denna Policy är en kärnkomponent i KrakenHostings rättsliga ramverk och måste läsas tillsammans med Allmänna villkor, Integritetspolicy och Policy för acceptabel användning (AUP). Vid konflikt ska Allmänna villkor ha företräde."
+            },
+            "9": {
+                "title": "9. Ändringar av denna Policy",
+                "content": "KrakenHosting kan uppdatera eller modifiera denna Policy när som helst. Alla ändringar träder i kraft omedelbart vid publicering. Fortsatt användning av webbplatsen eller Tjänsterna utgör godkännande av den reviderade Policyn."
+            },
+            "10": {
+                "title": "10. Kontakt",
+                "content": "För frågor eller meddelanden relaterade till denna Policy, vänligen kontakta:"
+            }
+        }
+    }
+}

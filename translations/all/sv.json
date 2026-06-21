@@ -1,0 +1,42 @@
+{
+    "title": "Alla sidor",
+    "subtitle": "Bläddra bland alla sidor på webbplatsen. Klicka på valfri länk för att öppna i en ny flik.",
+    "total_pages": "Antal sidor:",
+    "categories": {
+        "main": "Huvudsidor",
+        "hosting": "Hosting-tjänster",
+        "specialized": "Specialiserad hosting",
+        "security": "Säkerhet och tjänster",
+        "legal": "Juridiskt och policy"
+    },
+    "pages": [
+        { "path": "/", "name": "Hem", "description": "Startsida", "category": "main" },
+        { "path": "/about-us", "name": "Om oss", "description": "Om vårt företag", "category": "main" },
+        { "path": "/contact", "name": "Kontakt", "description": "Kontakta oss", "category": "main" },
+        { "path": "/client-area", "name": "Kundzon", "description": "Kunddashboard", "category": "main" },
+        { "path": "/products", "name": "Produkter", "description": "Våra produkter", "category": "main" },
+
+        { "path": "/shared-hosting", "name": "Delad hosting", "description": "Delade hostingplaner", "category": "hosting" },
+        { "path": "/vps", "name": "VPS-hosting", "description": "Virtuell privat server", "category": "hosting" },
+        { "path": "/dedicated", "name": "Dedikerade servrar", "description": "Dedikerad serverhosting", "category": "hosting" },
+        { "path": "/managed-server", "name": "Hanterade servrar", "description": "Hanterade serverlösningar", "category": "hosting" },
+        { "path": "/media-servers", "name": "Mediaservrar", "description": "Medieströmningsservrar", "category": "hosting" },
+
+        { "path": "/wordpress-hosting", "name": "WordPress Hosting", "description": "Optimerad WordPress-hosting", "category": "specialized" },
+        { "path": "/privacy-hosting", "name": "Integritetshosting", "description": "Integritetsfokuserad hosting", "category": "specialized" },
+        { "path": "/privacy-shared-hosting", "name": "Integritetsdelad hosting", "description": "Privat delad hosting", "category": "specialized" },
+        { "path": "/anonymous-hosting", "name": "Anonym hosting", "description": "Anonyma hostingtjänster", "category": "specialized" },
+
+        { "path": "/website-security", "name": "Webbplatssäkerhet", "description": "Säkerhetslösningar", "category": "security" },
+        { "path": "/kraken-secure-web", "name": "Kraken Secure Web", "description": "Webbsäkerhetstjänst", "category": "security" },
+        { "path": "/patchman", "name": "Patchman", "description": "Patchhantering", "category": "security" },
+        { "path": "/ssl", "name": "SSL-certifikat", "description": "SSL-certifiktjänster", "category": "security" },
+        { "path": "/vpn", "name": "VPN-tjänster", "description": "Virtuellt privat nätverk", "category": "security" },
+        { "path": "/domain", "name": "Domäntjänster", "description": "Domänregistrering", "category": "security" },
+
+        { "path": "/acceptable-use-policy", "name": "Policy för acceptabel användning", "description": "AUP-dokument", "category": "legal" },
+        { "path": "/copyright-disclaimer", "name": "Copyright-anmälan", "description": "Copyright-information", "category": "legal" },
+        { "path": "/service-level-agreement", "name": "Servicenivåavtal", "description": "SLA-dokument", "category": "legal" },
+        { "path": "/terms-conditions", "name": "Allmänna villkor", "description": "Tjänstevillkor", "category": "legal" }
+    ]
+}

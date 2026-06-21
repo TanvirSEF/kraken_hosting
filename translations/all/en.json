@@ -1,0 +1,42 @@
+{
+    "title": "All Pages",
+    "subtitle": "Browse all pages on the website. Click any link to open in a new tab.",
+    "total_pages": "Total pages:",
+    "categories": {
+        "main": "Main Pages",
+        "hosting": "Hosting Services",
+        "specialized": "Specialized Hosting",
+        "security": "Security & Services",
+        "legal": "Legal & Policy"
+    },
+    "pages": [
+        { "path": "/", "name": "Home", "description": "Homepage", "category": "main" },
+        { "path": "/about-us", "name": "About Us", "description": "About our company", "category": "main" },
+        { "path": "/contact", "name": "Contact", "description": "Contact us", "category": "main" },
+        { "path": "/client-area", "name": "Client Area", "description": "Client dashboard", "category": "main" },
+        { "path": "/products", "name": "Products", "description": "Our products", "category": "main" },
+
+        { "path": "/shared-hosting", "name": "Shared Hosting", "description": "Shared hosting plans", "category": "hosting" },
+        { "path": "/vps", "name": "VPS Hosting", "description": "Virtual Private Server", "category": "hosting" },
+        { "path": "/dedicated", "name": "Dedicated Servers", "description": "Dedicated server hosting", "category": "hosting" },
+        { "path": "/managed-server", "name": "Managed Servers", "description": "Managed server solutions", "category": "hosting" },
+        { "path": "/media-servers", "name": "Media Servers", "description": "Media streaming servers", "category": "hosting" },
+
+        { "path": "/wordpress-hosting", "name": "WordPress Hosting", "description": "Optimized WordPress hosting", "category": "specialized" },
+        { "path": "/privacy-hosting", "name": "Privacy Hosting", "description": "Privacy-focused hosting", "category": "specialized" },
+        { "path": "/privacy-shared-hosting", "name": "Privacy Shared Hosting", "description": "Private shared hosting", "category": "specialized" },
+        { "path": "/anonymous-hosting", "name": "Anonymous Hosting", "description": "Anonymous hosting services", "category": "specialized" },
+
+        { "path": "/website-security", "name": "Website Security", "description": "Security solutions", "category": "security" },
+        { "path": "/kraken-secure-web", "name": "Kraken Secure Web", "description": "Web security service", "category": "security" },
+        { "path": "/patchman", "name": "Patchman", "description": "Patch management", "category": "security" },
+        { "path": "/ssl", "name": "SSL Certificates", "description": "SSL certificate services", "category": "security" },
+        { "path": "/vpn", "name": "VPN Services", "description": "Virtual Private Network", "category": "security" },
+        { "path": "/domain", "name": "Domain Services", "description": "Domain registration", "category": "security" },
+
+        { "path": "/acceptable-use-policy", "name": "Acceptable Use Policy", "description": "AUP document", "category": "legal" },
+        { "path": "/copyright-disclaimer", "name": "Copyright Disclaimer", "description": "Copyright information", "category": "legal" },
+        { "path": "/service-level-agreement", "name": "Service Level Agreement", "description": "SLA document", "category": "legal" },
+        { "path": "/terms-conditions", "name": "Terms & Conditions", "description": "Terms of service", "category": "legal" }
+    ]
+}

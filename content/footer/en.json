@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "branding": {
+    "text": "KRAKEN",
+    "suffix": "HOSTING",
+    "tagline1": "Where the signal fades, we amplify.",
+    "tagline2": "Kraken Media: Unlocking the unseen"
+  },
+  "newsletter": {
+    "placeholder": "Sign up for special offers",
+    "button": "Submit"
+  },
+  "quickLinks": {
+    "title": "Quick Link",
+    "shared": "Shared Hosting",
+    "vps": "VPS Hosting",
+    "managed": "Managed Server",
+    "about": "About Us",
+    "contact": "Contact Us"
+  },
+  "legal": {
+    "title": "Legal",
+    "terms": "Terms & Conditions",
+    "aup": "Acceptable Use Policy",
+    "sla": "Service Level Agreement",
+    "privacy": "Privacy Policy",
+    "copyright": "Copyright & Disclaimer"
+  },
+  "copyright": "Copyright © Krakenhosting {year} All Rights Reserved"
+}

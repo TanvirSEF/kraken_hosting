@@ -1,0 +1,86 @@
+{
+  "language": "en",
+  "hero": {
+    "title": "20x Faster",
+    "titleHighlight": "VPS Hosting",
+    "subtitle": "Run your apps on next-generation VPS hosting with high-speed performance, flexible scaling, and root-level control. Ideal for developers and growing businesses.",
+    "ctaButton": "View plans",
+    "startingAt": "Starting at",
+    "price": "€9.90",
+    "period": "/mo*",
+    "features": [
+      { "text": "99.99% Uptime Guarantee" },
+      { "text": "Free Real-Time Snapshot" },
+      { "text": "Free DDoS Protection" },
+      { "text": "24/7 Expert Support" }
+    ]
+  },
+  "pricing": {
+    "title": "Best VPS Hosting Plans for Every Project",
+    "subtitle": "Get the ideal mix of performance, reliability, and value with our fully managed VPS hosting for all your projects.",
+    "managedServer": "Managed server",
+    "ctaButton": "Order now",
+    "plans": [
+      {
+        "name": "VPS Basic",
+        "description": "Perfect affordable hosting for beginners.",
+        "price": "€9.90",
+        "period": "/mo",
+        "model": "Kraken-KVM-NVMe-2",
+        "features": [
+          { "text": "1 vCore @ 4.20+ GHz" },
+          { "text": "2GB RAM DDR5" },
+          { "text": "50 GB NVMe SSD" },
+          { "text": "1 IPv4 Dedicated IP" },
+          { "text": "Free SSL Certificate(s)" },
+          { "text": "Free 30-Days Money-Back" }
+        ]
+      },
+      {
+        "name": "VPS Business",
+        "description": "Strong hosting built for medium businesses.",
+        "price": "€12.99",
+        "period": "/mo",
+        "model": "Kraken-KVM-NVMe-3",
+        "features": [
+          { "text": "2 vCores @ 4.20+ GHz" },
+          { "text": "3GB RAM DDR5" },
+          { "text": "75 GB NVMe SSD" },
+          { "text": "1 IPv4 Dedicated IP" },
+          { "text": "Free SSL Certificate(s)" },
+          { "text": "Free 30-Days Money-Back" }
+        ]
+      },
+      {
+        "name": "VPS Growster",
+        "description": "Advanced resources for expanding projects.",
+        "price": "€17.99",
+        "period": "/mo",
+        "model": "Kraken-KVM-NVMe-4",
+        "features": [
+          { "text": "2 vCores @ 4.20+ GHz" },
+          { "text": "4GB RAM DDR5" },
+          { "text": "100 GB NVMe SSD" },
+          { "text": "1 IPv4 Dedicated IP" },
+          { "text": "Free SSL Certificate(s)" },
+          { "text": "Free 30-Days Money-Back" }
+        ]
+      },
+      {
+        "name": "VPS Kraken one",
+        "description": "The ultimate VPS tier with maximum resources",
+        "price": "€32.00",
+        "period": "/mo",
+        "model": "Kraken-KVM-NVMe-8",
+        "features": [
+          { "text": "4 vCores @ 4.20+ GHz" },
+          { "text": "8GB RAM DDR5" },
+          { "text": "200 GB NVMe SSD" },
+          { "text": "1 IPv4 Dedicated IP" },
+          { "text": "Free SSL Certificate(s)" },
+          { "text": "Free 30-Days Money-Back" }
+        ]
+      }
+    ]
+  }
+}

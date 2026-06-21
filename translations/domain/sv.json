@@ -1,0 +1,307 @@
+{
+    "DomainMetadata": {
+        "title": "Domänregistrering - Kraken Hosting",
+        "description": "Lås upp din digitala potential. Registrera ditt perfekta domännamn och börja bygga din online-närvaro."
+    },
+    "DomainHero": {
+        "title": "Magin börjar med en <span class=\"text-[#89d957]\">domän</span>...",
+        "description": "Lås upp din digitala potential. Varje kraftfull online-närvaro, varje framgångsrikt varumärke och varje sömlös kundupplevelse börjar med ett fundamentalt steg: ett perfekt valt domännamn. Det är mer än bara en adress; det är din digitala identitet, ditt första intryck och hörnstenen i ditt varumärkes trovärdighet.",
+        "bottom_features": {
+            "ssl": "Gratis SSL",
+            "ddos": "Gratis DDoS-skydd",
+            "support": "24/7 kundsupport"
+        }
+    },
+    "DomainPageSearch": {
+        "title": "Allt börjar med ett <span>domännamn...</span>",
+        "subtitle": "Registrera unika, minnesvärda domäner på sekunder.",
+        "placeholder": "Få den bästa domänen för din webbplats",
+        "cta_button": "Sök",
+        "searching": "Söker...",
+        "tlds": {
+            "se": {
+                "price": "Registrera: €0.46",
+                "promo": "Gratis för livet med Hosting"
+            },
+            "com": {
+                "price": "Registrera: €7",
+                "promo": "Gratis för livet med Hosting"
+            },
+            "es": {
+                "price": "Registrera: €1.99",
+                "promo": "Gratis för livet med Hosting"
+            }
+        },
+        "results": {
+            "available": "{domain} är tillgänglig!",
+            "unavailable": "{domain} är redan registrerad."
+        }
+    },
+    "ControlSection": {
+        "title": "Många möjligheter. <span class=\"text-[#89d957]\">Full kontroll</span>",
+        "features": [
+            {
+                "title": "Smarta SEO-omdirigeringar",
+                "description": "Distribuera gratis 301-vidarebefordran omedelbart för att bibehålla din domäns synlighet."
+            },
+            {
+                "title": "Enkel DNS-inställning",
+                "description": "Skapa en DNS-konfiguration - t.ex. för Google Workspace (Gmail), Squarespace, Wix.com, Shopify och Weebly."
+            },
+            {
+                "title": "Du äger din domän",
+                "description": "Du behåller alltid ägandet av en domän och är fri att göra vad du vill med den."
+            }
+        ]
+    },
+    "FreeDomainSection": {
+        "title": "Få din domän gratis",
+        "subtitle": "Välj en årlig hostingplan och njut av en gratis domän!",
+        "tlds": {
+            "se": {
+                "price": "Registrera: 5 SEK",
+                "promo": "Gratis för livet med hosting"
+            },
+            "com": {
+                "price": "Registrera för €7",
+                "promo": "Gratis för livet med hosting"
+            }
+        }
+    },
+    "ManagementSection": {
+        "title": "Domänhantering gjort enkelt",
+        "subtitle": "Få rätt domän för ditt företag och hantera den enkelt med tydliga, nybörjarvänliga verktyg.",
+        "content": [
+            {
+                "title": "Att välja rätt domännamn",
+                "text": "När du registrerar din nya domän finns det några viktiga faktorer att tänka på. Det kan kännas överväldigande, men dessa tre tips hjälper dig att göra rätt val:"
+            },
+            {
+                "title": "Enkelhet och minnesvärdhet:",
+                "text": "Välj ett namn som är kort, lätt att stava och enkelt att uttala. Det gör det müjligt för besökare att enkelt komma ihåg och återvända till din webbplats."
+            },
+            {
+                "title": "Varumärkesöverensstämmelse:",
+                "text": "Se till att din domän speglar ditt varumärke eller företag. Undvik namn som kan förväxlas med andra och välj ett som stärker din unika identitet."
+            },
+            {
+                "title": "SEO och framtida tillväxt:",
+                "text": "Tänk på hur ditt val påverkar sökmotoroptimering och din potential för framtida expansion."
+            },
+            {
+                "title": "Var kreativ med din domänändelse",
+                "text": "Om domännamnet du vill ha redan är taget, oroa dig inte – det är den perfekta möjligheten att vara kreativ med din ändelse."
+            },
+            {
+                "title": "",
+                "text": "Hos Kraken Hosting erbjuder vi över 1 500 domänändelser att välja mellan. Bläddra ner för att utforska våra förstaårsserbjudanden och hitta det perfekta alternativet för att lansera din nya webbplats idag."
+            }
+        ],
+        "quote": "Vi uppfann inte hosting, men vi omdefinierar vad det ska vara."
+    },
+    "TLDGridSection": {
+        "title": "Säkra din digitala identitet på <span style=\"color: #8b5cf6;\">krakenhosting.io</span>",
+        "cta_button": "Beställ nu",
+        "tlds": [
+            {
+                "name": ".se",
+                "description": "Bygg förtroende med en .SE-domän Sveriges egen toppdomän. Perfekt för svenska webbplatser som vill bygga en pålitlig och lokal online-närvaro.",
+                "price": "Endast 5 SEK för det första året!",
+                "renewal": "Förnyas till 219 SEK/år",
+                "promo": "Gratis för livet med hosting"
+            },
+            {
+                "name": ".com",
+                "description": "Världens ledande domänändelse. Registrera den på Krakenhosting.io för...",
+                "price": "Endast €7 för det första året!",
+                "renewal": "Förnyas till €20/år",
+                "promo": "Gratis för livet med hosting"
+            },
+            {
+                "name": ".online",
+                "description": "Det perfekta matchet för ditt varumärke: Det blir inte tydligare än .ONLINE. Just nu till ett bra introduktionspris för det första året.",
+                "price": "Endast €9 för det första året!",
+                "renewal": "Förnyas till €43,61/år",
+                "promo": "Förnya Hosting och få 50% av det vanliga priset"
+            },
+            {
+                "name": ".org",
+                "description": "Det perfekta matchet för ditt varumärke: Det blir inte tydligare än .ONLINE. Just nu till ett bra introduktionspris för det första året.",
+                "price": "Endast €9,20 för det första året!",
+                "renewal": "",
+                "promo": "Gratis för livet med hosting"
+            },
+            {
+                "name": ".nu",
+                "description": "En av Sveriges mest populära TLD:er. Engagera dina besökare med en .nu-domän.",
+                "price": "Endast 139 SEK för det första året!",
+                "renewal": "Förnyas till 210 SEK/år",
+                "promo": "Gratis för livet med hosting"
+            },
+            {
+                "name": ".shop",
+                "description": "Byggt för detaljhandel. Börja sälja idag med en .SHOP-domän.",
+                "price": "Endast €27,82 för det första året!",
+                "renewal": "Förnyas till €38,99/år",
+                "promo": "Förnya Hosting och få 50% av det vanliga priset"
+            },
+            {
+                "name": ".co",
+                "description": "Det globala valet för företag. En av världens mest betrodda TLD:er.",
+                "price": "Endast €37,13 för det första året!",
+                "renewal": "Förnyas till 38,98/år",
+                "promo": "Förnya Hosting och få 50% av det vanliga priset"
+            },
+            {
+                "name": ".eu",
+                "description": "Den officiella TLD:n för Europa. Utformad för företag som riktar sig mot EU-marknaden.",
+                "price": "Endast €9,21 för det första året!",
+                "renewal": "Förnyas till 17,88/år",
+                "promo": "Gratis för livet med hosting"
+            }
+        ]
+    },
+    "StartupSection": {
+        "title": "Professionell hosting för startups till ett oslagbart pris",
+        "description": "Varje stort varumärke började någonstans. På Kraken Hosting tror vi att en stram budget inte ska vara ett hinder för din digitala framgång. Det är därför vi har gjort det möjligt för dig att säkra både din domän och webbhosting för bara några euro.",
+        "emphasis": "Få den professionella närvaro ditt företag förtjänar utan de höga initiala kostnaderna.",
+        "slogan": "Våra verktyg. Din vision. Obegränsade möjligheter."
+    },
+    "HostingPlansSection": {
+        "plans": [
+            {
+                "name": "Delad Starter",
+                "description": "Den idealiska utgångspunkten för din digitala resa",
+                "save_badge": "Du sparar 75%",
+                "price": "€9",
+                "renewal": "Sedan € 6.99/mån.",
+                "features": [
+                    "Gratis domän",
+                    "1 webbplats",
+                    "Webbplatsbyggare",
+                    "3 e-postkonton",
+                    "50 GB SSD-lagring",
+                    "Daglig backup",
+                    "SSL-certifikat",
+                    "Enklicksinstallerare"
+                ]
+            },
+            {
+                "name": "Growster",
+                "description": "Ditt företag växer, och din webbplats borde också göra det. Growster-planen är utformad för de som har vuxit från grunderna och behöver mer kraft",
+                "save_badge": "Du sparar 86%",
+                "price": "€20",
+                "renewal": "Sedan 11.99/mån.",
+                "features": [
+                    "Gratis domän",
+                    "5 webbplatser",
+                    "Webbplatsbyggare",
+                    "30 e-postkonton",
+                    "100 GB SSD-lagring",
+                    "Daglig backup",
+                    "SSL-certifikat",
+                    "Enklicksinstallerare"
+                ]
+            },
+            {
+                "name": "Entrepreneur",
+                "description": "Vår Entrepreneur-plan ger den professionella grund som ditt växande företag kräver. Den är balanserad för prestanda och tillförlitlighet, vilket ger dig den edge du behöver för att sticka ut på en konkurrensutsatt marknad.",
+                "save_badge": "Du sparar 75%",
+                "price": "€50",
+                "renewal": "Sedan 16.99/mån.",
+                "features": [
+                    "Gratis domän",
+                    "20 webbplatser",
+                    "Webbplatsbyggare",
+                    "50 e-postkonton",
+                    "200 GB SSD-lagring",
+                    "Daglig backup",
+                    "SSL-certifikat",
+                    "Enklicksinstallerare"
+                ]
+            },
+            {
+                "name": "Kraken",
+                "description": "Oöverträffad kraft för elitprojekt. Kraken är byggd för hög trafik och total prestanda. Vi ger verktygen; du ger visionen.",
+                "save_badge": "Du sparar 75%",
+                "price": "€75",
+                "renewal": "Sedan 19.99/mån.",
+                "features": [
+                    "Gratis domän",
+                    "50 webbplatser",
+                    "Webbplatsbyggare",
+                    "Obegränsade e-postkonton",
+                    "250 GB SSD-lagring",
+                    "Daglig backup",
+                    "SSL-certifikat",
+                    "Enklicksinstallerare"
+                ]
+            }
+        ],
+        "billing_cycle": "Årlig fakturering",
+        "first_year": "Första året",
+        "managed_text": "Hanterad server",
+        "cta_button": "Beställ nu"
+    },
+    "SslCertificatesSection": {
+        "header_small": "SSL-certifikat – Säkerhet du kan lita på",
+        "title": "Skydda dina kunders data med branschstandardiserad kryptering.",
+        "description": "Ett SSL-certifikat är en viktig säkerhetstjänst som krypterar trafiken mellan din webbplats och dina besökare. Detta omöjliggör för obehöriga parter att avlyssna känslig information, som inloggningsuppgifter eller kreditkortsdetaljer.",
+        "features": [
+            "Bygg förtroende: Visa dina besökare att deras säkerhet är din prioritet.",
+            "SEO-fördelar: Google och andra sökmotorer föredrar säkra webbplatser.",
+            "Komplett skydd: Kryptering för varje byte av data som överförs."
+        ],
+        "read_more": "Läs mer >"
+    },
+    "DomainSupportSection": {
+        "title": "24/7 Live-support",
+        "description": "Kämpar du? Våra hosting-proffs finns tillgängliga för att hjälpa dig via live-chatt. Oavsett om det är första gången du ställer in eller om ett problem behöver lösas, kan vi hjälpa med alla krav som kan uppstå. Kontakta oss nu och låt oss göra processen enkel!"
+    },
+    "DomainFAQSection": {
+        "title": "Vanliga frågor om <span class=\"text-[#bff747]\">domäner</span>",
+        "subtitle": "Få tydliga svar om våra hosting-tjänster och låt krakenhosting.io hjälpa dig direkt.",
+        "questions": [
+            {
+                "question": "Vad är ett domännamn?",
+                "answer": "Ett domännamn är din unika adress på internet (som krakenhosting.io). Det fungerar som porten till din webbplats, vilket gör det lätt för besökare att hitta dig utan att behöva komma ihåg komplexa IP-adresser."
+            },
+            {
+                "question": "Hur köper jag ett domännamn?",
+                "answer": "Det är enkelt att köpa en domän! Använd helt enkelt sökfältet högst upp på denna sida för att kontrollera om ditt önskade namn är tillgängligt. Om det är det, lägg till det i din varukorg, slutför kassan, så är det ditt!"
+            },
+            {
+                "question": "Jag har ett domännamn hos en annan registrar. Kan jag överföra det till krakenhosting.io?",
+                "answer": "Ja, absolut. Du kan överföra dina befintliga domäner till Kraken Hosting. Processen är enkel: lås upp din domän hos din nuvarande registrar, skaffa EPP/Auth-koden och initiera överföringen från vår kontrollpanel."
+            },
+            {
+                "question": "Vad är domänintegritet och behöver jag det?",
+                "answer": "Domänintegritetsskydd döljer dina personliga kontaktuppgifter (namn, e-post, adress) från den offentliga WHOIS-databasen. Vi rekommenderar det starkt för att förhindra spam, identitetsstöld och oönskade förfrågningar."
+            },
+            {
+                "question": "Hur många domännamn kan jag hosta med KrakenHosting?",
+                "answer": "Beroende på ditt hosting-plan kan du hosta från en enskild domän till obegränsade domäner. Vår 'Kraken'-plan tillåter till exempel 50 webbplatser."
+            },
+            {
+                "question": "Hur väljer jag ett bra domännamn?",
+                "answer": "Håll det kort, minnesvärt och lätt att stava. Undvik bindestreck och siffror om möjligt. Försök inkludera nyckelord relevanta för ditt varumärke eller bransch, och välj en lämplig ändelse (.com, .io, .se, etc.)."
+            },
+            {
+                "question": "När jag väl registrerat en domän, kan jag ändra den senare?",
+                "answer": "Nej, när en domän väl är registrerad kan du inte ändra namnet själv. Du kan dock registrera en ny domän och omdirigera den gamla, eller helt enkelt börja använda den nya. Välj noggrant!"
+            },
+            {
+                "question": "Hur kontrollerar jag domäntillgänglighet?",
+                "answer": "Använd vårt domänsökningsverktyg högst upp på denna sida. Ange ditt önskade namn, så kontrollerar vi omedelbart dess tillgänglighet över hundratals ändelser."
+            },
+            {
+                "question": "Hur mycket kostar ett domännamn?",
+                "answer": "Domänpriser varierar beroende på ändelse (TLD). Vi erbjuder konkurrenskraftiga priser, med vissa domäner som börjar på så lite som €1.99/år. Kolla vår pristabell för specifika TLD-kostnader."
+            }
+        ]
+    },
+    "DomainVisionSection": {
+        "title": "Släpp lös din vision. Vi sköter resten.",
+        "subtitle": "Vi vet att säkerhet och integritet är viktigt för dig. Det är därför Kraken Hosting har tänkt på absolut allt, så att du, vår kund, kan fokusera på det du gör bäst: din vision, dina försäljningar, ditt budskap. Låt oss ta hand om din webbplats, webbhosting och allt däremellan."
+    }
+}

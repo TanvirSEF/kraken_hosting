@@ -1,0 +1,53 @@
+{
+    "PatchmanMetadata": {
+        "title": "Patchman säkerhet - Kraken Hosting",
+        "description": "Automatisera din applikationssäkerhet med Kraken Patchman."
+    },
+    "PatchmanHero": {
+        "title": "Kraken patchman – Automatisera dina applikationer",
+        "description": "Skydda din webbplats genom att automatiskt patcha sårbarheter och uppdateringar. Kraken patch installerar automatiskt nya säkerhetspatchar från alla leverantörer.",
+        "features": {
+            "automatic_protection": {
+                "title": "Automatisk skydd",
+                "description": "Upptäcker skadlig programvara och virus, installerar de senaste patcharna, du behöver inte göra något själv"
+            },
+            "quick_learning": {
+                "title": "Snabb inlärning",
+                "description": "Mycket enkelt gränssnitt så att du enkelt kan lära dig ställa in allt"
+            },
+            "patch_1_click": {
+                "title": "Patcha med 1 klick",
+                "description": "Om du föredrar att hantera och övervaka manuellt kan du patcha hela din webbplats med 1 klick"
+            },
+            "simple_interface": {
+                "title": "Enkelt gränssnitt",
+                "description": "Det enkla och eleganta gränssnittet låter dig bemästra Patchman på nolltid"
+            }
+        }
+    },
+    "PatchmanHowItWorks": {
+        "title": "Patchman VPS-server endast €15 /månad",
+        "blocks": {
+            "cms_protection": {
+                "title": "Skydda dig mot sårbarheter i de mest populära CMS-verktygen",
+                "description": "Så länge det finns programvara kommer det att finnas sårbarheter. Detta beror helt enkelt på att många säkerhetshål är okända för utvecklarna. Innehållshanteringssystem som WordPress, Joomla och Drupal är öppna källkod, och nya sårbarheter kommer att dyka upp med jämna mellanrum. Så snart dessa sårbarheter upptäcks släpps nya patchar. Problemet är dock att du måste logga in manuellt och uppdatera dem, och ibland har du inte tid innan det redan är för sent. Patchman löser detta problem genom att automatiskt patcha dina tillägg, teman och installationer."
+            },
+            "malicious_code": {
+                "title": "Hantera skadlig kod när den släpps",
+                "description": "Varför utsätta din webbplats för hot när din CMS-leverantör arbetar för att lösa dem genom att släppa nya patchar? Skadlig programvara har uppenbara mönster, och Patchman kan använda dessa egenskaper för att upptäcka och karantänsätta misstänkta spindlar, bot-crawlers och skadliga skript innan skadan sker. Även om denna skadliga programvara hanteras när patchar släpps väntar inte Patchman så länge, utan isolerar omedelbart dessa fall av malware-attacker."
+            },
+            "undo_updates": {
+                "title": "Lätt att ångra uppdateringar",
+                "description": "Bara för att en patch har installerats av Patchman betyder det inte att din webbplats är säker och fungerar. Ibland orsakar den senaste patchen fler problem än lösningar, och du kanske behöver ångra patch-installationen, även om det bara är tillfälligt. Patchman har löst detta så att du enkelt kan återställa till en tidigare version utan den nya patchen, och din webbplats kommer då att fungera som tidigare."
+            },
+            "automatic_workflows": {
+                "title": "Skapa automatiska arbetsflöden för att undvika manuellt arbete",
+                "description": "I Patchman kan du ställa in automatiska arbetsflöden själv; det betyder att du inte behöver logga in och patcha din webbplats varje gång något nytt dyker upp. Även om du får ett e-postmeddelande som säger att ett nytt säkerhetshål har upptäckts kanske du inte är tillgänglig för att enkelt uppdatera det; i dessa fall är det bra att Patchman hanterar uppdateringen och installationen av den nya patchen själv."
+            }
+        }
+    },
+    "PatchmanCTA": {
+        "title": "Har du fler frågor om Patchman?",
+        "button": "Kontakta oss"
+    }
+}

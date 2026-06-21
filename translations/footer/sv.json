@@ -1,0 +1,42 @@
+{
+    "branding": {
+        "text": "KRAKEN",
+        "suffix": "HOSTING",
+        "tagline_1": "Där signalen bleknar, vi förstärker.",
+        "tagline_2": "Kraken Media: Låser upp det osedda"
+    },
+    "newsletter": {
+        "placeholder": "Registrera dig för specialerbjudanden",
+        "button": "Skicka"
+    },
+    "columns": {
+        "quick_links": {
+            "title": "Snabblänkar",
+            "items": {
+                "shared": "Delad hosting",
+                "vps": "VPS-hosting",
+                "managed": "Hanterad server",
+                "about": "Om oss",
+                "contact": "Kontakta oss"
+            }
+        },
+        "legal": {
+            "title": "Juridiskt",
+            "items": {
+                "terms": "Allmänna villkor",
+                "aup": "Policy för acceptabel användning",
+                "sla": "Servicenivåavtal",
+                "privacy": "Integritetspolicy",
+                "copyright": "Copyright och ansvarsfriskrivning"
+            }
+        },
+        "questions": {
+            "title": "Har du frågor?",
+            "email_label": "E-post:"
+        },
+        "accept": {
+            "title": "Vi accepterar"
+        }
+    },
+    "copyright": "Copyright © Krakenhosting{year} Alla rättigheter reserverade"
+}

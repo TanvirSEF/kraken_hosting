@@ -1,0 +1,63 @@
+{
+    "SslMetadata": {
+        "title": "Sectigo SSL-certifikat - Kraken Hosting",
+        "description": "Säkra din webbplats med Sectigo SSL/TLS-certifikat. Förbättrad säkerhet, bättre SEO och ökat förtroende."
+    },
+    "SslHero": {
+        "title": "Snabb och säker webbplats med Sectigo SSL",
+        "description": "Uppgradera din webbplats med ett SSL/TLS-certifikat från Sectigo och förbättra din webbplats säkerhet – och få ökat förtroende från dina besökare!",
+        "features": {
+            "security": {
+                "title": "Högre säkerhet"
+            },
+            "seo": {
+                "title": "Bättre SEO"
+            },
+            "padlock": {
+                "title": "Hänglåsikon i webbläsaren"
+            }
+        }
+    },
+    "SslBenefits": {
+        "title": "3 fördelar med Sectigo SSL/TLS",
+        "blocks": {
+            "brand_trust": {
+                "title": "Förbättrat varumärkesförtroende och trovärdighet",
+                "description": "Sectigo är ett av de mest erkända namnen inom websäkerhet. Att visa ett Sectigo-förtroendeemblem och hänglåsikonen signalerar omedelbart till dina besökare att ditt företag är legitimt och att deras data hanteras av en global ledare inom kryptering."
+            },
+            "encryption": {
+                "title": "Avancerad datakryptering och integritet",
+                "description": "Sectigo SSL/TLS-certifikat ger hög krypteringsnivå på 256 bitar, vilket skyddar känslig information som inloggningsuppgifter, personuppgifter och kreditkortsnummer. Det säkerställer att data förblir privat och inte kan avlyssnas eller ändras under överföring."
+            },
+            "seo": {
+                "title": "Förbättrade SEO-rankningar",
+                "description": "Sökmotorer som Google prioriterar säkra webbplatser (HTTPS) i sina sökresultat. Genom att använda ett Sectigo-certifikat säkerheter du inte bara din webbplats utan förbättrar också din synlighet, vilket gör det lättare för potentiella kunder att hitta dina tjänster."
+            }
+        }
+    },
+    "SslInstallation": {
+        "title": "Installera SSL med krakenhosting.io i 3 enkla steg",
+        "steps": {
+            "order": {
+                "title": "1. Beställ",
+                "description": "Vi utfärdar ditt SSL-certifikat så snart du har betalat för din beställning."
+            },
+            "install": {
+                "title": "2. Installera",
+                "description": "Vi installerar automatiskt certifikatet åt dig om du har webbhosting hos oss. Om du använder en annan webbhostingleverantör behöver du kopiera certifikatinformationen i din kontrollpanel."
+            },
+            "redirect": {
+                "title": "3. Omdirigera",
+                "description": "Du kan enkelt omdirigera din webbplats till din nya HTTPS-adress i din kontrollpanel. Klart!"
+            }
+        },
+        "pricing": {
+            "title": "Sectigo SSL Wildcard",
+            "subtitle": "Säkra din webbplats med betrodda Sectigo SSL/TLS-certifikat.",
+            "from": "Från",
+            "price": "€140",
+            "duration": "12 månader - €140",
+            "button": "Beställ nu"
+        }
+    }
+}

@@ -1,0 +1,248 @@
+{
+    "AnonymousHero": {
+        "title": "Integritetsfokuserad <span class=\"text-[#89d957]\">delad hosting</span>",
+        "subtitle": "Vår exklusiva Kraken Offshore Web Hosting tillhandahåller exklusiva automatiserade verktyg, klagomålsfiltrering och förbättrat skydd för din webbplats med hanterade tjänster, multi-location hosting, automatisk webbplatsmigrering, anti-DDoS-skydd och anti-hacking säkerhet. Vi hanterar alla problem relaterade till din webbplats automatiskt.",
+        "features": [
+            "99.99% upptidsgaranti",
+            "offshore-platser",
+            "Gratis DDoS-skydd",
+            "24/7 experthjälp"
+        ],
+        "starting_at": "Från",
+        "price": "€99",
+        "period": "första året",
+        "cta_button": "Se planer",
+        "bottom_features": {
+            "security": "Ogenomtränglig säkerhet",
+            "ddos": "Gratis DDoS-skydd",
+            "managed": "Hanterade servrar"
+        }
+    },
+    "AnonymousPricing": {
+        "title": "Där signalen bleknar, vi förstärker. Kraken Hosting: Låser upp det osedda",
+        "subtitle": "Våra kunder litar på oss för att skydda sin digitala identitet och upprätthålla sömlös verksamhet. Vi specialiserar oss på att tillhandahålla en säker, högtillgänglig miljö utformad för de som kräver konsekventa resultat utan komplexitet.",
+        "managed_server": "Hanterad hosting",
+        "order_now": "Beställ nu",
+        "plans": {
+            "starter": {
+                "name": "Kraken Starter",
+                "description": "Inledande nivå av anonymitet för de som värderar integritet över allt annat. Djupt dold, högt säker och perfekt utom räckhåll.",
+                "price": "€99",
+                "period": "",
+                "original_price": "Sedan €10.95/mån Årlig fakturering",
+                "save_badge": "Du sparar 25%",
+                "features": [
+                    "TurboCharged 2GB minne",
+                    "Kraken 360-skydd",
+                    "Avancerat DDoS-skydd",
+                    "Privat dold DNS",
+                    "Privat dold IP-adress",
+                    "Snabb automatisk migrering",
+                    "100GB SSD NVMe",
+                    "25 e-postkonton",
+                    "1 webbplats",
+                    "Obegränsad bandbredd",
+                    "Enklicksinstallerare",
+                    "8 offshore-platser",
+                    "Litespeed-teknologi",
+                    "Plesk-kontrollpanel",
+                    "24/7 professionellt stöd",
+                    "Bitcoin accepteras",
+                    "30 dagars pengarna-tillbaka"
+                ]
+            },
+            "grow": {
+                "name": "Kraken Grow",
+                "description": "Byggd för de som behöver ett djupare skyddlager. En högtrycksmiljö som håller dina data säkra och din webbplats motståndskraftig mot varje hot.",
+                "price": "€130",
+                "period": "",
+                "original_price": "Sedan €19.95/mån Årlig fakturering",
+                "save_badge": "Du sparar 45%",
+                "features": [
+                    "TurboCharged 3GB minne",
+                    "Kraken 360-skydd",
+                    "Avancerat DDoS-skydd",
+                    "Privat dold DNS",
+                    "Privat dold IP-adress",
+                    "Snabb automatisk migrering",
+                    "250GB SSD NVMe",
+                    "50 e-postkonton",
+                    "3 webbplatser",
+                    "Obegränsad bandbredd",
+                    "Enklicksinstallerare",
+                    "8 offshore-platser",
+                    "Litespeed-teknologi",
+                    "Plesk-kontrollpanel",
+                    "24/7 professionellt stöd",
+                    "Bitcoin accepteras",
+                    "30 dagars pengarna-tillbaka"
+                ]
+            },
+            "bigger": {
+                "name": "Kraken Bigger",
+                "description": "Byggd för de som behöver ett djupare skyddlager. En högtrycksmiljö som håller dina data säkra och din webbplats motståndskraftig mot varje hot.",
+                "price": "€160",
+                "period": "",
+                "original_price": "Sedan €23.95/mån Årlig fakturering",
+                "save_badge": "Du sparar 44%",
+                "features": [
+                    "TurboCharged 4GB minne",
+                    "Kraken 360-skydd",
+                    "Avancerat DDoS-skydd",
+                    "Privat dold DNS",
+                    "Privat dold IP-adress",
+                    "Snabb automatisk migrering",
+                    "500GB SSD NVMe",
+                    "100 e-postkonton",
+                    "10 webbplatser",
+                    "Obegränsad bandbredd",
+                    "Enklicksinstallerare",
+                    "8 offshore-platser",
+                    "Litespeed-teknologi",
+                    "Plesk-kontrollpanel",
+                    "24/7 professionellt stöd",
+                    "Bitcoin accepteras",
+                    "30 dagars pengarna-tillbaka"
+                ]
+            }
+        },
+        "Features": {
+            "title": "Premium offshore-infrastruktur. Kompromisslös <span class=\"text-[#89d957]\">integritet.</span>",
+            "subtitle": "På Krakenhosting.io tillhandahåller vi högpresterande offshore-hostinglösningar utformade för de som kräver fullständig datasuveränitet. Vår infrastruktur kombinerar stålhärdad säkerhet med oslagbar upptid, och säkerställer att dina digitala tillgångar förblir skyddade, privata och alltid online. Upplev servicenivån ditt företag förtjänar.",
+            "uptime": {
+                "title": "99.99% upptid",
+                "description": "Vi är så confidentsa i vår infrastruktur att vi garanterar 99.99% upptid."
+            },
+            "security_updates_large": {
+                "title": "Säkerhet och uppdateringar",
+                "description": "Vi hanterar säkerheten för dina webbplatser. Vi uppdaterar automatiskt dina instanser och deras tillägg till den senaste versionen och patchar mot vanliga säkerhetsproblem."
+            },
+            "bandwidth": {
+                "title": "Obegränsad bandbredd",
+                "description": "Det finns inga gränser på mängden trafik din hosting webbplats eller app kan ta emot. Obegränsad trafik är gratis och gäller både inkommande och utgående data."
+            },
+            "backups": {
+                "title": "Gratis backups",
+                "description": "Alla våra delade hosting-kontobackups bearbetas dagligen. Vi behåller flera återställningspunkter."
+            },
+            "ssl": {
+                "title": "Gratis SSL-certifikat",
+                "description": "Vi tillhandahåller ett gratis 'Let's Encrypt' SSL-certifikat, som omedelbart förbättrar SEO med Google."
+            },
+            "security_updates_small": {
+                "title": "Säkerhet och uppdateringar",
+                "description": "Vi uppdaterar automatiskt dina instanser och deras tillägg till den senaste versionen och patchar mot vanliga säkerhetsproblem."
+            },
+            "money_back": {
+                "title": "Pengarna-tillbaka-garanti",
+                "description": "Om det inte är rätt för dig, få en fullständig återbetalning inom 30 dagar."
+            },
+            "plesk": {
+                "title": "Drivs av Plesk",
+                "description": "Den mest populära och kraftfulla webbhosting-kontrollpanelen för Windows och Linux"
+            },
+            "storage": {
+                "title": "Blixtrande snabb lagring",
+                "description": "Din delade serverplan är hostad på våra Nvme SSD-lagringar som levererar pålitlig datalagring."
+            },
+            "monitoring": {
+                "title": "Proaktiv övervakning",
+                "description": "Vi övervakar din server 24/7 och kommer att svara omedelbart på vad du än behöver."
+            }
+        },
+        "Support": {
+            "title": "De flesta leverantörer viker sig i det ögonblick de får ett klagomål. <span class=\"text-[#7c37eb]\">Vi gör det inte.</span>",
+            "description": "På Krakenhosting.io har vi byggt vår infrastruktur i djupet, långt bortom räckhåll för de som vill stänga ner dig.<br/><br/><span class=\"text-[#7c37eb]\">När vi säger 100% upptid menar vi inte bara teknisk stabilitet – vi menar operativt motstånd.</span>",
+            "benefits": [
+                "<strong>Klagomålsresistent:</strong><br/>Oavsett om det är ogrundade rättsliga hot eller aggressiva avlägsnande meddelanden, förblir din webbplats exakt",
+                "<strong>Där den hör hemma: Online.</strong><br/>Full suveränitet: Dina data är hostade i jurisdiktioner som prioriterar din integritet framför deras pappersarbete.",
+                "<strong>Kraken-försvaret:</strong><br/>Vi svarar inte på robotar, och vi är inte rädda för bruset. Vi svarar på dig."
+            ],
+            "migration_title": "Migrera till <span class=\"text-[#7c37eb]\">Krakenhosting.io</span> idag",
+            "migration_description": "Din webbplats kan nu flyttas gratis till Krakenhosting. Allt som är associerat med din webbplats replikeras, installeras om och konfigureras om på din nya server.",
+            "cta_button": "Välj en plan >",
+            "guarantee": "30 dagars pengarna-tillbaka-garanti"
+        },
+        "DetailedFeatures": {
+            "migration": {
+                "title": "Gratis migreringstjänster",
+                "description": "Din webbplats kan nu flyttas gratis till Kraken Hosting. Du kommer att få individualiserad service från vår personal. Med minsta möjliga störning på din webbplats och e-posttjänster kopieras allt som är associerat med din webbplats perfekt, installeras om och konfigureras om på din nya server.",
+                "bubble_text": "Wow det var enkelt..."
+            },
+            "support": {
+                "title": "24/7 live-support",
+                "description": "Kämpar du? Våra hosting-proffs finns tillgängliga för att hjälpa dig via live-chatt. Oavsett om det är första gången du ställer in eller om ett problem behöver lösas, kan vi hjälpa med alla delade hosting-krav som kan uppstå. Kontakta oss nu och låt oss göra webbhosting-processen enkel!"
+            }
+        },
+        "Vision": {
+            "title": "<span class=\"text-[#89d957]\">Släpp loss din vision.</span> Vi sköter resten.",
+            "description": "Vi vet att säkerhet och integritet är viktigt för dig. Det är därför Kraken Hosting har tänkt på absolut allt, så att du, vår kund, kan fokusera på det du gör bäst: din vision, dina försäljningar, ditt budskap. Låt oss ta hand om din webbplats, webbhosting och allt däremellan."
+        },
+        "FAQ": {
+            "title": "Vanliga frågor om <span class=\"text-[#bff747]\">offshore-hosting</span>",
+            "questions": [
+                {
+                    "question": "Var finns de offshore-servrarna fysiskt?",
+                    "answer": "Våra servrar finns i toppmoderna datacenter i Tyskland, vilket säkerställer utmärkt anslutning och låg latens för användare över hela Europa och bortom."
+                },
+                {
+                    "question": "Vilken kontrollpanel använder krakenhosting.io?",
+                    "answer": "Vi använder cPanel, branschstandarden för kontrollpaneler, som ger ett användarvänligt gränssnitt för att hantera dina webbplatser, e-postmeddelanden, databaser och filer."
+                },
+                {
+                    "question": "Vilka verktyg eller programvara kan jag använda för att bygga min webbplats?",
+                    "answer": "Du kan använda ett brett utbud av verktyg inklusive WordPress, Joomla, Drupal och andra CMS-plattformar. Vi erbjuder också en webbplatsbyggare för enkel drag-and-drop-webbplatsskapelse."
+                },
+                {
+                    "question": "Inkluderar ni SSL-certifikat i alla era offshore-hostingplaner?",
+                    "answer": "Ja, vi inkluderar gratis Let's Encrypt SSL-certifikat med alla våra delade hostingplaner för att säkerställa att din webbplats är säker och betrodd av besökare."
+                },
+                {
+                    "question": "Kan jag uppgradera till en kraftfullare hostingplan senare?",
+                    "answer": "Absolut! Du kan enkelt uppgradera din plan när som helst via din kundzon när din webbplats växer och kräver mer resurser."
+                },
+                {
+                    "question": "Vad är offshore hosting?",
+                    "answer": "Offshore hosting är en webbhostingtjänst där flera webbplatser fungerar som 'hyresgäster' på en enda server belägen i en jurisdiktion med fördelaktiga integritetslagar."
+                },
+                {
+                    "question": "Varför ska jag börja med offshore hosting?",
+                    "answer": "Offshore hosting är kostnadseffektivt och ger förbättrad integritet och säkerhet, vilket gör det till den perfekta ingångspunkten för de som värderar anonymitet."
+                },
+                {
+                    "question": "Vad delas exakt i offshore webbhosting?",
+                    "answer": "I offshore delad hosting delas serverresurser som CPU, RAM och diskutrymme, men din dataintegritet förblir vår högsta prioritet."
+                },
+                {
+                    "question": "Hur kan jag köpa en domän anonymt?",
+                    "answer": "Du kan registrera en domän anonymt genom vår tjänst med kryptovalutabetalningsmetoder, vilket säkerställer att din identitet förblir privat."
+                },
+                {
+                    "question": "Kan jag få ett professionellt företags-e-postkonto med en webbhostingplan?",
+                    "answer": "Ja, alla våra delade hostingplaner låter dig skapa professionella e-postadresser med ditt domännamn."
+                },
+                {
+                    "question": "Hur mycket trafik kan offshore-hosting hantera?",
+                    "answer": "Våra offshore-hostingplaner är optimerade för att hantera betydande trafik för små till medelstora webbplatser. För webbplatser med hög trafik rekommenderar vi våra VPS-planer."
+                }
+            ]
+        },
+        "AppDeployment": {
+            "title": "Virtuell privat server med snabb OS- och app-distribution",
+            "description": "Installera ditt föredragna operativsystem, förkonfigurerade appar eller kontrollpaneler, eller ladda upp din egen ISO för fullständig flexibilitet med bara några klick.",
+            "tabs": {
+                "applications": "Applikationer"
+            },
+            "applications": [
+                "Laravel",
+                "Woo Commerce",
+                "Docker",
+                "N8N",
+                "VS Code",
+                "Git Lab",
+                "Wordpress",
+                "WordPress"
+            ]
+        }
+    }
+}

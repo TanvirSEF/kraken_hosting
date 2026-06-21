@@ -1,0 +1,249 @@
+{
+    "WordPressMetadata": {
+        "title": "Managed WordPress Hosting - Kraken Hosting",
+        "description": "Experience 5x faster loading times with our LiteSpeed WordPress Hosting."
+    },
+    "Hero": {
+        "title": "Managed WordPress <span class=\"bg-gradient-to-r from-[#89d957] to-[#c9e265] bg-clip-text text-transparent\">Hosting</span>",
+        "subtitle": "Take your website to the next level with our LiteSpeed WordPress Hosting plans and experience our 5x faster loading times than competing services. our WP hosting solutions are precisely built to maximize speed and performance.",
+        "cta_primary": "View plans",
+        "features": [
+            "99.99% Uptime Guarantee",
+            "Enjoy Unlimited Bandwidth",
+            "Free DDoS Protection",
+            "24/7 Expert Support"
+        ],
+        "starting_at": "Starting at",
+        "bottom_icons": {
+            "bandwidth": "Unlimited Bandwidth & Databases",
+            "ddos": "Free DDoS Protection",
+            "wordpress": "Free WordPress Manager & SSL"
+        }
+    },
+    "WordPressPackages": {
+        "title": "Included in all WordPress Packages",
+        "features": [
+            "WordPress is the easiest CMS in the world",
+            "Over 10.000 free themes to choose from",
+            "Install WordPress with only 1 click",
+            "Perfect tool for your blog site",
+            "Mobile responsive for both mobile and tablet device",
+            "Customize WordPress with your own code and HTML"
+        ],
+        "badges": {
+            "one_click": {
+                "title": "Install WordPress With",
+                "subtitle": "Only 1 Click"
+            },
+            "five_seconds": {
+                "title": "Install WordPress in",
+                "subtitle": "5 Seconds"
+            }
+        }
+    },
+    "PricingPlans": {
+        "title": "Choose the Best Managed WordPress Hosting Plan",
+        "subtitle": "Grow your business with WordPress's hassle-free, reliable performance.",
+        "managed_server": "Managed server",
+        "order_now": "Order now",
+        "plan_subtitles": [
+            "The ideal starting point into WordPress hosting!",
+            "Strong hosting built for medium businesses.",
+            "Advanced resources for expanding projects.",
+            "For those who demand peak performance – unleash the Kraken in your hosting."
+        ],
+        "plans": {
+            "webhosting_basic": {
+                "name": "Webhosting Basic",
+                "description": "The ideal starting point into WordPress hosting!",
+                "price": "€1.00 per year",
+                "original_price": "€54.00 per year",
+                "features": [
+                    "5 Website",
+                    "30 GB NVMe SSD",
+                    "Free WordPress Manager",
+                    "10 Email Accounts",
+                    "WordPress Acceleration",
+                    "WP-CLI",
+                    "2 Databases"
+                ]
+            },
+            "webhosting_starter": {
+                "name": "Webhosting Starter",
+                "description": "Strong hosting built for medium businesses.",
+                "price": "€5.00 per year",
+                "original_price": "€110.00 per year",
+                "features": [
+                    "50 Websites",
+                    "100 GB NVMe SSD",
+                    "Free WordPress Manager",
+                    "Free Emails",
+                    "WordPress Acceleration",
+                    "WordPress Multisite",
+                    "WP-CLI",
+                    "Unlimited Databases"
+                ]
+            },
+            "webhosting_growster": {
+                "name": "Webhosting Growster",
+                "description": "Advanced resources for expanding projects.",
+                "price": "€32.00 per year",
+                "original_price": "€220.00 per year",
+                "features": [
+                    "100 Websites",
+                    "500 GB NVMe SSD",
+                    "Free WordPress Manager",
+                    "Free Emails",
+                    "WordPress Acceleration",
+                    "WordPress Multisite",
+                    "WP-CLI",
+                    "Unlimited Databases"
+                ]
+            },
+            "webhosting_kraken": {
+                "name": "Webhosting Kraken",
+                "description": "For those who demand peak performance – unleash the Kraken in your hosting.",
+                "price": "€32.00 per year",
+                "original_price": "€220.00 per year",
+                "features": [
+                    "300 Websites",
+                    "500 GB NVMe SSD",
+                    "Free WordPress Manager",
+                    "Free Emails",
+                    "WordPress Acceleration",
+                    "WordPress Multisite",
+                    "WP-CLI",
+                    "Unlimited Databases"
+                ]
+            }
+        }
+    },
+    "WordPressFeatures": {
+        "title": "Powerful Managed WordPress Hosting Features",
+        "subtitle": "We're a powerful, yet simple, hosting provider. Start your WordPress blog on our easy-to-use WordPress plan. Our 30-day money-back guarantee gives you peace of mind!",
+        "cards": [
+            {
+                "title": "Instant WordPress Setup",
+                "description": "We install WordPress for you! Take advantage of our automated WordPress installation and our unique and powerful servers.",
+                "image": "/images/wordpress-hosting/features/setup.svg",
+                "alt": "Instant WordPress Setup"
+            },
+            {
+                "title": "Automated Backups",
+                "description": "Kraken Hosting makes backups easy, We create backups of your WordPress website daily.",
+                "image": "/images/wordpress-hosting/features/backups.svg",
+                "alt": "Automated Backups"
+            },
+            {
+                "title": "Unlimited Bandwidth",
+                "description": "There are no limits on the amount of traffic your hosted site or app can receive. All we ask is that you comply with our unlimited policy.",
+                "image": "/images/wordpress-hosting/features/bandwidth.svg",
+                "alt": "Unlimited Bandwidth"
+            },
+            {
+                "title": "Blazing WordPress Performance and Speed",
+                "description": "Get a comprehensive WordPress performance solution that dramatically speeds up your sites. powerful caching, PHP version control & more!",
+                "image": "/images/wordpress-hosting/features/speed.svg",
+                "alt": "Blazing Performance"
+            },
+            {
+                "title": "Free SSL Certificate",
+                "description": "We provide a free 'Let's Encrypt' SSL certificate, instantly boosting SEO with Google.",
+                "image": "/images/wordpress-hosting/features/ssl.svg",
+                "alt": "Free SSL"
+            },
+            {
+                "title": "Security & Updates",
+                "description": "We automatically update your instances & their plugins to the latest version & patch against common exploits.",
+                "image": "/images/wordpress-hosting/features/security.svg",
+                "alt": "Security"
+            },
+            {
+                "title": "Money Back Guarantee",
+                "description": "Try our hosting risk-free. If it's not right for you, get a full refund within 30 days.",
+                "image": "/images/wordpress-hosting/features/money-back.svg",
+                "alt": "Money Back"
+            }
+        ]
+    },
+    "WordPressDetailedFeatures": {
+        "app_installs": [
+            {
+                "title": "Instant WordPress Setup",
+                "description": "We install WordPress for you! Take advantage of our automated WordPress installation and our unique and powerful servers."
+            },
+            {
+                "title": "Automated Backups",
+                "description": "Kraken Hosting makes backups easy, We create backups of your WordPress website daily."
+            },
+            {
+                "title": "Unlimited Bandwidth",
+                "description": "There are no limits on the amount of traffic your hosted site or app can receive. All we ask is that you comply with our unlimited policy."
+            }
+        ],
+        "migration": {
+            "floating_text": "Wow that was easy...",
+            "title": "Free Migration Services",
+            "description": "Your website can now be moved for free to Kraken Hosting. You will receive individualized service from our staff. With the least amount of disruption to your website and email services, everything related to your website is flawlessly replicated, reinstalled, and reconfigured on your new server."
+        },
+        "support": {
+            "title": "24/7 Live Support",
+            "description": "Struggling? Our hosting professionals are readily available to help you through Live Chat. No matter if it's your first time setting up or an issue needs resolving, we can assist with any Shared Hosting requirement that may arise. Reach out now and let us make the web hosting process easy!"
+        }
+    },
+    "WordPressVisionSection": {
+        "title": "Unleash Your Vision. We Handle the Rest.",
+        "subtitle": "We know security and integrity are important to you. That's why Kraken Hosting has thought of absolutely everything, so you, our client, can focus on what you do best: your vision, your sales, your message. Let us take care of your website, web hosting and everything in between.",
+        "banner": {
+            "title": "Migrate to the Perfect WordPress Hosting for Free!",
+            "description": "Everything associated with your website is perfectly copied, re-installed, and re-configured on your new server, With the least impact to your website and email services.",
+            "cta_button": "Choose Plan",
+            "guarantee": "30 Day Money-back Guarantee"
+        }
+    },
+    "WordPressFAQ": {
+        "title": "Frequently Asked Questions About <span class=\"text-[#bff747]\">WordPress</span>",
+        "items": [
+            {
+                "question": "Which WordPress Hosting Plan Should I Buy",
+                "answer": "The best plan depends on your specific needs. If you're just starting out, our starter plan is perfect. For high-traffic sites or e-commerce stores, we deliver more resources and power with our higher-tier plans."
+            },
+            {
+                "question": "Who is WordPress most suited to?",
+                "answer": "WordPress is perfect for everyone! From bloggers and small businesses to large enterprises and e-commerce stores, its flexibility makes it the world's most popular CMS."
+            },
+            {
+                "question": "How do I get WordPress help?",
+                "answer": "Our support team is available 24/7. You can also access our extensive knowledge base or join the vibrant WordPress community forums for assistance."
+            },
+            {
+                "question": "What is the difference between Web Hosting and WordPress hosting?",
+                "answer": "WordPress hosting is specifically optimized for WordPress sites giving you better performance and security. It often includes features like one-click installs and automatic updates that regular web hosting might not offer."
+            },
+            {
+                "question": "Why should I choose WordPress hosting?",
+                "answer": "Choosing WordPress hosting ensures your site runs on servers tuned for WordPress performance, providing faster load times, better security, and specialized support."
+            },
+            {
+                "question": "What are the benefits of using managed WordPress hosting?",
+                "answer": "Managed WordPress hosting takes care of the technical side of things - updates, backups, and security - so you can focus on creating content and growing your business."
+            },
+            {
+                "question": "Can I use WordPress hosting for e-commerce website?",
+                "answer": "Absolutely! WordPress with WooCommerce is a powerful combination for building online stores. Our hosting is optimized to handle the demands of e-commerce traffic."
+            },
+            {
+                "question": "What is UltaPress and how does it work?",
+                "answer": "UltaPress is our proprietary optimization engine designed to accelerate WordPress sites, ensuring lightning-fast load times and superior performance."
+            },
+            {
+                "question": "How does UltaPress help with design?",
+                "answer": "UltaPress includes tools and themes that streamline the design process, making it easier than ever to build professional-looking websites without coding knowledge."
+            },
+            {
+                "question": "What is WordPress hosting?",
+                "answer": "WordPress hosting is a form of web hosting specifically optimized to run WordPress websites, offering features and performance tweaks tailored to the platform."
+            }
+        ]
+    }
+}

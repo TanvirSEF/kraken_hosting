@@ -1,0 +1,184 @@
+{
+    "SiteMetadata": {
+        "title": "Kraken Hosting",
+        "description": "Premium hostinglösningar för ditt företag"
+    },
+    "HomeMetadata": {
+        "title": "Webbhosting - Kraken Hosting",
+        "description": "Premium hostinglösningar för ditt företag"
+    },
+    "Hero": {
+        "title": "Hosting",
+        "title_highlight": "Utan Gränser",
+        "subtitle": "Ta din digitala närvaro till nästa nivå med våra LiteSpeed-hostingplaner och upplev våra 5x snabbare laddningstider än konkurrerande tjänster. Vi älskar att bli jämförda.",
+        "cta_primary": "Se planer",
+        "features": [
+            "99.99% Upptidsgaranti",
+            "Njut av obegränsad bandbredd",
+            "Gratis DDoS-skydd",
+            "24/7 Expert Support"
+        ],
+        "pricing": {
+            "first_year": "Första året",
+            "price": "€9.00",
+            "period": "per år",
+            "original_price": "€54.00 per år"
+        },
+        "ready_text": "Redo att ta din hosting till nästa nivå?",
+        "get_started_from": "Kom igång från bara",
+        "price_suffix": "/Månad",
+        "bottom_icons": {
+            "bandwidth": "Obegränsad bandbredd och databaser",
+            "ddos": "Gratis DDoS-skydd",
+            "wordpress": "Gratis WordPress Manager och SSL"
+        }
+    },
+    "DomainSearch": {
+        "title": "Allt börjar med ett <span>domännamn...</span>",
+        "subtitle": "Registrera unika, minnesvärda domäner på sekunder.",
+        "placeholder": "Hitta den bästa domänen för din hemsida",
+        "cta_button": "Sök",
+        "searching": "Söker...",
+        "results": {
+            "available": "{domain} är tillgänglig!",
+            "unavailable": "{domain} är redan registrerad."
+        },
+        "tlds": {
+            "se": {
+                "price": "Registrera: €0.46",
+                "promo": "Gratis för livet med Hosting"
+            },
+            "com": {
+                "price": "Registrera: €7",
+                "promo": "Gratis för livet med Hosting"
+            },
+            "es": {
+                "price": "Registrera: €1.99",
+                "promo": "Gratis för livet med Hosting"
+            }
+        }
+    },
+    "PricingPlans": {
+        "title": "Webbhostingplaner som växer med dig",
+        "subtitle": "Webbhostingalternativ utformade för hastighet, upptid och global infrastrukturpålitlighet.",
+        "managed_server": "Hanterad server",
+        "order_now": "Beställ nu",
+        "plans": {
+            "shared_mini": {
+                "name": "Shared Mini",
+                "description": "Börja smart. Bygg snabbt. Väx med en partner du kan lita på.",
+                "price": "€3.99",
+                "period": "per månad",
+                "original_price": "€54.00 per år",
+                "first_year": "Första året",
+                "features": []
+            },
+            "vps_basic": {
+                "name": "VPS Basic",
+                "description": "Perfekt prisvärd hosting för nybörjare",
+                "price": "€9.00",
+                "period": "/månad",
+                "original_price": "€110.00 per år",
+                "features": []
+            },
+            "growster": {
+                "name": "Growster",
+                "description": "Avancerade resurser för expanderande projekt.",
+                "price": "€11.99",
+                "period": "per månad",
+                "original_price": "€220.00 per år",
+                "first_year": "Första året",
+                "features": []
+            }
+        }
+    },
+    "UltraFastHosting": {
+        "title": "Den enda hosting-leverantören du behöver",
+        "subtitle": "Alla hosting-typer med de funktioner du behöver. En plattform. Redo att distribuera, skala och växa.",
+        "badge": "UltraFast",
+        "feature_title": "Upp till 20x snabbare än traditionell webbhosting",
+        "feature_description": "Din webbplats laddas direkt, fungerar smidigare och rankas högre, tack vare AMD 4.2GHz-processorer, NVMe SSD, PCIe Gen 5-arkitektur, 1 Gbps serverkapacitet och 8+ globalt distribuerade datacenter.",
+        "icons": {
+            "global_data_centers": "Globala datacenter",
+            "litespeed_servers": "LiteSpeed-servrar",
+            "nvme_ssds": "NVMe SSD"
+        },
+        "security": {
+            "badge": "Kraken 360",
+            "title": "Kraken 360 - Säkerhet du kan lita på",
+            "description": "Från SSL-kryptering till DDoS-försvar och realtidsövervakning, brandväggsskydd, Kraken hosting håller din webbplats säker. Håll dig online, säker och alltid skyddad.",
+            "features": {
+                "ddos": "DDoS-skydd",
+                "monitoring": "Realtidsövervakning",
+                "ssl": "gratis SSL"
+            }
+        }
+    },
+    "CoreFeatures": {
+        "ssl": {
+            "title": "Gratis SSL-certifikat",
+            "description": "Vi tillhandahåller ett gratis 'Let's Encrypt' SSL-certifikat som omedelbart förbättrar din SEO hos Google."
+        },
+        "updates": {
+            "title": "Säkerhet och uppdateringar",
+            "description": "Vi uppdaterar automatiskt dina instanser och deras plugins till den senaste versionen och patchar mot vanliga säkerhetsproblem."
+        },
+        "moneyback": {
+            "title": "Pengarna-tillbaka-garanti",
+            "description": "Prova vår hosting riskfritt. Om det inte är rätt för dig, få en full återbetalning inom 30 dagar."
+        }
+    },
+    "MigrationServices": {
+        "floating_text": "Wow det var enkelt...",
+        "title": "Gratis migreringstjänster",
+        "description": "Kraken Hosting är fast beslutna att göra din webbplatsöverföring från VALfri leverantör absolut problemfri! På Kraken Hosting vill vi att du ska komma igång snabbt. Det är därför du får en 100% bekymmersfri, kostnadsfri kontomigrering av våra experter.",
+        "support_title": "24/7/ 365 Supportteam!",
+        "cta_text": "Migrera till Kraken Hosting idag..."
+    },
+    "MigrationSupport": {
+        "title": "24/7 Live-support",
+        "description": "Kämpar du? Våra hosting-proffs finns tillgängliga för att hjälpa dig via live-chat. Oavsett om det är första gången du ställer in eller om ett problem behöver lösas, kan vi hjälpa med alla delade hosting-krav som kan uppstå. Kontakta oss nu och låt oss göra webbhosting-processen enkel!",
+        "live_chat": "24/7 Live telefon- och chatt-support",
+        "ticket": "Biljett-support"
+    },
+    "NextGenHosting": {
+        "title": "Nästa generations hosting byggd för hastighet och tillväxt",
+        "subtitle": "En plattform med optimerad stack, hanterad säkerhet, proffsverktyg och 24/7 hjälp för att hålla dina projekt igång.",
+        "features": {
+            "ssd": {
+                "title": "SSD & NVMe-hosting",
+                "description": "Upplev ultrahög prestanda med vår NVMe-hosting, som levererar snabb dataåtkomst och oöverträffad tillförlitlighet."
+            },
+            "cache": {
+                "title": "Inbyggd cache",
+                "description": "Öka din webbplatshastighet med inbyggd caching. Varnish, Redis och Memcached arbetar tillsammans för att leverera snabbare sidladdningar, lägre CPU-användning och smidigare prestanda för alla applikationer."
+            },
+            "stack": {
+                "title": "Optimerad stack",
+                "description": "Vår stack inkluderar Apache och NGINX som webbservrar, PHP-FPM och MySQL/MariaDB som databaser för bättre prestanda."
+            },
+            "php": {
+                "title": "PHP-versioner",
+                "description": "Vi stöder PHP 5.6.x och de senaste versionerna av PHP 8.x så att du kan testa kompatibilitet och växla versioner efter behov."
+            },
+            "uptime": {
+                "title": "99.99% Upptid",
+                "description": "True hosting utan enskild felpunkt. Vår hosting flyttar, balanserar och finjusterar dynamiskt klientinstanser för att garantera extraordinär upptid."
+            },
+            "hardware": {
+                "title": "Ultraoptimerad",
+                "description": "Byggd på SuperMicro-hårdvara med AMD EPYC 4.2GHz-processorer, som erbjuder oöverträffad prestanda och redundans över nätverk, ström och lagring."
+            }
+        }
+    },
+    "VisionSection": {
+        "title": "Släpp lös din vision. Vi sköter resten.",
+        "subtitle": "Vi vet att säkerhet och integritet är viktigt för dig. Det är därför Kraken Hosting har tänkt på absolut allt, så att du, vår kund, kan fokusera på det du gör bäst: din vision, dina försäljningar, ditt budskap. Låt oss ta hand om din webbplats, webbhosting och allt däremellan.",
+        "banner": {
+            "title": "Migrera till den perfekta hanterade hostingen gratis!",
+            "description": "Allt som är associerat med din webbplats kopieras perfekt, installeras om och konfigureras om på din nya server, med minsta möjliga påverkan på dina webbplats- och e-posttjänster.",
+            "cta_button": "Välj plan",
+            "guarantee": "30 dagars pengarna-tillbaka-garanti"
+        }
+    }
+}

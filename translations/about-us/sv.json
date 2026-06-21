@@ -1,0 +1,71 @@
+{
+    "AboutHero": {
+        "title": "Om <span class=\"text-[#bff747]\">KrakenHosting</span>",
+        "description": "KrakenHosting har gradvis utvecklats till en ledande aktör inom offshore-webbhosting. Genom att samarbeta nära med branschledande partners säkerställer vi att våra kunder alltid har tillgång till den mest banbrytande teknologin inom webbhostingbranschen.",
+        "why_choose_title": "Varför välja KrakenHosting?",
+        "features": [
+            "Ledande offshore-webbhostingleverantör",
+            "Identitets-, server- och nätverksskydd",
+            "Global datacenter-redundans",
+            "Integritetsfokuserad hostingsinfrastruktur",
+            "24/7/365 hanterad expertsupport"
+        ]
+    },
+    "Mission": {
+        "title": "Vår mission: <span class=\"text-[#bff747]\">Skydd och trygghet</span>",
+        "description": "Vår kärnfilosofi bygger på att tillhandahålla högsta möjliga skyddsnivå för alla våra offshore-kunder. Vi prioriterar identitetsskydd, serversäkerhet och nätverksskydd i varje aspekt av våra produkter och tjänster."
+    },
+    "Support": {
+        "title": "24/7 expertsupport, <span class=\"text-[#bff747]\">365 dagar om året</span>",
+        "description": "Genom vårt 24/7-hanterade tjänsteprogram levererar vi professionell, expertnivåsupport för alla nödsituationer.",
+        "cards": [
+            {
+                "title": "Riktiga supportoperatörer",
+                "description": "Omedelbar tillgång till riktiga ingenjörer — inga bottar, inga köer."
+            },
+            {
+                "title": "Ticketsystem",
+                "description": "Spåra varje förfrågan från öppning till lösning i realtid."
+            },
+            {
+                "title": "Live-chatt",
+                "description": "Få omedelbara svar från våra supportagenter direkt via vår live-chatt."
+            }
+        ]
+    },
+    "Stats": {
+        "cards": [
+            {
+                "title": "2500+ Kunder",
+                "description": "Mer än 2500 kunder världen över litar på KrakenHosting för säkra offshore-hostingtjänster."
+            },
+            {
+                "title": "8 Globala datacenter",
+                "description": "Åtta världsomspännande datacenter som levererar hög tillgänglighet, redundans och prestanda."
+            },
+            {
+                "title": "99.9% Upptids-SLA",
+                "description": "Garanterad upptid med servicenivåavtal — pålitlig infrastruktur som håller dina tjänster online."
+            }
+        ]
+    },
+    "Infrastructure": {
+        "title": "KrakenHostings <span class=\"text-[#bff747]\">globala infrastruktur</span>",
+        "description": "Med verksamhet från åtta globala datacenter — ett antal som ständigt växer — erbjuder KrakenHosting oöverträffade valmöjligheter och redundans för ditt företag.",
+        "locations": [
+            "USA väst",
+            "USA öst",
+            "Tyskland",
+            "Storbritannien",
+            "Östeuropa",
+            "Singapore",
+            "Australien",
+            "Brasilien"
+        ]
+    },
+    "CTA": {
+        "title": "Låt oss säkra din infrastruktur",
+        "description": "KrakenHosting levererar inte bara hosting; vi levererar en pålitlig, säker och globalt redundant plattform för ditt företags framgång.",
+        "button": "Kontakta oss"
+    }
+}

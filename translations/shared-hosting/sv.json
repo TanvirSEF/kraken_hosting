@@ -1,0 +1,249 @@
+{
+    "SharedHostingMetadata": {
+        "title": "Delad hosting - Kraken Hosting",
+        "description": "Det bästa stället att få säker, prisvärd delad webbhosting för bloggare, småföretagsägare, webbdesigners och utvecklare."
+    },
+    "HostingHero": {
+        "title": "Upp till 20x snabbare <span class=\"text-[#89d957]\">delad hosting</span>",
+        "subtitle": "Det bästa stället att få säker, prisvärd delad webbhosting för bloggare, småföretagsägare, webbdesigners och utvecklare. Få din webbplats online och börja bygga den direkt.",
+        "features": [
+            "99.99% upptidsgaranti",
+            "Gratis realtidsögonblicksbild",
+            "Gratis DDoS-skydd",
+            "24/7 experthjälp"
+        ],
+        "starting_at": "Från",
+        "price": "€0.9",
+        "period": "euro första året",
+        "cta_button": "Se planer",
+        "bottom_features": {
+            "bandwidth": "Obegränsad bandbredd och databaser",
+            "ddos": "Gratis DDoS-skydd",
+            "managed": "Hanterade servrar"
+        }
+    },
+    "Pricing": {
+        "title": "Välj din delade webbhostingplan",
+        "subtitle": "Njut av en riskfri upplevelse med vår överlägsna 30-dagars pengarna-tillbaka-garanti och budgetvänliga priser.",
+        "first_year": "Första året",
+        "billing_cycle": "Årlig fakturering",
+        "managed_text": "Hanterad WordPress",
+        "cta_button": "Beställ nu",
+        "plans": [
+            {
+                "name": "Delad Starter",
+                "description": "Den idealiska utgångspunkten för din digitala resa",
+                "save_badge": "Du sparar 75%",
+                "price": "€0.9",
+                "renewal": "Sedan € 6.99/mån.",
+                "features": [
+                    "Gratis domän",
+                    "1 webbplats",
+                    "Webbplatsbyggare",
+                    "3 e-postkonton",
+                    "50 GB SSD-lagring",
+                    "Daglig backup",
+                    "SSL-certifikat",
+                    "Enklicksinstallerare"
+                ]
+            },
+            {
+                "name": "Growster",
+                "description": "Ditt företag växer, och din webbplats borde också göra det. Growster-planen är utformad för de som har vuxit från grunderna och behöver mer kraft",
+                "save_badge": "Du sparar 86%",
+                "price": "€20",
+                "renewal": "Sedan 11.99/mån.",
+                "features": [
+                    "Gratis domän",
+                    "5 webbplatser",
+                    "Webbplatsbyggare",
+                    "30 e-postkonton",
+                    "100 GB SSD-lagring",
+                    "Daglig backup",
+                    "SSL-certifikat",
+                    "Enklicksinstallerare"
+                ]
+            },
+            {
+                "name": "Entrepreneur",
+                "description": "Vår Entrepreneur-plan ger den professionella grund som ditt växande företag kräver. Den är balanserad för prestanda och tillförlitlighet, vilket ger dig den edge du behöver för att sticka ut på en konkurrensutsatt marknad.",
+                "save_badge": "Du sparar 75%",
+                "price": "€50",
+                "renewal": "Sedan 16.99/mån.",
+                "features": [
+                    "Gratis domän",
+                    "20 webbplatser",
+                    "Webbplatsbyggare",
+                    "50 e-postkonton",
+                    "200 GB SSD-lagring",
+                    "Daglig backup",
+                    "SSL-certifikat",
+                    "Enklicksinstallerare"
+                ]
+            },
+            {
+                "name": "Kraken",
+                "description": "Oöverträffad kraft för elitprojekt. Kraken är byggd för hög trafik och total prestanda. Vi ger verktygen; du ger visionen.",
+                "save_badge": "Du sparar 75%",
+                "price": "€75",
+                "renewal": "Sedan 19.99/mån.",
+                "features": [
+                    "Gratis domän",
+                    "50 webbplatser",
+                    "Webbplatsbyggare",
+                    "Obegränsade e-postkonton",
+                    "250 GB SSD-lagring",
+                    "Daglig backup",
+                    "SSL-certifikat",
+                    "Enklicksinstallerare"
+                ]
+            }
+        ]
+    },
+    "Features": {
+        "title": "Vi tillhandahåller delad hosting med oslagbara funktioner och fördelar",
+        "subtitle": "Upplev prestanda som bara kan beskrivas som extraordinär och delad webbhosting som är utan like, med dessa exklusiva gratisfunktioner.",
+        "uptime": {
+            "title": "99.99% upptid",
+            "description": "Vi är så confidenta i vår infrastruktur att vi garanterar 99.99% upptid."
+        },
+        "security_updates_large": {
+            "title": "Säkerhet och uppdateringar",
+            "description": "Vi hanterar säkerheten för dina webbplatser. Vi uppdaterar automatiskt dina instanser och deras tillägg till den senaste versionen och patchar mot vanliga säkerhetsproblem."
+        },
+        "bandwidth": {
+            "title": "Obegränsad bandbredd",
+            "description": "Det finns inga gränser på mängden trafik din hostade webbplats eller app kan ta emot. Obegränsad trafik är gratis och gäller både inkommande och utgående data."
+        },
+        "backups": {
+            "title": "Gratis backups",
+            "description": "Alla våra delade hosting-kontobackups bearbetas dagligen. Vi behåller flera återställningspunkter."
+        },
+        "ssl": {
+            "title": "Gratis SSL-certifikat",
+            "description": "Vi tillhandahåller ett gratis 'Let's Encrypt' SSL-certifikat, som omedelbart förbättrar SEO med Google."
+        },
+        "security_updates_small": {
+            "title": "Säkerhet och uppdateringar",
+            "description": "Vi uppdaterar automatiskt dina instanser och deras tillägg till den senaste versionen och patchar mot vanliga säkerhetsproblem."
+        },
+        "money_back": {
+            "title": "Pengarna-tillbaka-garanti",
+            "description": "Om det inte är rätt för dig, få en fullständig återbetalning inom 30 dagar."
+        },
+        "plesk": {
+            "title": "Drivs av Plesk",
+            "description": "Den mest populära och kraftfulla webbhosting-kontrollpanelen för Windows och Linux"
+        },
+        "storage": {
+            "title": "Blixtrande snabb lagring",
+            "description": "Din delade serverplan är hostad på våra NVMe SSD-lagringar som levererar pålitlig datalagring."
+        },
+        "monitoring": {
+            "title": "Proaktiv övervakning",
+            "description": "Vi övervakar din server 24/7 och kommer att svara omedelbart på vad du än behöver."
+        }
+    },
+    "SupportSection": {
+        "title": "Trött på att vänta på din hosting-support?",
+        "description": "Konstanta förseningar och repetitiva chattrobotar kan vara en allvarlig flaskhals för ditt företag. Vi förstår frustrationen över att inte få de svar du behöver när du behöver dem.",
+        "benefits": [
+            "Byt till en hosting-partner som prioriterar din upptid",
+            "Riktig mänsklig expertis: Skippa robotarna och prata direkt med vårt kompetenta tekniska team.",
+            "Snabba responstider: Få snabba, handlingsbara lösningar utan att vänta.",
+            "Sömlös migrering: Vi hanterar övergången så att du kan fokusera på ditt arbete.",
+            "Upplev den servicenivå ditt företag förtjänar."
+        ],
+        "migration_title": "Migrera till Krakenhosting.io gratis!",
+        "migration_description": "Din webbplats kan nu flyttas gratis till Krakenhosting.io. Allt som är associerat med din webbplats kopieras perfekt, installeras om och konfigureras om på din nya server.",
+        "cta_button": "Välj en plan >",
+        "guarantee": "30 dagars pengarna-tillbaka-garanti"
+    },
+    "AppDeployment": {
+        "title": "Delad hosting med snabb OS- och app-distribution",
+        "description": "Pålitlig cPanel utökad till din kundzon, delad webbhosting som är utformad för att få ut det bästa av din webbplats. En cPanel-licens är inkluderad med alla våra planer med en 1-klick-installation för de flesta populära webbapplikationer, som phpBB, Joomla, WordPress och många andra.",
+        "tabs": {
+            "applications": "Applikationer"
+        },
+        "applications": [
+            "Laravel",
+            "Woo Commerce",
+            "Docker",
+            "N8N",
+            "VS Code",
+            "Git Lab",
+            "Wordpress",
+            "OpenVPN"
+        ]
+    },
+    "DetailedFeatures": {
+        "migration": {
+            "title": "Gratis migreringstjänster",
+            "description": "Din webbplats kan nu flyttas gratis till Kraken Hosting. Du kommer att få individualiserad service från vår personal. Med minsta möjliga störning på din webbplats och e-posttjänster, kopieras allt som är associerat med din webbplats perfekt, installeras om och konfigureras om på din nya server.",
+            "bubble_text": "Wow det var enkelt..."
+        },
+        "support": {
+            "title": "24/7 live-support",
+            "description": "Kämpar du? Våra hosting-proffs finns tillgängliga för att hjälpa dig via live-chatt. Oavsett om det är första gången du ställer in eller om ett problem behöver lösas, kan vi hjälpa med alla delade hosting-krav som kan uppstå. Kontakta oss nu och låt oss göra webbhosting-processen enkel!"
+        }
+    },
+    "SharedVisionSection": {
+        "title": "Släpp loss din vision. <span class=\"text-white\">Vi sköter resten.</span>",
+        "description": "Vi vet att säkerhet och integritet är viktigt för dig. Det är därför Kraken Hosting har tänkt på absolut allt, så att du, vår kund, kan fokusera på det du gör bäst: din vision, dina försäljningar, ditt budskap. Låt oss ta hand om din webbplats, webbhosting och allt däremellan.",
+        "cta": {
+            "title": "Migrera till den perfekta delade hosting gratis!",
+            "description": "Allt som är associerat med din webbplats kopieras perfekt, installeras om och konfigureras om på din nya server, med minsta möjliga påverkan på dina webbplats- och e-posttjänster.",
+            "button": "Välj plan",
+            "guarantee": "30 dagars pengarna-tillbaka-garanti"
+        }
+    },
+    "FAQ": {
+        "title": "Vanliga frågor om <span class=\"text-[#bff747]\">delad hosting</span>",
+        "questions": [
+            {
+                "question": "Var finns servarna fysiskt?",
+                "answer": "Våra servrar finns i toppmoderna datacenter i Tyskland, vilket säkerställer utmärkt anslutning och låg latens för användare över hela Europa och bortom."
+            },
+            {
+                "question": "Vilken kontrollpanel använder krakenhosting.io?",
+                "answer": "Vi använder cPanel, branschstandarden för kontrollpaneler, som ger ett användarvänligt gränssnitt för att hantera dina webbplatser, e-postmeddelanden, databaser och filer."
+            },
+            {
+                "question": "Vilka verktyg eller programvara kan jag använda för att bygga min webbplats?",
+                "answer": "Du kan använda ett brett utbud av verktyg inklusive WordPress, Joomla, Drupal och andra CMS-plattformar. Vi erbjuder också en webbplatsbyggare för enkel drag-and-drop-webbplatsskapelse."
+            },
+            {
+                "question": "Inkluderar ni SSL-certifikat i alla era delade hostingplaner?",
+                "answer": "Ja, vi inkluderar gratis Let's Encrypt SSL-certifikat med alla våra delade hostingplaner för att säkerställa att din webbplats är säker och betrodd av besökare."
+            },
+            {
+                "question": "Kan jag uppgradera till en kraftfullare hostingplan senare?",
+                "answer": "Absolut! Du kan enkelt uppgradera din plan när som helst via din kundzon när din webbplats växer och kräver mer resurser."
+            },
+            {
+                "question": "Vad är delad hosting?",
+                "answer": "Delad hosting är en webbhostingtjänst där flera webbplatser fungerar som 'hyresgäster' på en enda server. Det är en prisvärd och populär lösning för personliga bloggar och småföretags webbplatser."
+            },
+            {
+                "question": "Varför ska jag börja med delad hosting?",
+                "answer": "Delad hosting är kostnadseffektiv och enkel att hantera, vilket gör det till den perfekta ingångspunkten för nybörjare. Den hanterar serverunderhållet så att du kan fokusera på att bygga din webbplats."
+            },
+            {
+                "question": "Vad delas exakt i delad webbhosting?",
+                "answer": "I delad hosting delas serverresurser som CPU, RAM och diskutrymme mellan alla konton på servern, vilket möjliggör betydligt lägre kostnader jämfört med dedikerade alternativ."
+            },
+            {
+                "question": "Hur kan jag köpa en domän med min webbhostingplan?",
+                "answer": "Du kan registrera en ny domän eller överföra en befintlig direkt under kassan när du köper din hostingplan."
+            },
+            {
+                "question": "Kan jag få ett professionellt företags-e-postkonto med en webbhostingplan?",
+                "answer": "Ja, alla våra delade hostingplaner låter dig skapa professionella e-postadresser med ditt domännamn (t.ex. dittnamn@din-domän.com)."
+            },
+            {
+                "question": "Hur mycket trafik kan webbhosting hantera?",
+                "answer": "Våra delade hostingplaner är optimerade för att hantera betydande trafik för små till medelstora webbplatser. För webbplatser med hög trafik rekommenderar vi våra VPS eller specialiserade hostingplaner."
+            }
+        ]
+    }
+}
